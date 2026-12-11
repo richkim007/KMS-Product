@@ -38,5 +38,5 @@ max_retries = 3
 [[d1_databases]]
 binding = "DB"
 database_name = "loddo-production-db"
-database_id = "your-d1-database-uuid"
+database_id = "da8533d9-c489-4fad-bb18-c188ee3d098b"
 
