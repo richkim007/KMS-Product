@@ -1693,6 +1693,359 @@
         </div>
     </section>
 
+    <!-- QR 당첨번호 확인 -->
+    <section id="qr-checker-section" class="py-14 bg-slate-50 px-4 border-t border-slate-200">
+        <style>
+            #qr-checker-section .qr-wrap { max-width: 42rem; margin: 0 auto; color: #475569; font-size: 14px; line-height: 1.7; word-break: keep-all; }
+            #qr-checker-section h2 { color: #0f172a; font-size: 20px; font-weight: 800; margin-bottom: 8px; }
+            #qr-checker-section .qr-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+            #qr-checker-section .qr-btn { display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; border-radius: 12px; border: 1px solid #4f46e5; background: #4f46e5; color: #fff; font-size: 13px; font-weight: 800; cursor: pointer; text-decoration: none; }
+            #qr-checker-section .qr-btn.qr-sub { background: #fff; color: #4338ca; }
+            #qr-checker-section .qr-btn:disabled { opacity: .5; cursor: default; }
+            #qr-checker-section [hidden] { display: none !important; }
+            #qr-checker-section #qr-camera { max-width: 360px; margin-top: 16px; border-radius: 16px; overflow: hidden; background: #0f172a; }
+            #qr-checker-section #qr-status { margin-top: 12px; font-weight: 700; color: #334155; }
+            #qr-checker-section #qr-status.qr-error { color: #be123c; }
+            #qr-checker-section #qr-result { margin-top: 12px; background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 16px; }
+            #qr-checker-section .qr-game { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; padding: 6px 0; }
+            #qr-checker-section .qr-label { width: 18px; font-weight: 800; color: #0f172a; }
+            #qr-checker-section .qr-ball { width: 30px; height: 30px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: #fff; font-size: 12px; font-weight: 800; }
+        </style>
+        <div class="qr-wrap">
+            <h2>QR코드로 당첨번호 확인</h2>
+            <p>로또 용지의 QR코드를 카메라로 비추거나, QR이 크게 보이도록 찍은 사진을 올려 주세요. 사진은 서버로 전송되지 않고 이 브라우저에서만 읽습니다. 당첨 여부와 당첨금은 동행복권 공식 화면에서 확인해 주세요.</p>
+            <div class="qr-actions">
+                <button type="button" class="qr-btn" id="qr-start">카메라로 QR 스캔</button>
+                <button type="button" class="qr-btn qr-sub" id="qr-stop" hidden>스캔 중지</button>
+                <button type="button" class="qr-btn qr-sub" id="qr-upload">QR 이미지 파일 업로드로 확인</button>
+                <input type="file" id="qr-file" accept="image/*" hidden>
+            </div>
+            <div id="qr-camera" hidden></div>
+            <div id="qr-file-reader" hidden></div>
+            <p id="qr-status" role="status"></p>
+            <div id="qr-result" hidden></div>
+        </div>
+        <script>
+        (function () {
+            var LIB = 'https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js';
+            var HASH = 'sha384-c9d8RFSL+u3exBOJ4Yp3HUJXS4znl9f+z66d1y54ig+ea249SpqR+w1wyvXz/lk+';
+            var root = document.getElementById('qr-checker-section');
+            var $ = function (id) { return root.querySelector('#' + id); };
+            var scanner = null, loading = null, busy = false;
+
+            function say(message, isError) {
+                $('qr-status').textContent = message || '';
+                $('qr-status').className = isError ? 'qr-error' : '';
+            }
+
+            function loadLib() {
+                if (window.Html5Qrcode) return Promise.resolve();
+                if (!loading) {
+                    loading = new Promise(function (resolve, reject) {
+                        var s = document.createElement('script');
+                        s.src = LIB; s.integrity = HASH; s.crossOrigin = 'anonymous';
+                        s.onload = resolve;
+                        s.onerror = function () { loading = null; s.remove(); reject(new Error('lib')); };
+                        document.head.appendChild(s);
+                    });
+                }
+                return loading;
+            }
+
+            function el(tag, text, className) {
+                var node = document.createElement(tag);
+                if (text !== undefined) node.textContent = text;
+                if (className) node.className = className;
+                return node;
+            }
+
+            function ballColor(n) {
+                return n <= 10 ? '#eab308' : n <= 20 ? '#3b82f6' : n <= 30 ? '#ef4444' : n <= 40 ? '#64748b' : '#22c55e';
+            }
+
+            // v = 회차(4자리) + [구분 문자 + 번호 12자리] x 게임 수 + 일련번호
+            function parseTicket(url) {
+                var m = /^(\d{4})((?:[a-z]\d{12}){1,5})\d*$/.exec(url.searchParams.get('v') || '');
+                if (!m) return null;
+                var games = m[2].match(/[a-z]\d{12}/g).map(function (g) {
+                    return g.slice(1).match(/\d{2}/g).map(Number);
+                });
+                var valid = games.every(function (nums) {
+                    return new Set(nums).size === 6 && nums.every(function (n) { return n >= 1 && n <= 45; });
+                });
+                return valid ? { round: Number(m[1]), games: games } : null;
+            }
+
+            function show(text) {
+                var box = $('qr-result');
+                box.textContent = '';
+                box.hidden = true;
+                var url;
+                try { url = new URL(text.trim()); } catch (e) { url = null; }
+                var host = url ? url.hostname.toLowerCase() : '';
+                var official = url && /^https?:$/.test(url.protocol) && !url.username && !url.password &&
+                    (host === 'dhlottery.co.kr' || host.endsWith('.dhlottery.co.kr'));
+                if (!official) {
+                    say('동행복권(dhlottery.co.kr) 로또 QR코드가 아닙니다. 주소를 열지 않았습니다.', true);
+                    return;
+                }
+                url.protocol = 'https:';
+
+                var ticket = parseTicket(url);
+                if (ticket) {
+                    box.appendChild(el('p', '제 ' + ticket.round + '회 · ' + ticket.games.length + '게임'));
+                    ticket.games.forEach(function (nums, i) {
+                        var row = el('div', undefined, 'qr-game');
+                        row.appendChild(el('span', 'ABCDE'[i], 'qr-label'));
+                        nums.forEach(function (n) {
+                            var ball = el('span', String(n), 'qr-ball');
+                            ball.style.background = ballColor(n);
+                            row.appendChild(ball);
+                        });
+                        box.appendChild(row);
+                    });
+                } else {
+                    box.appendChild(el('p', '번호를 화면에 표시할 수 없는 형식입니다. 공식 화면에서 확인해 주세요.'));
+                }
+                var actions = el('div', undefined, 'qr-actions');
+                var link = el('a', '동행복권에서 당첨 결과 확인 (새 창)', 'qr-btn');
+                link.href = url.href; link.target = '_blank'; link.rel = 'noopener noreferrer';
+                actions.appendChild(link);
+                box.appendChild(actions);
+                box.hidden = false;
+                say('QR코드를 읽었습니다.');
+            }
+
+            function stop() {
+                var current = scanner;
+                scanner = null;
+                $('qr-stop').hidden = true;
+                $('qr-start').disabled = false;
+                var done = current && current.isScanning ? current.stop().then(function () { current.clear(); }) : Promise.resolve();
+                return done.catch(function () {}).then(function () { $('qr-camera').hidden = true; });
+            }
+
+            $('qr-start').addEventListener('click', function () {
+                if (busy) return;
+                busy = true;
+                $('qr-start').disabled = true;
+                $('qr-result').hidden = true;
+                say('카메라를 준비하고 있습니다...');
+                loadLib().then(function () {
+                    $('qr-camera').hidden = false;
+                    scanner = new Html5Qrcode('qr-camera');
+                    var handled = false;
+                    return scanner.start({ facingMode: 'environment' }, { fps: 10, qrbox: { width: 220, height: 220 } }, function (text) {
+                        if (handled) return;
+                        handled = true;
+                        stop().then(function () { show(text); });
+                    }).then(function () {
+                        $('qr-stop').hidden = false;
+                        say('QR코드를 사각형 안에 맞춰 주세요.');
+                    });
+                }).catch(function () {
+                    return stop().then(function () {
+                        say('카메라를 사용할 수 없습니다. 권한을 확인하거나 이미지 파일 업로드를 이용해 주세요.', true);
+                    });
+                }).then(function () { busy = false; });
+            });
+
+            $('qr-stop').addEventListener('click', function () { stop().then(function () { say('스캔을 중지했습니다.'); }); });
+            document.addEventListener('visibilitychange', function () { if (document.hidden && scanner && scanner.isScanning) stop(); });
+
+            $('qr-upload').addEventListener('click', function () { $('qr-file').click(); });
+            $('qr-file').addEventListener('change', function () {
+                var file = this.files && this.files[0];
+                this.value = '';
+                if (!file || busy) return;
+                busy = true;
+                $('qr-result').hidden = true;
+                say('이미지를 읽고 있습니다...');
+                stop().then(loadLib).then(function () {
+                    return new Html5Qrcode('qr-file-reader').scanFile(file, false).then(show, function () {
+                        say('이미지에서 QR코드를 찾지 못했습니다. QR 부분이 크고 선명하게 나오도록 다시 찍어 주세요.', true);
+                    });
+                }).catch(function () {
+                    say('QR 인식 도구를 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.', true);
+                }).then(function () { busy = false; });
+            });
+        })();
+        </script>
+    </section>
+
+    <!-- 방문자 댓글 -->
+    <section id="community-comments" class="py-14 bg-white px-4 border-t border-slate-200">
+        <style>
+            #community-comments .cc-wrap { max-width: 42rem; margin: 0 auto; color: #475569; font-size: 14px; line-height: 1.7; }
+            #community-comments h2 { color: #0f172a; font-size: 20px; font-weight: 800; margin-bottom: 4px; }
+            #community-comments [hidden] { display: none !important; }
+            #community-comments form { margin-top: 12px; display: flex; flex-direction: column; gap: 8px; }
+            #community-comments input[type=text], #community-comments textarea { width: 100%; border: 1px solid #cbd5e1; border-radius: 12px; padding: 10px 12px; font-size: 16px; color: #0f172a; background: #fff; }
+            #community-comments textarea { resize: vertical; min-height: 84px; }
+            #community-comments .cc-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; font-size: 12px; }
+            #community-comments .cc-btn { padding: 8px 16px; border-radius: 10px; border: 0; background: #4f46e5; color: #fff; font-weight: 800; font-size: 13px; cursor: pointer; }
+            #community-comments .cc-btn:disabled { opacity: .5; cursor: default; }
+            #community-comments .cc-hp { position: absolute; left: -9999px; width: 1px; height: 1px; }
+            #community-comments ul { list-style: none; margin: 0; padding: 0; }
+            #community-comments li { border-top: 1px solid #e2e8f0; padding: 12px 0; }
+            #community-comments li ul { margin: 8px 0 0 12px; padding-left: 12px; border-left: 3px solid #e0e7ff; }
+            #community-comments li li { border-top: 0; padding: 8px 0; }
+            #community-comments .cc-nick { font-weight: 800; color: #0f172a; margin-right: 8px; }
+            #community-comments time { font-size: 12px; color: #94a3b8; }
+            #community-comments .cc-text { white-space: pre-wrap; overflow-wrap: anywhere; color: #334155; margin: 4px 0 8px; }
+            #community-comments .cc-act { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 3px 10px; margin-right: 6px; font-size: 12px; color: #475569; cursor: pointer; }
+            #community-comments #cc-status { margin-top: 12px; font-weight: 700; }
+            #community-comments #cc-status.cc-error { color: #be123c; }
+        </style>
+        <div class="cc-wrap">
+            <h2>방문자 댓글 <span id="cc-total"></span></h2>
+            <p>서로를 존중하는 댓글을 남겨 주세요. 링크·광고·개인정보는 올릴 수 없으며, 운영 원칙에 어긋나는 글은 숨김 처리될 수 있습니다.</p>
+            <form id="cc-form" novalidate>
+                <input type="text" id="cc-nick" maxlength="12" placeholder="닉네임 (2~12자)" aria-label="닉네임" autocomplete="nickname">
+                <textarea id="cc-content" maxlength="300" placeholder="댓글을 입력해 주세요 (2~300자)" aria-label="댓글 내용"></textarea>
+                <input type="text" id="cc-website" class="cc-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <div class="cc-row">
+                    <label><input type="checkbox" id="cc-mask"> 닉네임 마스킹 (예: 행**)</label>
+                    <span><span id="cc-count">0</span>/300 <button type="submit" class="cc-btn" disabled>등록</button></span>
+                </div>
+            </form>
+            <p id="cc-status" role="status"></p>
+            <ul id="cc-list"></ul>
+            <button type="button" class="cc-btn" id="cc-more" hidden>댓글 더 보기</button>
+        </div>
+        <script>
+        (function () {
+            var API = '/api/comments';
+            var root = document.getElementById('community-comments');
+            var $ = function (id) { return root.querySelector('#' + id); };
+            var mainForm = $('cc-form');
+            var nextOffset = null;
+
+            function say(message, isError) {
+                $('cc-status').textContent = message || '';
+                $('cc-status').className = isError ? 'cc-error' : '';
+            }
+
+            function el(tag, text, className) {
+                var node = document.createElement(tag);
+                if (text !== undefined) node.textContent = text; // 사용자 입력은 항상 textContent (HTML 해석 안 함)
+                if (className) node.className = className;
+                return node;
+            }
+
+            function request(path, body) {
+                var options = body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : undefined;
+                return fetch(API + path, options).then(function (res) {
+                    return res.json().then(function (data) {
+                        if (!res.ok) throw new Error(data.error || '요청을 처리하지 못했습니다.');
+                        return data;
+                    }, function () { throw new Error('댓글 서버에 연결할 수 없습니다.'); });
+                }, function () { throw new Error('댓글 서버에 연결할 수 없습니다.'); });
+            }
+
+            function item(c, rootId) {
+                var li = el('li');
+                var head = el('div');
+                head.appendChild(el('span', c.nick, 'cc-nick'));
+                var time = el('time', new Date(c.createdAt).toLocaleString('ko-KR', { dateStyle: 'short', timeStyle: 'short' }));
+                time.dateTime = new Date(c.createdAt).toISOString();
+                head.appendChild(time);
+                li.appendChild(head);
+                li.appendChild(el('p', c.content, 'cc-text'));
+
+                var actions = el('div');
+                [[1, '👍 추천 ', 'up'], [-1, '👎 비추천 ', 'down']].forEach(function (v) {
+                    var button = el('button', v[1] + c[v[2]], 'cc-act');
+                    button.type = 'button';
+                    button.dataset.vote = v[2];
+                    button.addEventListener('click', function () {
+                        request('/' + c.id + '/vote', { value: v[0] }).then(function (counts) {
+                            actions.querySelector('[data-vote="up"]').textContent = '👍 추천 ' + counts.up;
+                            actions.querySelector('[data-vote="down"]').textContent = '👎 비추천 ' + counts.down;
+                            say('');
+                        }).catch(function (e) { say(e.message, true); });
+                    });
+                    actions.appendChild(button);
+                });
+                var reply = el('button', '답글', 'cc-act');
+                reply.type = 'button';
+                reply.addEventListener('click', function () { openReply(li, rootId || c.id); });
+                actions.appendChild(reply);
+                li.appendChild(actions);
+                return li;
+            }
+
+            function openReply(li, parentId) {
+                var open = root.querySelector('.cc-reply');
+                if (open) { var same = open.parentNode === li; open.remove(); if (same) return; }
+                var form = el('form', undefined, 'cc-reply');
+                var content = el('textarea');
+                content.maxLength = 300;
+                content.placeholder = '답글을 입력해 주세요 (닉네임은 위 입력칸 사용)';
+                content.setAttribute('aria-label', '답글 내용');
+                var send = el('button', '답글 등록', 'cc-btn');
+                send.type = 'submit';
+                form.appendChild(content);
+                form.appendChild(send);
+                form.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    submit(content, send, parentId);
+                });
+                li.insertBefore(form, li.querySelector(':scope > ul'));
+                content.focus();
+            }
+
+            function submit(content, button, parentId) {
+                var nick = $('cc-nick').value.trim();
+                var text = content.value.trim();
+                if (nick.length < 2) { say('닉네임을 2자 이상 입력해 주세요.', true); $('cc-nick').focus(); return; }
+                if (text.length < 2) { say('내용을 2자 이상 입력해 주세요.', true); content.focus(); return; }
+                button.disabled = true;
+                request('', { nick: nick, content: text, mask: $('cc-mask').checked, parentId: parentId, website: $('cc-website').value })
+                    .then(function () {
+                        content.value = '';
+                        $('cc-count').textContent = '0';
+                        return load(0).then(function () { say('등록되었습니다.'); });
+                    })
+                    .catch(function (e) { say(e.message, true); })
+                    .then(function () { button.disabled = false; });
+            }
+
+            function load(offset) {
+                return request('?offset=' + offset).then(function (data) {
+                    var list = $('cc-list');
+                    if (!offset) list.textContent = '';
+                    data.comments.forEach(function (c) {
+                        if (list.querySelector('[data-id="' + c.id + '"]')) return;
+                        var li = item(c);
+                        li.dataset.id = c.id;
+                        var children = data.replies.filter(function (r) { return r.parentId === c.id; });
+                        if (children.length) {
+                            var ul = el('ul');
+                            children.forEach(function (r) { ul.appendChild(item(r, c.id)); });
+                            li.appendChild(ul);
+                        }
+                        list.appendChild(li);
+                    });
+                    nextOffset = data.nextOffset;
+                    $('cc-more').hidden = nextOffset === null;
+                    $('cc-total').textContent = data.total + '개';
+                    mainForm.querySelector('button').disabled = false;
+                    say(data.total ? '' : '아직 댓글이 없습니다. 첫 댓글을 남겨 주세요.');
+                }).catch(function (e) { say(e.message, true); });
+            }
+
+            mainForm.addEventListener('submit', function (e) {
+                e.preventDefault();
+                submit($('cc-content'), mainForm.querySelector('button'), null);
+            });
+            $('cc-content').addEventListener('input', function () { $('cc-count').textContent = String(this.value.length); });
+            $('cc-more').addEventListener('click', function () { if (nextOffset !== null) load(nextOffset); });
+            load(0);
+        })();
+        </script>
+    </section>
+
     <!-- SEO 가이드: 로또 통계 분석 -->
     <section id="seo-guide-lotto" class="py-14 bg-white px-4 border-t border-slate-200">
         <style>

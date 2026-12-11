@@ -21,6 +21,7 @@
 import { Redis } from '@upstash/redis/cloudflare';
 import { handleGetLeaderboard } from './leaderboard';
 import { processExpeditionQueueBatch } from './queue-consumer';
+import { handleComments } from './comments';
 
 // ================= 1. 타입 정의 =================
 export interface ProblemTelemetry {
@@ -55,6 +56,7 @@ export interface Env {
     SERVER_HMAC_SECRET?: string;
     EXPEDITION_QUEUE: Queue<any>;
     DB: D1Database;
+    COMMENT_SALT?: string;
 }
 
 // ================= 2. 메인 워커 핸들러 =================
@@ -75,6 +77,11 @@ export default {
         // 라우트 2: 실시간 리더보드 조회 (GET /api/leaderboard?age=30대&country=KR)
         if (url.pathname === '/api/leaderboard' && request.method === 'GET') {
             return await handleGetLeaderboard(request, env);
+        }
+
+        // 라우트 3: 방문자 댓글 (GET/POST /api/comments, POST /api/comments/:id/vote)
+        if (url.pathname === '/api/comments' || url.pathname.startsWith('/api/comments/')) {
+            return await handleComments(request, env);
         }
 
         // 헬스체크

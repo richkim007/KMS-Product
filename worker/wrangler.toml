@@ -8,6 +8,12 @@ compatibility_flags = ["nodejs_compat"]
 #   { pattern = "loddo.co/api/*", zone_name = "loddo.co" }
 # ]
 
+# 댓글 API 만 사이트 도메인에 연결 (다른 /api/* 는 영향 없음)
+routes = [
+  { pattern = "loddo.co/api/comments*", zone_name = "loddo.co" },
+  { pattern = "www.loddo.co/api/comments*", zone_name = "loddo.co" }
+]
+
 # 2. Upstash Serverless Redis 환경 변수
 [vars]
 UPSTASH_REDIS_REST_URL = "https://your-upstash-redis-url.upstash.io"

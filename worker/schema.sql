@@ -41,3 +41,24 @@ ON expedition_records (country_code, total_duration_ms ASC);
 CREATE INDEX IF NOT EXISTS idx_records_session 
 ON expedition_records (session_id);
 
+-- 3. 방문자 댓글 (/api/comments)
+CREATE TABLE IF NOT EXISTS comments (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    parent_id INTEGER REFERENCES comments(id),      -- 답글이면 원댓글 id
+    nick TEXT NOT NULL,                             -- 마스킹 선택 시 마스킹된 값만 저장
+    content TEXT NOT NULL,
+    up INTEGER NOT NULL DEFAULT 0,
+    down INTEGER NOT NULL DEFAULT 0,
+    status TEXT NOT NULL DEFAULT 'visible',         -- 'hidden' 이면 노출 안 함
+    visitor_hash TEXT NOT NULL,                     -- IP 해시 (도배 방지)
+    created_at INTEGER NOT NULL                     -- Unix Epoch (ms)
+);
+CREATE INDEX IF NOT EXISTS idx_comments_parent ON comments (parent_id, id);
+CREATE INDEX IF NOT EXISTS idx_comments_visitor ON comments (visitor_hash, created_at);
+
+CREATE TABLE IF NOT EXISTS comment_votes (
+    comment_id INTEGER NOT NULL REFERENCES comments(id),
+    visitor_hash TEXT NOT NULL,
+    value INTEGER NOT NULL CHECK (value IN (1, -1)),
+    PRIMARY KEY (comment_id, visitor_hash)
+);
