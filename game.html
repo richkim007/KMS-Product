@@ -2859,7 +2859,7 @@
             $('stageIcon').textContent = done ? '🏆' : st.icon;
             $('stageDesc').textContent = done ? t('allClearedDesc', '모든 구간을 돌파했습니다! 완등 시간을 단축하여 전세계 1위를 굳혀보세요.') : st.desc;
             $('stageCard').className = 'rounded-3xl p-5 border ' + (st.rank === 2 && !done ? 'bg-gradient-to-br from-slate-900 to-red-950 border-red-900/70' : 'bg-gradient-to-br from-slate-900 to-indigo-950 border-indigo-900/60');
-            $('qNo').textContent = done ? t('doneLabel', '완료') : `${t('numberLabel', '번호')} ${Math.min(6, S.found.length + 1)}/6`;
+            if ($('qNo')) $('qNo').textContent = done ? t('doneLabel', '완료') : `${t('numberLabel', '번호')} ${Math.min(6, S.found.length + 1)}/6`;
 
             $('ballRow').innerHTML = range(6, i => {
                 const n = S.found[i];
