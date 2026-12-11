@@ -76,13 +76,14 @@
                     <p>회사는 로그인 없이 이용할 수 있는 방문자 댓글 서비스를 제공할 때 아래 정보를 처리합니다.</p>
                     <ul class="list-disc list-inside space-y-1 bg-slate-50 p-4 rounded-xl border border-slate-100">
                         <li><strong>이용자가 입력하는 항목:</strong> 닉네임, 댓글·답글 내용 (닉네임 마스킹을 선택하면 마스킹된 닉네임만 저장합니다)</li>
-                        <li><strong>자동으로 생성·저장되는 항목:</strong> 작성 일시, 추천·비추천 기록, 접속 IP 주소를 변환한 값(해시값). 댓글 데이터베이스에는 IP 주소 원문을 저장하지 않습니다.</li>
-                        <li><strong>처리 목적:</strong> 댓글 게시, 도배 및 중복 추천 방지, 부적절한 게시물 관리</li>
-                        <li><strong>보유 기간:</strong> 이용자의 삭제 요청 시 또는 댓글 서비스 종료 시까지. 관계 법령에 보존 의무가 있는 경우에는 해당 기간 동안 보관합니다.</li>
+                        <li><strong>자동으로 생성·저장되는 항목:</strong> 작성 일시, 추천·비추천 기록, 스팸·도배 방지를 위해 단방향 암호화(해시) 처리된 IP 식별값. 댓글 데이터베이스에는 IP 주소 원문을 저장하지 않습니다.</li>
+                        <li><strong>수집 및 이용 목적:</strong> 게시물 표시, 부정이용 및 자동화 스팸 게시물 차단, 서비스 안정성 유지, 중복 추천 방지, 부적절한 게시물 관리</li>
+                        <li><strong>보유 및 이용 기간:</strong> 이용자의 삭제 요청 시 또는 서비스 운영 목적 달성 시까지 (관련 법령에 보존 의무가 있는 경우 해당 기간까지)</li>
                         <li><strong>공개 범위:</strong> 닉네임, 댓글 내용, 작성 일시, 추천·비추천 수는 모든 방문자에게 공개됩니다.</li>
                         <li><strong>처리 위탁:</strong> Cloudflare, Inc. (댓글 서버 운영 및 데이터 저장). 국외에 있는 서버에서 처리될 수 있습니다.</li>
+                        <li><strong>데이터 처리 인프라(국외 이전) 안내:</strong> 안정적인 서비스 제공을 위해 댓글 데이터는 Cloudflare(Workers 및 D1 데이터베이스) 클라우드 인프라를 통해 저장·처리될 수 있으며, 이 과정에서 국외로 이전될 수 있습니다.</li>
                     </ul>
-                    <p>댓글에는 이름, 연락처, 계좌번호 등 개인정보를 적지 마시기 바랍니다. 댓글 삭제를 원하시면 작성 시각과 닉네임을 적어 <a href="mailto:contact@loddo.co" class="text-indigo-600 hover:underline">contact@loddo.co</a>로 요청해 주세요. 댓글 작성을 원하지 않으면 위 정보를 제공하지 않아도 되며, 서비스의 다른 기능은 그대로 이용할 수 있습니다.</p>
+                    <p>댓글에는 이름, 연락처, 계좌번호 등 개인정보를 적지 마시기 바랍니다. <strong>정보주체의 권리 행사:</strong> 본인이 작성한 댓글의 삭제나 처리 정지를 원하시면 작성 시각과 닉네임을 적어 <a href="/contact.html" class="text-indigo-600 hover:underline">문의 페이지</a> 또는 운영자 이메일 <a href="mailto:contact@loddo.co" class="text-indigo-600 hover:underline">contact@loddo.co</a>로 요청해 주세요. 댓글 작성을 원하지 않으면 위 정보를 제공하지 않아도 되며, 서비스의 다른 기능은 그대로 이용할 수 있습니다.</p>
                 </div>
             </section>
 
