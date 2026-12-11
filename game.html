@@ -133,15 +133,15 @@
 
     <!-- 헤더 -->
     <header class="bg-slate-950/90 backdrop-blur border-b border-slate-800 sticky top-0 z-40">
-        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-            <a href="/" class="flex items-center space-x-3">
+        <div class="max-w-6xl mx-auto px-4 py-2 min-h-16 flex flex-wrap items-center justify-between gap-2">
+            <a href="/" class="flex items-center space-x-2 sm:space-x-3">
                 <img src="/images/brand-logo.jpg" alt="KSS Global" class="w-9 h-9 rounded-full object-cover shadow-md border border-amber-300/80">
-                <span class="text-xl font-extrabold text-white tracking-tight" data-i18n="brandTitle">KMS 로또 랩</span>
-                <span class="text-xs bg-amber-500/10 text-amber-300 px-2 py-0.5 rounded font-semibold border border-amber-500/30 flex items-center gap-1">
+                <span class="text-base sm:text-xl font-extrabold text-white tracking-tight whitespace-nowrap" data-i18n="brandTitle">KMS 로또 랩</span>
+                <span class="text-xs bg-amber-500/10 text-amber-300 px-2 py-0.5 rounded font-semibold border border-amber-500/30 hidden lg:flex items-center gap-1">
                     <i class="fa-solid fa-infinity"></i><span data-i18n="brandBadge">INFINITE BRAIN</span>
                 </span>
             </a>
-            <div class="flex items-center space-x-2 sm:space-x-3">
+            <div class="flex items-center space-x-2 sm:space-x-3 ml-auto">
                 <!-- 🌐 8개 국어 글로벌 다국어 전환 드롭다운 -->
                 <div class="relative">
                     <select id="langSelect" onchange="switchLanguage(this.value)"
@@ -161,7 +161,7 @@
                 <!-- 프로필(국가/연령대) 버튼 -->
                 <button onclick="openNickModal()" class="flex items-center space-x-1.5 bg-slate-900 hover:bg-slate-800 border border-slate-700 px-2.5 py-1 rounded-xl text-xs font-bold text-white transition shadow-sm">
                     <span id="navMyFlag" class="text-base">🇰🇷</span>
-                    <span id="navMyAgeBadge" class="bg-indigo-600/60 text-indigo-200 text-[10px] px-1.5 py-0.2 rounded font-extrabold">40대</span>
+                    <span id="navMyAgeBadge" class="bg-indigo-600/60 text-indigo-200 text-[10px] px-1.5 py-0.2 rounded font-extrabold whitespace-nowrap">40대</span>
                     <span id="navMyNick" class="hidden sm:inline">알파인_도전자</span>
                     <i class="fa-solid fa-gear text-[10px] text-slate-400 ml-0.5"></i>
                 </button>

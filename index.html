@@ -435,27 +435,27 @@
     <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-40 transition-all shadow-xs">
         <div class="max-w-7xl mx-auto px-3 sm:px-4 py-2 sm:py-2.5 flex flex-col lg:flex-row items-center justify-between gap-2.5 lg:gap-4">
             <!-- 1) 상단 바 (모바일) / 좌측 영역 (데스크톱): 로고 & 모바일 계정 영역 -->
-            <div class="flex items-center justify-between w-full lg:w-auto flex-shrink-0">
-                <a href="https://www.loddo.co" class="flex items-center space-x-2.5 group">
+            <div class="flex flex-wrap items-center justify-between gap-2 w-full lg:w-auto flex-shrink-0">
+                <a href="https://www.loddo.co" class="flex items-center space-x-2 sm:space-x-2.5 group">
                     <img src="/images/brand-logo.jpg" alt="KSS Global"
                         class="w-9 h-9 sm:w-10 sm:h-10 rounded-full object-cover shadow-sm border border-amber-300/80 group-hover:scale-105 transition-transform">
                     <div class="flex flex-col">
                         <div class="flex items-center space-x-1.5">
-                            <span class="text-lg sm:text-xl font-black text-slate-900 tracking-tight leading-tight">KMS 로또 랩</span>
-                            <span class="text-[10px] bg-indigo-50 text-indigo-700 px-1.5 py-0.5 rounded font-bold border border-indigo-200 leading-none whitespace-nowrap">www.loddo.co</span>
+                            <span class="text-base sm:text-xl font-black text-slate-900 tracking-tight leading-tight whitespace-nowrap">KMS 로또 랩</span>
+                            <span class="hidden sm:inline text-[10px] bg-indigo-50 text-indigo-700 px-1.5 py-0.5 rounded font-bold border border-indigo-200 leading-none whitespace-nowrap">www.loddo.co</span>
                         </div>
                         <span class="text-[10px] text-slate-400 font-medium hidden sm:inline leading-none mt-0.5">빅데이터 로또 분석 포털</span>
                     </div>
                 </a>
 
                 <!-- 모바일용 로그인/계정 상태 영역 (LG 미만 전용) -->
-                <div class="flex lg:hidden items-center space-x-1.5">
+                <div class="flex lg:hidden items-center space-x-1.5 ml-auto">
                     <a href="#reviews"
-                        class="text-[11px] font-black text-amber-900 bg-gradient-to-r from-amber-100 to-yellow-100 hover:from-amber-200 hover:to-yellow-200 border border-amber-300 px-2 py-1.5 rounded-xl transition flex items-center space-x-1 shadow-2xs">
+                        class="text-[11px] font-black text-amber-900 bg-gradient-to-r from-amber-100 to-yellow-100 hover:from-amber-200 hover:to-yellow-200 border border-amber-300 px-1.5 sm:px-2 py-1.5 rounded-xl transition flex items-center space-x-1 shadow-2xs whitespace-nowrap">
                         <i class="fa-solid fa-trophy text-amber-600 text-[10px]"></i>
                         <span>당첨후기</span>
                     </a>
-                    <div class="flex items-center space-x-1.5" id="headerAuthAreaMobile">
+                    <div class="flex items-center space-x-1.5 whitespace-nowrap" id="headerAuthAreaMobile">
                     <button onclick="openModal('authModal')"
                         class="text-xs font-bold text-slate-700 hover:text-indigo-600 px-2.5 py-1.5 transition">
                         로그인
@@ -465,6 +465,7 @@
                         무료 조합
                     </a>
                 </div>
+            </div>
             </div>
 
             <!-- 2) 중앙 영역: 2줄 4열 둥근 사각형 카드/버튼 그리드 내비게이션 바 -->
@@ -548,6 +549,7 @@
                     무료 조합 생성
                 </a>
             </div>
+        </div>
         </div>
     </header>
 
