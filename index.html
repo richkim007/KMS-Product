@@ -1874,7 +1874,7 @@
     </section>
 
     <!-- 방문자 댓글 -->
-    <section id="community-comments" class="py-14 bg-white px-4 border-t border-slate-200">
+    <section id="community-comments" class="py-14 bg-white px-4 border-t border-slate-200" hidden>
         <style>
             #community-comments .cc-wrap { max-width: 42rem; margin: 0 auto; color: #475569; font-size: 14px; line-height: 1.7; }
             #community-comments h2 { color: #0f172a; font-size: 20px; font-weight: 800; margin-bottom: 4px; }
@@ -2031,6 +2031,7 @@
                     $('cc-more').hidden = nextOffset === null;
                     $('cc-total').textContent = data.total + '개';
                     mainForm.querySelector('button').disabled = false;
+                    root.hidden = false; // 댓글 서버가 응답할 때만 섹션 노출
                     say(data.total ? '' : '아직 댓글이 없습니다. 첫 댓글을 남겨 주세요.');
                 }).catch(function (e) { say(e.message, true); });
             }
