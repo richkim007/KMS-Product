@@ -6,12 +6,12 @@
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5233662112451732" crossorigin="anonymous"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>히말라야 로또 원정대 - 전세계 국가·연령별 타임어택 두뇌 랭킹전 | KMS 로또 랩</title>
+    <title>히말라야 로또 원정대 - 내 두뇌 기록 측정 타임어택 | KMS 로또 랩</title>
     <meta name="description"
-        content="1억 명이 동시에 접속해도 100% 다른 무한 문제 출제! 10대부터 100세까지 연령별 리그 탑재! 푼 문제는 절대 다시 나오지 않는 전세계 출퇴근 10분 두뇌 스피드런 챌린지.">
+        content="수열·도형·연산 퍼즐로 6개 캠프를 오르는 10분 두뇌 타임어택. 완등 시간과 정답률을 이 브라우저에 저장해 내 최고 기록을 경신해 보세요.">
     <link rel="canonical" href="https://loddo.co/game">
-    <meta property="og:title" content="히말라야 로또 원정대 - 전세계 연령별·국가별 타임어택 랭킹전">
-    <meta property="og:description" content="1억 명이 접속해도 모두 다른 문제! 10대부터 100대까지 세대별 자존심 대결! 푼 문제는 평생 중복 없음.">
+    <meta property="og:title" content="히말라야 로또 원정대 - 내 두뇌 기록 측정 타임어택">
+    <meta property="og:description" content="푼 문제는 다시 나오지 않는 10분 두뇌 퍼즐. 내 최고 기록에 도전해 보세요.">
     <meta property="og:url" content="https://loddo.co/game">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -103,33 +103,11 @@
 <body class="bg-slate-950 text-slate-200 flex flex-col min-h-screen">
     <!-- 비사행성 상단 공지 바 -->
     <div class="bg-slate-900 text-slate-400 text-xs py-2 px-4 text-center border-b border-slate-800">
-        <span data-i18n="topNotice">🧠 본 게임은 <strong class="text-slate-200">100% 무료 무한 절차적 생성 두뇌 콘텐츠</strong>이며, 1억 명이 접속해도 서로 다른 문제가 출제되고 이전에 푼 문제는 영구 배제됩니다.</span>
+        <span data-i18n="topNotice">🧠 본 게임은 <strong class="text-slate-200">100% 무료 두뇌 퍼즐 콘텐츠</strong>이며, 문제는 자동 생성되고 이전에 푼 문제는 다시 출제되지 않습니다.</span>
     </div>
 
     <!-- 🚀 차세대 메타버스 & 로블록스 독립 프로젝트 전환 안내 바 -->
-    <div class="bg-gradient-to-r from-indigo-950 via-purple-950 to-indigo-950 border-b border-indigo-700/50 py-1.5 px-4 text-xs text-center flex flex-wrap items-center justify-center gap-2">
-        <span class="bg-gradient-to-r from-amber-400 to-orange-500 text-slate-950 font-black px-2 py-0.5 rounded text-[10px] uppercase">Roadmap Notice</span>
-        <span class="text-indigo-200">본 히말라야 타임어택 고도화 버전은 <strong>3D 메타버스 & 로블록스(Roblox) 플랫폼 독립 프로젝트</strong>로 분리 개발 중인 연구용 프로토타입입니다.</span>
-        <a href="/" class="text-amber-300 hover:text-white underline font-bold ml-1">loddo.co 메인 웹사이트로 이동 &rarr;</a>
-    </div>
-
-    <!-- 🔥 일일 전세계 랭킹 마감 카운트다운 바 -->
-    <div class="bg-gradient-to-r from-red-950 via-indigo-950 to-slate-950 border-b border-red-900/40 px-4 py-2 text-xs">
-        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
-            <div class="flex items-center space-x-2">
-                <span class="inline-block w-2.5 h-2.5 bg-red-500 rounded-full pulse-dot"></span>
-                <span class="font-extrabold text-amber-300" data-i18n="dailyChampionship">🔥 [전세계 연령별·국가별 랭킹전]</span>
-                <span class="text-slate-300" data-i18n="dailyChampionshipDesc">오늘 밤 <b class="text-white">22:00</b> 최단 시간 순위 마감 및 세대별 챔피언 발표:</span>
-            </div>
-            <div class="flex items-center space-x-3">
-                <div class="bg-black/60 border border-red-500/40 rounded-lg px-2.5 py-1 font-mono font-black text-amber-300 tracking-wider text-sm flex items-center space-x-1 shadow-inner">
-                    <i class="fa-regular fa-clock text-xs text-red-400 mr-1"></i>
-                    <span id="dailyCountdown">00:00:00</span>
-                </div>
-                <a href="#leaderboard" class="text-xs text-sky-300 hover:text-white underline font-semibold transition" data-i18n="viewLeaderboard">순위표 보기</a>
-            </div>
-        </div>
-    </div>
+    
 
     <!-- 헤더 -->
     <header class="bg-slate-950/90 backdrop-blur border-b border-slate-800 sticky top-0 z-40">
@@ -169,25 +147,13 @@
                     <a href="/" class="hover:text-white transition" data-i18n="navHome">홈으로</a>
                     <a href="#leaderboard" class="text-amber-300 font-bold hover:text-amber-200 transition flex items-center space-x-1">
                         <i class="fa-solid fa-trophy text-xs"></i>
-                        <span data-i18n="navLeaderboard">연령별 랭킹</span>
+                        <span data-i18n="navLeaderboard">내 기록</span>
                     </a>
                     <a href="#how" class="hover:text-white transition" data-i18n="navHow">게임 방법</a>
                 </nav>
             </div>
         </div>
     </header>
-
-    <!-- 실시간 글로벌 등반 Ticker -->
-    <div class="bg-slate-900/60 border-b border-slate-800/80 py-1.5 px-4 text-xs overflow-hidden">
-        <div class="max-w-6xl mx-auto flex items-center space-x-3">
-            <span class="text-[10px] font-bold uppercase tracking-wider bg-indigo-600/30 text-indigo-300 px-2 py-0.5 rounded border border-indigo-500/40 shrink-0">
-                <i class="fa-solid fa-satellite-dish mr-1 text-emerald-400"></i>LIVE FEED
-            </span>
-            <div id="liveFeedText" class="truncate text-slate-300 font-medium transition-opacity duration-300">
-                🇰🇷 대한민국 30대 [설산의_알고리즘]님이 총 8분 42초의 기록으로 전세계 1위 수성 중!
-            </div>
-        </div>
-    </div>
 
     <!-- 히어로 -->
     <section class="relative overflow-hidden bg-gradient-to-b from-indigo-950 via-slate-950 to-slate-950 px-4 pt-8 pb-5">
@@ -196,18 +162,17 @@
         <div class="max-w-6xl mx-auto text-center relative z-10">
             <div class="flex flex-wrap items-center justify-center gap-2 mb-3">
                 <span class="text-xs font-bold text-amber-300 bg-amber-500/10 border border-amber-500/30 px-3 py-1 rounded-full flex items-center gap-1.5 shadow-sm">
-                    <i class="fa-solid fa-infinity text-amber-400"></i> <span data-i18n="heroBadge1">1억 명 동시 접속도 100% 다른 문제 (영구 중복 없음)</span>
+                    <i class="fa-solid fa-infinity text-amber-400"></i> <span data-i18n="heroBadge1">풀 때마다 새로운 문제 (푼 문제는 다시 안 나옴)</span>
                 </span>
                 <span class="text-xs font-bold text-sky-300 bg-sky-500/10 border border-sky-500/30 px-3 py-1 rounded-full">
                     <span data-i18n="heroBadge2">🚇 출퇴근 10분 통근 챌린지</span>
                 </span>
             </div>
             <h1 class="text-3xl sm:text-5xl font-black text-white mt-1 tracking-tight">
-                <span data-i18n="heroTitlePrefix">히말라야</span> <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-sky-200 to-indigo-300" data-i18n="heroTitleGrad">연령별·국가별 타임어택</span>
+                <span data-i18n="heroTitlePrefix">히말라야</span> <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-sky-200 to-indigo-300" data-i18n="heroTitleGrad">두뇌 타임어택</span>
             </h1>
             <p class="text-sm sm:text-base text-slate-400 mt-2.5 max-w-2xl mx-auto leading-relaxed" data-i18n="heroDesc">
-                <strong>10대부터 100세까지</strong> 각 세대의 명예를 걸고 맞붙는 두뇌 스피드런!<br class="hidden sm:inline">
-                내가 이미 한 번 푼 문제는 <strong>평생 다시 나오지 않으며</strong>, 전세계 참가자들의 <strong class="text-emerald-400">실시간 평균 풀이 시간</strong>을 실시간으로 돌파하세요.
+                6개 캠프를 오르며 푸는 <strong>두뇌 스피드런</strong>! 이미 푼 문제는 다시 나오지 않으며, <strong class="text-emerald-400">내 최고 기록</strong>을 경신해 보세요.
             </p>
 
             <!-- 내 프로필 & 영구 누적 통계 바 -->
@@ -215,12 +180,12 @@
                 <span class="text-slate-400" data-i18n="myProfileLabel">나의 프로필:</span>
                 <span id="heroMyFlag" class="text-base">🇰🇷</span>
                 <span id="heroMyCountryName" class="font-bold text-slate-200">대한민국</span>
-                <span id="heroMyAgePill" class="bg-indigo-600/80 text-white font-extrabold px-2 py-0.5 rounded-full text-[11px]">40대 리그</span>
+                <span id="heroMyAgePill" class="bg-indigo-600/80 text-white font-extrabold px-2 py-0.5 rounded-full text-[11px]">40대</span>
                 <b id="heroMyNick" class="text-amber-300">알파인_도전자</b>
                 <button onclick="openNickModal()" class="text-sky-400 hover:text-sky-300 underline font-semibold ml-1" data-i18n="btnChange">변경</button>
                 <span class="text-slate-600">|</span>
-                <span class="text-slate-400" data-i18n="myAgeRankLabel">내 연령대 순위:</span>
-                <b id="heroMyAgeRank" class="text-amber-300">- 위</b>
+                <span class="text-slate-400" data-i18n="myAgeRankLabel">내 최고 기록:</span>
+                <b id="heroMyBest" class="text-amber-300">-</b>
                 <span class="text-slate-600">|</span>
                 <span class="text-slate-400" data-i18n="noDupLabel">영구 중복 배제:</span>
                 <span class="text-emerald-300 font-mono font-bold" id="heroSolvedCount">- 해결</span>
@@ -232,7 +197,7 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
             <!-- 좌측: 맵 & 스톱워치 & 상태 -->
             <div class="lg:col-span-6 space-y-4 order-2 lg:order-1">
-                <!-- ⚡ 실시간 스톱워치 & 전세계 평균 비교 HUD -->
+                <!-- ⚡ 실시간 스톱워치 & 내 기록 HUD -->
                 <div class="bg-gradient-to-r from-slate-950 via-slate-900 to-slate-950 border-2 border-amber-500/50 rounded-2xl p-4 shadow-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
                     <div>
                         <div class="text-[10px] font-bold text-amber-400 flex items-center gap-1.5">
@@ -245,11 +210,11 @@
                     </div>
                     <div class="sm:text-right border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-800 w-full sm:w-auto">
                         <div class="text-[11px] text-slate-400 flex sm:justify-end items-center gap-1">
-                            <i class="fa-solid fa-users text-indigo-400"></i>
-                            <span data-i18n="worldAvgTimeBanner">전세계 평균 완등 시간: <b class="text-white">약 11~14분</b></span>
+                            <i class="fa-solid fa-clock text-indigo-400"></i>
+                            <span data-i18n="worldAvgTimeBanner">권장 완등 시간: <b class="text-white">약 11~14분</b></span>
                         </div>
                         <div id="paceText" class="text-xs font-black text-emerald-400 mt-1">
-                            ⏱️ 1위 기록(8분 42초) 대비 페이스 측정 준비
+                            ⏱️ 페이스 측정 준비
                         </div>
                     </div>
                 </div>
@@ -330,8 +295,8 @@
                     </div>
                     <!-- 라이벌 추적 표시 -->
                     <div id="rivalPill" class="absolute bottom-3 right-3 bg-slate-950/90 border border-amber-500/50 rounded-xl px-3 py-1.5 text-xs text-right shadow-lg z-25">
-                        <div class="text-[10px] text-amber-300 font-bold flex items-center justify-end gap-1"><i class="fa-solid fa-stopwatch text-amber-400"></i><span data-i18n="rivalLabel">내 연령대 라이벌</span></div>
-                        <div id="rivalText" class="font-extrabold text-white text-xs">🇺🇸 40대 Apex (9분 18초)</div>
+                        <div class="text-[10px] text-amber-300 font-bold flex items-center justify-end gap-1"><i class="fa-solid fa-stopwatch text-amber-400"></i><span data-i18n="rivalLabel">내 최고 기록</span></div>
+                        <div id="rivalText" class="font-extrabold text-white text-xs">-</div>
                     </div>
                 </div>
 
@@ -374,7 +339,7 @@
                         </div>
                         <div class="text-xs text-slate-400 flex items-center gap-2.5">
                             <span class="text-[11px] text-slate-400 bg-slate-950 px-2 py-1 rounded-lg border border-slate-800">
-                                👥 <span data-i18n="worldAvgLabel">전세계 평균:</span> <b id="globalAvgBadge" class="text-emerald-400 font-mono font-bold">18.2초</b>
+                                ⏱️ <span data-i18n="worldAvgLabel">내 평균:</span> <b id="globalAvgBadge" class="text-emerald-400 font-mono font-bold">-</b>
                             </span>
                             <span class="bg-slate-950 px-2.5 py-1 rounded-lg border border-slate-800 text-amber-300 font-mono font-bold">
                                 <i class="fa-regular fa-clock text-xs mr-1 text-slate-400"></i><span id="qTimer">0.0</span><span data-i18n="secUnit">초</span>
@@ -438,152 +403,20 @@
             </div>
         </div>
 
-        <!-- 🏆 전세계 연령별·국가별 최단시간 랭킹 보드 -->
-        <section id="leaderboard" class="bg-slate-900 border border-slate-800 rounded-3xl p-5 sm:p-7 space-y-6">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800 pb-5">
-                <div>
-                    <div class="flex items-center space-x-2">
-                        <span class="text-2xl">🌍</span>
-                        <h2 class="text-xl font-black text-white" data-i18n="boardTitle">전세계 연령별·국가별 랭킹 보드</h2>
-                    </div>
-                    <p class="text-xs text-slate-400 mt-1" data-i18n="boardSubtitle">
-                        <b>10대부터 100세까지!</b> 매일 밤 <b>22:00 (KST)</b> 마감 및 연령대별 챔피언 발표!
-                    </p>
+        <!-- 🏆 내 두뇌 최고 기록 (이 브라우저에만 저장) -->
+        <section id="leaderboard" class="bg-slate-900 border border-slate-800 rounded-3xl p-5 sm:p-7 space-y-4">
+            <div class="border-b border-slate-800 pb-4">
+                <div class="flex items-center space-x-2">
+                    <span class="text-2xl">🏔️</span>
+                    <h2 class="text-xl font-black text-white" data-i18n="boardTitle">내 두뇌 최고 기록</h2>
                 </div>
-                <!-- 탭 버튼 & 정렬 토글 -->
-                <div class="flex flex-wrap items-center gap-2">
-                    <div class="flex bg-slate-950 p-1 rounded-xl border border-slate-800 text-xs font-bold">
-                        <button onclick="setSortMode('time')" id="sortTimeBtn" class="px-3 py-1.5 rounded-lg bg-amber-400 text-slate-950 font-black transition" data-i18n="sortTimeBtn">
-                            ⚡ 최단 시간 순 (추천)
-                        </button>
-                        <button onclick="setSortMode('points')" id="sortPointsBtn" class="px-3 py-1.5 rounded-lg text-slate-400 hover:text-white transition" data-i18n="sortPointsBtn">
-                            🏆 종합 점수 순
-                        </button>
-                    </div>
-                    <div class="flex bg-slate-950 p-1 rounded-xl border border-slate-800 text-xs font-bold">
-                        <button onclick="switchTab('daily')" id="tabBtnDaily" class="px-3 py-1.5 rounded-lg bg-indigo-600 text-white transition" data-i18n="tabDaily">
-                            오늘의 랭킹
-                        </button>
-                        <button onclick="switchTab('country')" id="tabBtnCountry" class="px-3 py-1.5 rounded-lg text-slate-400 hover:text-white transition" data-i18n="tabCountry">
-                            🚩 국가 대항전
-                        </button>
-                        <button onclick="switchTab('my')" id="tabBtnMy" class="px-3 py-1.5 rounded-lg text-slate-400 hover:text-white transition" data-i18n="tabMy">
-                            내 기록
-                        </button>
-                    </div>
-                </div>
+                <p class="text-xs text-slate-400 mt-1" data-i18n="boardSubtitle">완등 기록은 이 브라우저에만 저장됩니다.</p>
             </div>
-
-            <!-- TAB 1: 오늘의 전세계 실시간 TOP 10 (연령별 필터 탑재) -->
-            <div id="tabContentDaily" class="space-y-4">
-                <!-- 🎂 연령별 필터 바 (10대 ~ 100대) -->
-                <div class="bg-slate-950/80 p-2.5 rounded-2xl border border-slate-800">
-                    <div class="text-[11px] font-bold text-slate-400 mb-2 flex items-center justify-between">
-                        <span data-i18n="ageLeagueTitle"><i class="fa-solid fa-filter mr-1 text-amber-400"></i>연령별 리그 선택 (내 세대 자존심 대결):</span>
-                        <span class="text-slate-500 font-normal" data-i18n="ageLeagueSub">선택한 연령대만 필터링됩니다</span>
-                    </div>
-                    <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1 text-xs font-bold" id="ageFilterBar">
-                        <button onclick="setAgeFilter('ALL')" id="ageBtn_ALL" class="px-3 py-1.5 rounded-xl bg-amber-400 text-slate-950 whitespace-nowrap transition" data-i18n="ageAll">
-                            🌐 전체 통합
-                        </button>
-                        <button onclick="setAgeFilter('10대')" id="ageBtn_10대" class="px-2.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 whitespace-nowrap transition">
-                            🎒 10대
-                        </button>
-                        <button onclick="setAgeFilter('20대')" id="ageBtn_20대" class="px-2.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 whitespace-nowrap transition">
-                            🔥 20대
-                        </button>
-                        <button onclick="setAgeFilter('30대')" id="ageBtn_30대" class="px-2.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 whitespace-nowrap transition">
-                            💼 30대
-                        </button>
-                        <button onclick="setAgeFilter('40대')" id="ageBtn_40대" class="px-2.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 whitespace-nowrap transition">
-                            🌲 40대
-                        </button>
-                        <button onclick="setAgeFilter('50대')" id="ageBtn_50대" class="px-2.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 whitespace-nowrap transition">
-                            ☕ 50대
-                        </button>
-                        <button onclick="setAgeFilter('60대')" id="ageBtn_60대" class="px-2.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 whitespace-nowrap transition">
-                            🏔️ 60대
-                        </button>
-                        <button onclick="setAgeFilter('70대')" id="ageBtn_70대" class="px-2.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 whitespace-nowrap transition">
-                            🌿 70대
-                        </button>
-                        <button onclick="setAgeFilter('80대')" id="ageBtn_80대" class="px-2.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 whitespace-nowrap transition">
-                            🍁 80대
-                        </button>
-                        <button onclick="setAgeFilter('90대')" id="ageBtn_90대" class="px-2.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 whitespace-nowrap transition">
-                            ✨ 90대
-                        </button>
-                        <button onclick="setAgeFilter('100대')" id="ageBtn_100대" class="px-2.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 whitespace-nowrap transition">
-                            👑 100세+
-                        </button>
-                    </div>
-                </div>
-
-                <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400 px-1">
-                    <span id="rankSortGuideText"><span data-i18n="sortGuidePrefix">⏱️ 정렬: <b>최고 도달 고도</b> ➔ <b>가장 빠른 완등 시간</b> | 전세계 참가자 평균 문제 풀이:</span> <b id="globalAvgLeaderboardBadge" class="text-emerald-400">18.2초</b></span>
-                    <button onclick="refreshLeaderboard(true)" class="text-indigo-400 hover:text-indigo-300 font-semibold flex items-center gap-1">
-                        <i class="fa-solid fa-arrows-rotate text-[10px]"></i><span data-i18n="btnRefresh">새로고침</span>
-                    </button>
-                </div>
-                <div class="overflow-x-auto">
-                    <table class="w-full text-xs text-left">
-                        <thead class="text-slate-400 border-b border-slate-800 bg-slate-950/60 font-bold">
-                            <tr>
-                                <th class="py-3 px-3" data-i18n="thRank">순위</th>
-                                <th class="py-3 px-3" data-i18n="thAge">연령 리그</th>
-                                <th class="py-3 px-3" data-i18n="thCountry">국가</th>
-                                <th class="py-3 px-3" data-i18n="thNick">등반가 닉네임</th>
-                                <th class="py-3 px-3" data-i18n="thAlt">최고 도달</th>
-                                <th class="py-3 px-3 text-center text-amber-300" data-i18n="thTime">⏱️ 완등 소요 시간</th>
-                                <th class="py-3 px-3 text-center" data-i18n="thSpeed">평균 풀이 속도</th>
-                                <th class="py-3 px-3 text-center" data-i18n="thIq">두뇌 등급</th>
-                                <th class="py-3 px-3 text-right" data-i18n="thAction">도전</th>
-                            </tr>
-                        </thead>
-                        <tbody id="globalTableBody" class="divide-y divide-slate-800/60">
-                            <!-- JS 렌더 -->
-                        </tbody>
-                    </table>
-                </div>
-                <!-- 내 순위 요약 배너 -->
-                <div id="myRankBanner" class="bg-gradient-to-r from-amber-500/10 via-indigo-500/10 to-slate-950 border border-amber-500/30 rounded-2xl p-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs">
-                    <div class="flex items-center space-x-3 text-left">
-                        <span class="text-3xl">🚇</span>
-                        <div>
-                            <div class="font-extrabold text-white text-sm">
-                                <span data-i18n="bannerMyRankTitle">나의 오늘 통근 순위:</span> <span id="bannerMyRankText" class="text-amber-300">-</span>
-                                <span id="bannerMyAgeRankBadge" class="ml-2 bg-indigo-600/80 text-white px-2 py-0.5 rounded text-xs font-bold">-</span>
-                            </div>
-                            <div class="text-slate-400 mt-0.5" id="bannerMyDiffText" data-i18n="bannerCommuteTip">
-                                출퇴근 10분 동안 집중하여 완등 시간을 단축해 보세요!
-                            </div>
-                        </div>
-                    </div>
-                    <button onclick="document.getElementById('ansInput').focus(); window.scrollTo({top: 400, behavior: 'smooth'});"
-                        class="px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black shadow-md transition whitespace-nowrap" data-i18n="bannerBtnSpeedrun">
-                        🔥 지금 시간 단축 도전하기
-                    </button>
-                </div>
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400 px-1">
+                <span data-i18n="myRecordDesc">이 브라우저에 저장된 나의 최고 스피드런 기록 5개</span>
+                <button onclick="openNickModal()" class="text-amber-400 hover:text-amber-300 font-bold" data-i18n="btnChangeProfile">국가/연령/닉네임 변경</button>
             </div>
-
-            <!-- TAB 2: 국가 대항전 (Country Speedrun Battle) -->
-            <div id="tabContentCountry" class="hidden space-y-4">
-                <div class="text-xs text-slate-400 px-1" data-i18n="countryDesc">
-                    전세계 국가별 완등 속도, 참가자 수, 종합 원정력 랭킹
-                </div>
-                <div id="countryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-                    <!-- JS 렌더 -->
-                </div>
-            </div>
-
-            <!-- TAB 3: 나의 기록 (My Records) -->
-            <div id="tabContentMy" class="hidden space-y-4">
-                <div class="flex items-center justify-between text-xs text-slate-400 px-1">
-                    <span data-i18n="myRecordDesc">이 브라우저에 저장된 나의 역대 최고 스피드런 기록 (영구 중복 배제 적용)</span>
-                    <button onclick="openNickModal()" class="text-amber-400 hover:text-amber-300 font-bold" data-i18n="btnChangeProfile">국가/연령/닉네임 변경</button>
-                </div>
-                <div id="hallList" class="text-sm"></div>
-            </div>
+            <div id="hallList" class="text-sm"></div>
         </section>
 
         <!-- 게임 방법 -->
@@ -592,13 +425,13 @@
             <div class="grid sm:grid-cols-3 gap-4 text-xs leading-relaxed">
                 <div class="bg-slate-950/60 border border-slate-800 rounded-2xl p-4">
                     <div class="text-2xl mb-2">♾️</div>
-                    <div class="font-bold text-white text-sm mb-1" data-i18n="guide1Title">1. 1억 명 동시 접속 무한 생성</div>
-                    <p class="text-slate-400" data-i18n="guide1Desc">수학적 알고리즘으로 무한 조합을 생성하므로 누구도 같은 문제를 받지 않으며, 내가 한 번 푼 문제는 평생 다시 출제되지 않습니다.</p>
+                    <div class="font-bold text-white text-sm mb-1" data-i18n="guide1Title">1. 매번 새로 만드는 문제</div>
+                    <p class="text-slate-400" data-i18n="guide1Desc">알고리즘으로 문제를 만들며, 한 번 푼 문제는 이 브라우저에서 다시 출제되지 않습니다.</p>
                 </div>
                 <div class="bg-slate-950/60 border border-slate-800 rounded-2xl p-4">
                     <div class="text-2xl mb-2">🎂</div>
-                    <div class="font-bold text-white text-sm mb-1" data-i18n="guide2Title">2. 10대부터 100세까지 연령 리그</div>
-                    <p class="text-slate-400" data-i18n="guide2Desc">10대 청소년, 2030 청년, 4050 중장년, 60~100대 실버 어르신까지 각 세대별 최단 시간 챔피언에 등극할 수 있습니다.</p>
+                    <div class="font-bold text-white text-sm mb-1" data-i18n="guide2Title">2. 내 기록 측정</div>
+                    <p class="text-slate-400" data-i18n="guide2Desc">완등 시간·도달 구간·정답률이 이 브라우저에 저장되어 이전 기록과 비교할 수 있습니다.</p>
                 </div>
                 <div class="bg-slate-950/60 border border-slate-800 rounded-2xl p-4">
                     <div class="text-2xl mb-2">🚇</div>
@@ -645,8 +478,8 @@
         <div class="bg-slate-900 border border-slate-700 rounded-3xl p-6 max-w-sm w-full space-y-4">
             <div class="text-center">
                 <div class="text-3xl mb-1">🌍</div>
-                <h3 class="text-lg font-black text-white" data-i18n="profileModalTitle">원정대 프로필 & 리그 설정</h3>
-                <p class="text-xs text-slate-400 mt-1" data-i18n="profileModalSub">소속 국가와 연령대별 랭킹전에 등재될 정보입니다.</p>
+                <h3 class="text-lg font-black text-white" data-i18n="profileModalTitle">원정대 프로필 설정</h3>
+                <p class="text-xs text-slate-400 mt-1" data-i18n="profileModalSub">이 브라우저의 내 기록에 표시할 정보입니다.</p>
             </div>
             <div>
                 <label class="block text-xs text-slate-400 mb-1.5 font-bold" data-i18n="profileCountryLabel">소속 국가</label>
@@ -663,18 +496,18 @@
                 </select>
             </div>
             <div>
-                <label class="block text-xs text-slate-400 mb-1.5 font-bold" data-i18n="profileAgeLabel">연령대 (부문 리그)</label>
+                <label class="block text-xs text-slate-400 mb-1.5 font-bold" data-i18n="profileAgeLabel">연령대</label>
                 <select id="userAgeSelect" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2.5 text-sm text-amber-300 font-bold outline-none">
-                    <option value="10대">🎒 10대 청소년 리그</option>
-                    <option value="20대">🔥 20대 청년 리그</option>
-                    <option value="30대">💼 30대 리그</option>
-                    <option value="40대" selected>🌲 40대 리그</option>
-                    <option value="50대">☕ 50대 리그</option>
-                    <option value="60대">🏔️ 60대 시니어 리그</option>
-                    <option value="70대">🌿 70대 실버 리그</option>
-                    <option value="80대">🍁 80대 황혼 리그</option>
-                    <option value="90대">✨ 90대 리그</option>
-                    <option value="100대">👑 100세+ 백수(百壽) 리그</option>
+                    <option value="10대">🎒 10대 청소년</option>
+                    <option value="20대">🔥 20대 청년</option>
+                    <option value="30대">💼 30대</option>
+                    <option value="40대" selected>🌲 40대</option>
+                    <option value="50대">☕ 50대</option>
+                    <option value="60대">🏔️ 60대 시니어</option>
+                    <option value="70대">🌿 70대 실버</option>
+                    <option value="80대">🍁 80대 황혼</option>
+                    <option value="90대">✨ 90대</option>
+                    <option value="100대">👑 100세+ 백수(百壽)</option>
                 </select>
             </div>
             <div>
@@ -746,321 +579,257 @@
 
         const I18N = {
             ko: {
-                viewLeaderboard: '순위표 보기', brandTitle: 'KMS 로또 랩', brandBadge: 'INFINITE BRAIN',
-                navHome: '홈으로', navLeaderboard: '연령별 랭킹', navHow: '게임 방법',
-                topNotice: '⚠️ 이 게임은 <strong class="text-slate-200">100% 절차적 생성(Procedural Generation) 두뇌 타임어택</strong>이며, 1억 명이 접속해도 모두 다른 문제가 제공되고 이미 푼 문제는 영구 제외됩니다.',
-                dailyChampionship: '🏆 [매일 밤 연령별 챔피언십]',
-                dailyChampionshipDesc: '매일 밤 <b class="text-white">22:00</b> 최단 시간 완등 전세계 연령대별 챔피언 발표:',
-                heroBadge1: '1억 명 동시 접속도 100% 다른 문제 (영구 중복 없음)', heroBadge2: '🚇 출퇴근 10분 통근 챌린지',
-                heroTitlePrefix: '히말라야', heroTitleGrad: '연령별·국가별 타임어택',
-                heroDesc: '<strong>10대부터 100세까지</strong> 각 세대의 명예를 걸고 맞붙는 두뇌 스피드런!<br class="hidden sm:inline">내가 이미 한 번 푼 문제는 <strong>평생 다시 나오지 않으며</strong>, 전세계 참가자들의 <strong class="text-emerald-400">실시간 평균 풀이 시간</strong>을 실시간으로 돌파하세요.',
-                myProfileLabel: '나의 프로필:', btnChange: '변경', myAgeRankLabel: '내 연령대 순위:', noDupLabel: '영구 중복 배제:', solvedSuffix: '개 해결',
-                stopwatchTitle: '⚡ 출퇴근 완등 스톱워치 (타임어택)', worldAvgTimeBanner: '전세계 평균 완등 시간: <b class="text-white">약 11~14분</b>',
+                brandTitle: 'KMS 로또 랩', brandBadge: 'INFINITE BRAIN',
+                navHome: '홈으로', navLeaderboard: '내 기록', navHow: '게임 방법',
+                topNotice: '⚠️ 이 게임은 <strong class="text-slate-200">무료 두뇌 퍼즐</strong>이며, 문제는 자동 생성되고 이미 푼 문제는 다시 나오지 않습니다.',
+                heroBadge1: '풀 때마다 새로운 문제 (푼 문제는 다시 안 나옴)', heroBadge2: '🚇 출퇴근 10분 통근 챌린지',
+                heroTitlePrefix: '히말라야', heroTitleGrad: '두뇌 타임어택',
+                heroDesc: '6개 캠프를 오르며 푸는 <strong>두뇌 스피드런</strong>! 이미 푼 문제는 다시 나오지 않으며, <strong class="text-emerald-400">내 최고 기록</strong>을 경신해 보세요.',
+                myProfileLabel: '나의 프로필:', btnChange: '변경', myAgeRankLabel: '내 최고 기록:', noDupLabel: '영구 중복 배제:', solvedSuffix: '개 해결',
+                stopwatchTitle: '⚡ 출퇴근 완등 스톱워치 (타임어택)', worldAvgTimeBanner: '권장 완등 시간: <b class="text-white">약 11~14분</b>',
                 currentAltLabel: '현재 고도', achievedRankLabel: '달성 등급', oxygenLabel: '산소통', accLabel: '정답/시도',
-                estIqLabel: '현재 두뇌 등급', rivalLabel: '내 연령대 라이벌', logTitle: '원정 일지', btnReset: '새 원정 (스톱워치 리셋)',
-                stageDiffLabel: '난이도', foundBallsLabel: '이 구간에서 찾아낸 번호 (6개를 모으면 돌파)', worldAvgLabel: '전세계 평균:', secUnit: '초', minUnit: '분',
+                estIqLabel: '현재 두뇌 등급', rivalLabel: '내 최고 기록', logTitle: '원정 일지', btnReset: '새 원정 (스톱워치 리셋)',
+                stageDiffLabel: '난이도', foundBallsLabel: '이 구간에서 찾아낸 번호 (6개를 모으면 돌파)', worldAvgLabel: '내 평균:', secUnit: '초', minUnit: '분',
                 ansPlaceholder: '정답 숫자 입력 (1~45)', btnSubmit: '확인 (Enter)', keypadTitle: '원터치 숫자 키패드:', keypadSub: '1~45 정답 터치 입력',
                 btnHint: '셰르파 힌트 (산소 -1)', btnSkip: '우회로 (새로운 미출제 문제로 교체)',
                 antiAiDesc: '<b>Anti-AI 보안</b>: 복사·붙여넣기 차단 · DOM 트랩 · 인간 반응속도 검증',
-                boardTitle: '전세계 연령별·국가별 랭킹 보드', boardSubtitle: '<b>10대부터 100세까지!</b> 매일 밤 <b>22:00 (KST)</b> 마감 및 연령대별 챔피언 발표!',
-                sortTimeBtn: '⚡ 최단 시간 순 (추천)', sortPointsBtn: '🏆 종합 점수 순', tabDaily: '오늘의 랭킹', tabCountry: '🚩 국가 대항전', tabMy: '내 기록',
-                ageLeagueTitle: '연령별 리그 선택 (내 세대 자존심 대결):', ageLeagueSub: '선택한 연령대만 필터링됩니다', ageAll: '🌐 전체 통합',
-                sortGuidePrefix: '⏱️ 정렬: <b>최고 도달 고도</b> ➔ <b>가장 빠른 완등 시간</b> | 전세계 참가자 평균 문제 풀이:', btnRefresh: '새로고침',
-                thRank: '순위', thAge: '연령 리그', thCountry: '국가', thNick: '등반가 닉네임', thAlt: '최고 도달', thTime: '⏱️ 완등 소요 시간',
-                thSpeed: '평균 풀이 속도', thIq: '두뇌 등급', thAction: '도전', btnChallenge: '도전',
-                bannerMyRankTitle: '나의 오늘 통근 순위:', bannerCommuteTip: '출퇴근 10분 동안 집중하여 완등 시간을 단축해 보세요!', bannerBtnSpeedrun: '🔥 지금 시간 단축 도전하기',
-                countryDesc: '전세계 국가별 완등 속도, 참가자 수, 종합 원정력 랭킹', myRecordDesc: '이 브라우저에 저장된 나의 역대 최고 스피드런 기록 (영구 중복 배제 적용)', btnChangeProfile: '국가/연령/닉네임 변경',
-                avgScoreLabel: '평균 원정력',
+                boardTitle: '내 두뇌 최고 기록', boardSubtitle: '완등 기록은 이 브라우저에만 저장됩니다.',
+                thIq: '두뇌 등급', 
+                myRecordDesc: '이 브라우저에 저장된 나의 최고 스피드런 기록 5개', btnChangeProfile: '국가/연령/닉네임 변경',
                 guideTitle: '원정 가이드 & 무한 생성 규칙',
-                guide1Title: '1. 1억 명 동시 접속 무한 생성', guide1Desc: '수학적 알고리즘으로 무한 조합을 생성하므로 누구도 같은 문제를 받지 않으며, 내가 한 번 푼 문제는 평생 다시 출제되지 않습니다.',
-                guide2Title: '2. 10대부터 100세까지 연령 리그', guide2Desc: '10대 청소년, 2030 청년, 4050 중장년, 60~100대 실버 어르신까지 각 세대별 최단 시간 챔피언에 등극할 수 있습니다.',
+                guide1Title: '1. 매번 새로 만드는 문제', guide1Desc: '알고리즘으로 문제를 만들며, 한 번 푼 문제는 이 브라우저에서 다시 출제되지 않습니다.',
+                guide2Title: '2. 내 기록 측정', guide2Desc: '완등 시간·도달 구간·정답률이 이 브라우저에 저장되어 이전 기록과 비교할 수 있습니다.',
                 guide3Title: '3. 출퇴근 10분 통근 템포', guide3Desc: '전철 3~5정거장, 버스 10~15분 동안 6개 캠프(총 36문제)를 두뇌를 풀가동해 완등하도록 설계되어 있습니다.',
                 thStage: '구간', thStageRank: '캠프 등급', thStageAlt: '고도', thStagePace: '권장 풀이 시간', thStageFocus: '주요 문제',
-                btnShare: '공유', btnContinue: '계속', profileModalTitle: '원정대 프로필 & 리그 설정', profileModalSub: '소속 국가와 연령대별 랭킹전에 등재될 정보입니다.',
-                profileCountryLabel: '소속 국가', profileAgeLabel: '연령대 (부문 리그)', profileNickLabel: '원정대원 닉네임', nickPlaceholder: '닉네임 입력 (2~12자)', btnCancel: '취소', btnSave: '저장하기',
+                btnShare: '공유', btnContinue: '계속', profileModalTitle: '원정대 프로필 설정', profileModalSub: '이 브라우저의 내 기록에 표시할 정보입니다.',
+                profileCountryLabel: '소속 국가', profileAgeLabel: '연령대', profileNickLabel: '원정대원 닉네임', nickPlaceholder: '닉네임 입력 (2~12자)', btnCancel: '취소', btnSave: '저장하기',
                 footerAbout: '소개', footerTerms: '이용약관 및 면책조항', footerPrivacy: '개인정보처리방침', footerContact: '문의하기',
-                rankSuffix: '등급', rankChallenge: '등급 도전', rankPosSuffix: '위', expComplete: 'EXPEDITION COMPLETE', summitConquered: '정상 정복 완료!',
-                allClearedDesc: '모든 구간을 돌파했습니다! 완등 시간을 단축하여 전세계 1위를 굳혀보세요.', secWithin: '초 내외', numberLabel: '번호', doneLabel: '완료', climberMe: '나', leagueSuffix: '리그',
+                rankSuffix: '등급', rankChallenge: '등급 도전', expComplete: 'EXPEDITION COMPLETE', summitConquered: '정상 정복 완료!',
+                allClearedDesc: '모든 구간을 돌파했습니다! 완등 시간을 단축해 내 기록을 경신해 보세요.', secWithin: '초 내외', numberLabel: '번호', doneLabel: '완료', climberMe: '나', 
                 qType_수열_추리: '수열 추리', qType_방정식: '방정식', qType_연상_퀴즈: '연상 퀴즈', qType_올림피아드: '수학올림피아드',
                 qType_피라미드_삼각형: '피라미드 삼각형', qType_3D_입체_큐브: '3D 입체 큐브', qType_도형_기하학: '도형 기하학', qType_격자_사각형: '격자 사각형', qType_오각별_각도: '오각별 각도', qType_계산_퍼즐: '계산 퍼즐',
                 weatherLukla: '출발선 · 맑은 고원 미풍', weatherBasecamp: '베이스캠프 · 맑은 설풍', weatherIcefall: '쿰부 빙폭 · 싸락눈과 설연', weatherValley: '서부 설원 · 거세지는 눈보라', weatherGale: '로체 급경사 · 강풍 경보', weatherDeathZone: '🌪️ [데스존] 마의 화이트아웃 극한 눈보라!', weatherSummitStorm: '⚡ 에베레스트 정상 암벽 · 극한의 설풍', weatherSummitGlory: '👑 에베레스트 정상 정복! 구름 위의 황금빛 서광'
             },
             en: {
-                viewLeaderboard: 'View Leaderboard', brandTitle: 'KMS Lotto Lab', brandBadge: 'INFINITE BRAIN',
-                navHome: 'Home', navLeaderboard: 'Age Leaderboard', navHow: 'How to Play',
-                topNotice: '⚠️ This game features <strong class="text-slate-200">100% Procedural Generation Brain Speedrun</strong>. Puzzles are unique for 100M players and solved ones never reappear.',
-                dailyChampionship: '🏆 [Daily Age Championship]',
-                dailyChampionshipDesc: 'Daily at <b class="text-white">22:00</b> announcing worldwide fastest age champions:',
-                heroBadge1: '100M concurrent users, 100% unique puzzles (Zero duplicates)', heroBadge2: '🚇 10-Min Commute Challenge',
-                heroTitlePrefix: 'Himalayan', heroTitleGrad: 'Age & Country Speedrun',
-                heroDesc: 'A brain speedrun where generations compete from <strong>teens to 100+</strong>!<br class="hidden sm:inline">Puzzles you solve <strong>never appear again</strong>. Beat the <strong class="text-emerald-400">global average time</strong> in real time!',
-                myProfileLabel: 'My Profile:', btnChange: 'Edit', myAgeRankLabel: 'My Age Rank:', noDupLabel: 'Zero Duplicates:', solvedSuffix: ' Solved',
-                stopwatchTitle: '⚡ Commute Summit Stopwatch (Speedrun)', worldAvgTimeBanner: 'Global Average Summit: <b class="text-white">approx. 11~14 min</b>',
+                brandTitle: 'KMS Lotto Lab', brandBadge: 'INFINITE BRAIN',
+                navHome: 'Home', navLeaderboard: 'My Records', navHow: 'How to Play',
+                topNotice: '⚠️ This is a <strong class="text-slate-200">free brain puzzle</strong>. Puzzles are generated automatically and solved ones do not reappear.',
+                heroBadge1: 'Fresh puzzles every run (solved ones never repeat)', heroBadge2: '🚇 10-Min Commute Challenge',
+                heroTitlePrefix: 'Himalayan', heroTitleGrad: 'Brain Time Attack',
+                heroDesc: 'A <strong>brain speedrun</strong> through six camps. Solved puzzles never come back, so try to beat <strong class="text-emerald-400">your personal best</strong>.',
+                myProfileLabel: 'My Profile:', btnChange: 'Edit', myAgeRankLabel: 'My best:', noDupLabel: 'Zero Duplicates:', solvedSuffix: ' Solved',
+                stopwatchTitle: '⚡ Commute Summit Stopwatch (Speedrun)', worldAvgTimeBanner: 'Target summit time: <b class="text-white">about 11~14 min</b>',
                 currentAltLabel: 'Current Altitude', achievedRankLabel: 'Camp Tier', oxygenLabel: 'Oxygen', accLabel: 'Accuracy',
-                estIqLabel: 'Brain Tier', rivalLabel: 'My Age Rival', logTitle: 'Expedition Log', btnReset: 'New Run (Reset Timer)',
-                stageDiffLabel: 'Difficulty', foundBallsLabel: 'Numbers found in this stage (Collect 6 to advance)', worldAvgLabel: 'Global Avg:', secUnit: 's', minUnit: 'm',
+                estIqLabel: 'Brain Tier', rivalLabel: 'My best', logTitle: 'Expedition Log', btnReset: 'New Run (Reset Timer)',
+                stageDiffLabel: 'Difficulty', foundBallsLabel: 'Numbers found in this stage (Collect 6 to advance)', worldAvgLabel: 'My average:', secUnit: 's', minUnit: 'm',
                 ansPlaceholder: 'Enter answer (1~45)', btnSubmit: 'Submit (Enter)', keypadTitle: 'One-Touch Numeric Keypad:', keypadSub: 'Touch input for answers 1~45',
                 btnHint: 'Sherpa Hint (Oxygen -1)', btnSkip: 'Bypass (Replace with new fresh puzzle)',
                 antiAiDesc: '<b>Anti-AI Shield</b>: Copy/paste block · DOM traps · Human reflex validation',
-                boardTitle: 'Global Age & Country Leaderboard', boardSubtitle: '<b>From teens to 100s!</b> Daily reset at <b>22:00 (KST)</b> with age champions!',
-                sortTimeBtn: '⚡ Fastest Time (Recommended)', sortPointsBtn: '🏆 Total Points', tabDaily: "Today's Rankings", tabCountry: '🚩 Country Battle', tabMy: 'My Records',
-                ageLeagueTitle: 'Select Age League (Generational Pride):', ageLeagueSub: 'Filters records by the selected age group', ageAll: '🌐 All Ages',
-                sortGuidePrefix: '⏱️ Sorted by: <b>Max Altitude</b> ➔ <b>Fastest Time</b> | Global Avg per Puzzle:', btnRefresh: 'Refresh',
-                thRank: 'Rank', thAge: 'Age League', thCountry: 'Country', thNick: 'Climber Nickname', thAlt: 'Highest Alt.', thTime: '⏱️ Summit Time',
-                thSpeed: 'Avg Speed', thIq: 'Brain Tier', thAction: 'Action', btnChallenge: 'Rival',
-                bannerMyRankTitle: 'My Commute Rank Today:', bannerCommuteTip: 'Focus during your 10-minute commute to beat your record!', bannerBtnSpeedrun: '🔥 Speedrun Challenge Now',
-                countryDesc: 'Global rankings by summit speed, participants, and overall expedition power', myRecordDesc: 'Personal best speedrun records saved on this browser (Zero-duplicate applied)', btnChangeProfile: 'Edit Country / Age / Nickname',
-                avgScoreLabel: 'Avg Expedition Power',
+                boardTitle: 'My Best Brain Records', boardSubtitle: 'Summit records are saved only in this browser.',
+                thIq: 'Brain Tier', 
+                myRecordDesc: 'Your top 5 speedrun records saved in this browser', btnChangeProfile: 'Edit Country / Age / Nickname',
                 guideTitle: 'Expedition Guide & Procedural Generation',
-                guide1Title: '1. 100M Unique Procedural Generation', guide1Desc: 'Mathematical algorithms produce infinite unique combinations. No two players get the same puzzle, and puzzles you solved never reappear.',
-                guide2Title: '2. Age Leagues from Teens to 100s', guide2Desc: 'Teens, 20s-30s, 40s-50s, and 60-100+ seniors can each claim the fastest speedrun champion title in their generation.',
+                guide1Title: '1. New puzzles every time', guide1Desc: 'Puzzles are generated by algorithm, and ones you have solved are not asked again on this browser.',
+                guide2Title: '2. Measure yourself', guide2Desc: 'Summit time, camp reached and accuracy are saved in this browser so you can compare with earlier runs.',
                 guide3Title: '3. 10-Minute Commute Pacing', guide3Desc: 'Designed for full brain engagement across 6 camps (36 puzzles total) during 3-5 subway stops or a short bus ride.',
                 thStage: 'Stage', thStageRank: 'Camp Tier', thStageAlt: 'Altitude', thStagePace: 'Target Pace', thStageFocus: 'Topics',
-                btnShare: 'Share', btnContinue: 'Continue', profileModalTitle: 'Climber Profile & League Settings', profileModalSub: 'Information registered on the global country and age leaderboards.',
-                profileCountryLabel: 'Country / Region', profileAgeLabel: 'Age Group (Division League)', profileNickLabel: 'Climber Nickname', nickPlaceholder: 'Enter nickname (2-12 chars)', btnCancel: 'Cancel', btnSave: 'Save',
+                btnShare: 'Share', btnContinue: 'Continue', profileModalTitle: 'Climber Profile', profileModalSub: 'Shown on your records in this browser.',
+                profileCountryLabel: 'Country / Region', profileAgeLabel: 'Age group', profileNickLabel: 'Climber Nickname', nickPlaceholder: 'Enter nickname (2-12 chars)', btnCancel: 'Cancel', btnSave: 'Save',
                 footerAbout: 'About', footerTerms: 'Terms of Service', footerPrivacy: 'Privacy Policy', footerContact: 'Contact',
-                rankSuffix: ' Tier', rankChallenge: ' Tier Challenge', rankPosSuffix: 'th', expComplete: 'EXPEDITION COMPLETE', summitConquered: 'Everest Conquered!',
-                allClearedDesc: 'All stages cleared! Improve your time to secure #1 in the world.', secWithin: 's pace', numberLabel: 'Ball', doneLabel: 'Done', climberMe: 'ME', leagueSuffix: 'League',
+                rankSuffix: ' Tier', rankChallenge: ' Tier Challenge', expComplete: 'EXPEDITION COMPLETE', summitConquered: 'Everest Conquered!',
+                allClearedDesc: 'All stages cleared! Try to beat your own time.', secWithin: 's pace', numberLabel: 'Ball', doneLabel: 'Done', climberMe: 'ME', 
                 qType_수열_추리: 'Sequence', qType_방정식: 'Equation', qType_연상_퀴즈: 'Association', qType_올림피아드: 'Math Olympiad',
                 qType_피라미드_삼각형: 'Pyramid Triangle', qType_3D_입체_큐브: '3D Cubes', qType_도형_기하학: 'Geometry', qType_격자_사각형: 'Square Grid', qType_오각별_각도: 'Star Angles', qType_계산_퍼즐: 'Math Puzzle',
                 weatherLukla: 'Start · Mild Alpine Breeze', weatherBasecamp: 'Basecamp · Clear Mountain Breeze', weatherIcefall: 'Khumbu Icefall · Light Snow Drift', weatherValley: 'Western Cwm · Rising Snowstorm', weatherGale: 'Lhotse Wall · 85 km/h Gale Warning', weatherDeathZone: '🌪️ [Death Zone] Whiteout Blizzard!', weatherSummitStorm: '⚡ Everest Peak Wall · Extreme Ridge Wind', weatherSummitGlory: '👑 Everest Conquered! Golden Cloud Sunrise'
             },
             zh: {
-                viewLeaderboard: '查看排行榜', brandTitle: 'KMS 彩票实验室', brandBadge: 'INFINITE BRAIN',
-                navHome: '首页', navLeaderboard: '年龄排行榜', navHow: '玩法说明',
-                topNotice: '⚠️ 本游戏基于 <strong class="text-slate-200">100% 程序化算法生成的脑力极速挑战</strong>，一亿人同时在线题目亦各不相同，解过的问题终生排除。',
-                dailyChampionship: '🏆 [每日各年龄段冠军赛]',
-                dailyChampionshipDesc: '每日 <b class="text-white">22:00</b> 公布全球各年龄组登顶最快冠军：',
-                heroBadge1: '1亿人同时在线，题目100%完全不同（永不重复）', heroBadge2: '🚇 10分钟通勤极速挑战',
-                heroTitlePrefix: '喜马拉雅', heroTitleGrad: '分年龄·国家极速挑战',
-                heroDesc: '从<strong>10岁青少年到百岁老人</strong>，跨越世代的智慧极速对决！<br class="hidden sm:inline">解过的谜题<strong>终生不再重复出现</strong>，即时超越全球玩家的<strong class="text-emerald-400">实时平均解题速度</strong>！',
-                myProfileLabel: '我的档案:', btnChange: '修改', myAgeRankLabel: '我的年龄组排名:', noDupLabel: '永久去重排重:', solvedSuffix: ' 道已解',
-                stopwatchTitle: '⚡ 通勤登顶秒表（极速冲榜）', worldAvgTimeBanner: '全球平均登顶耗时：<b class="text-white">约 11~14 分钟</b>',
+                brandTitle: 'KMS 彩票实验室', brandBadge: 'INFINITE BRAIN',
+                navHome: '首页', navLeaderboard: '我的记录', navHow: '玩法说明',
+                topNotice: '⚠️ 本游戏是<strong class="text-slate-200">免费脑力题</strong>，题目自动生成，做过的题不会再出现。',
+                heroBadge1: '每次都是新题（做过的不再出现）', heroBadge2: '🚇 10分钟通勤极速挑战',
+                heroTitlePrefix: '喜马拉雅', heroTitleGrad: '脑力限时挑战',
+                heroDesc: '攀登六个营地的<strong>脑力竞速</strong>！做过的题不会再出现，挑战<strong class="text-emerald-400">个人最佳纪录</strong>吧。',
+                myProfileLabel: '我的档案:', btnChange: '修改', myAgeRankLabel: '我的最佳:', noDupLabel: '永久去重排重:', solvedSuffix: ' 道已解',
+                stopwatchTitle: '⚡ 通勤登顶秒表（极速冲榜）', worldAvgTimeBanner: '建议登顶时间：<b class="text-white">约 11~14 分钟</b>',
                 currentAltLabel: '当前海拔', achievedRankLabel: '达成等级', oxygenLabel: '氧气瓶', accLabel: '准确率',
-                estIqLabel: '当前脑力评级', rivalLabel: '同年龄对手', logTitle: '远征日志', btnReset: '全新远征（重置秒表）',
-                stageDiffLabel: '难度', foundBallsLabel: '当前阶段集齐的号码（集齐6个晋级）', worldAvgLabel: '全球平均:', secUnit: '秒', minUnit: '分',
+                estIqLabel: '当前脑力评级', rivalLabel: '我的最佳', logTitle: '远征日志', btnReset: '全新远征（重置秒表）',
+                stageDiffLabel: '难度', foundBallsLabel: '当前阶段集齐的号码（集齐6个晋级）', worldAvgLabel: '我的平均:', secUnit: '秒', minUnit: '分',
                 ansPlaceholder: '输入正确数字 (1~45)', btnSubmit: '确认 (Enter)', keypadTitle: '一键数字小键盘:', keypadSub: '触摸输入1~45正确答案',
                 btnHint: '向导提示 (消耗氧气 -1)', btnSkip: '绕道绕行（换一道全新未出题目）',
                 antiAiDesc: '<b>Anti-AI 防护</b>: 禁用复制粘贴 · DOM陷阱 · 人类反应速度验证',
-                boardTitle: '全球各年龄·各国排行榜', boardSubtitle: '<b>从10代到百岁！</b>每日 <b>22:00 (KST)</b> 结算并公布各年龄段冠军！',
-                sortTimeBtn: '⚡ 最短用时（推荐）', sortPointsBtn: '🏆 综合得分', tabDaily: '今日排行榜', tabCountry: '🚩 国家对抗赛', tabMy: '我的记录',
-                ageLeagueTitle: '选择年龄联赛（代际荣誉对决）:', ageLeagueSub: '仅筛选所选年龄组的记录', ageAll: '🌐 全部年龄',
-                sortGuidePrefix: '⏱️ 排序：<b>最高海拔</b> ➔ <b>最短用时</b> | 全球单题平均用时：', btnRefresh: '刷新',
-                thRank: '排名', thAge: '年龄组', thCountry: '国家', thNick: '登山者昵称', thAlt: '最高攀登', thTime: '⏱️ 登顶用时',
-                thSpeed: '平均速度', thIq: '脑力评级', thAction: '操作', btnChallenge: '挑战',
-                bannerMyRankTitle: '我今日的通勤排名：', bannerCommuteTip: '在10分钟通勤中高度专注，刷新你的登顶纪录！', bannerBtnSpeedrun: '🔥 立即挑战极速缩时',
-                countryDesc: '全球各国登顶速度、参与人数与综合远征力排行', myRecordDesc: '保存在此浏览器中的个人最佳记录（永久排除重复）', btnChangeProfile: '修改国家 / 年龄 / 昵称',
-                avgScoreLabel: '平均远征力',
+                boardTitle: '我的脑力最佳纪录', boardSubtitle: '登顶纪录仅保存在本浏览器中。',
+                thIq: '脑力评级', 
+                myRecordDesc: '本浏览器保存的个人前 5 条纪录', btnChangeProfile: '修改国家 / 年龄 / 昵称',
                 guideTitle: '远征指南与无限生成规则',
-                guide1Title: '1. 1亿人同时在线无限生成', guide1Desc: '通过数学算法生成无限可能，绝无相同题目，您解过的题目终生不再出现。',
-                guide2Title: '2. 10岁至百岁年龄分段联赛', guide2Desc: '从青少年、中青年到银发长者，各年龄段均可竞逐本世代的最快极速冠军。',
+                guide1Title: '1. 每次生成新题', guide1Desc: '题目由算法生成，做过的题在本浏览器中不会再次出现。',
+                guide2Title: '2. 记录自己的成绩', guide2Desc: '登顶时间、到达营地和正确率保存在本浏览器，可与之前的成绩比较。',
                 guide3Title: '3. 10分钟通勤快节奏', guide3Desc: '专为地铁3~5站或乘车10~15分钟设计，让您全神贯注征服6个营地共36道脑力谜题。',
                 thStage: '阶段', thStageRank: '营地等级', thStageAlt: '海拔', thStagePace: '建议用时', thStageFocus: '主要考点',
-                btnShare: '分享', btnContinue: '继续', profileModalTitle: '远征队档案与联赛设置', profileModalSub: '该信息将登记在各国及各年龄组的世界排行榜上。',
-                profileCountryLabel: '所属国家', profileAgeLabel: '年龄组（分组联赛）', profileNickLabel: '登山者昵称', nickPlaceholder: '输入昵称 (2~12字)', btnCancel: '取消', btnSave: '保存',
+                btnShare: '分享', btnContinue: '继续', profileModalTitle: '远征队员资料', profileModalSub: '显示在本浏览器的个人记录中。',
+                profileCountryLabel: '所属国家', profileAgeLabel: '年龄段', profileNickLabel: '登山者昵称', nickPlaceholder: '输入昵称 (2~12字)', btnCancel: '取消', btnSave: '保存',
                 footerAbout: '关于', footerTerms: '用户条款与免责声明', footerPrivacy: '隐私权政策', footerContact: '联系我们',
-                rankSuffix: '级', rankChallenge: '级挑战', rankPosSuffix: '位', expComplete: '远征圆满完成', summitConquered: '征服珠峰顶峰！',
-                allClearedDesc: '已突破所有路段！请继续缩短用时，巩固全球第1的宝座。', secWithin: '秒左右', numberLabel: '号码', doneLabel: '完成', climberMe: '我', leagueSuffix: '联赛',
+                rankSuffix: '级', rankChallenge: '级挑战', expComplete: '远征圆满完成', summitConquered: '征服珠峰顶峰！',
+                allClearedDesc: '已通过所有关卡！缩短时间，刷新自己的纪录吧。', secWithin: '秒左右', numberLabel: '号码', doneLabel: '完成', climberMe: '我', 
                 qType_수열_추리: '数列推理', qType_방정식: '方程求解', qType_연상_퀴즈: '联想谜题', qType_올림피아드: '奥林匹克',
                 qType_피라미드_삼각형: '金字塔三角形', qType_3D_입체_큐브: '3D立体方块', qType_도형_기하학: '图形几何', qType_격자_사각형: '网格正方形', qType_오각별_각도: '五角星角度', qType_계산_퍼즐: '运算谜题',
                 weatherLukla: '起点 · 高原晴风', weatherBasecamp: '大本营 · 晴朗雪风', weatherIcefall: '昆布冰瀑 · 细雪飘零', weatherValley: '西库姆雪原 · 风雪渐强', weatherGale: '洛子峰冰壁 · 85km/h大风预警', weatherDeathZone: '🌪️ [死亡地带] 极度白化狂风暴雪!', weatherSummitStorm: '⚡ 珠峰绝壁 · 极地暴风', weatherSummitGlory: '👑 征服珠峰之巅！云海金色朝晖'
             },
             ja: {
-                viewLeaderboard: 'ランキングを見る', brandTitle: 'KMS ロトラボ', brandBadge: 'INFINITE BRAIN',
-                navHome: 'ホーム', navLeaderboard: '年代別ランキング', navHow: '遊び方',
-                topNotice: '⚠️ 本ゲームは <strong class="text-slate-200">100% プロシージャル生成による頭脳タイムアタック</strong>です。1億人がアクセスしても重複せず、解いた問題は二度と出題されません。',
-                dailyChampionship: '🏆 [毎晩 年代別チャンピオンシップ]',
-                dailyChampionshipDesc: '毎晩 <b class="text-white">22:00</b> 最短時間登頂の世界年代別チャンピオン発表:',
-                heroBadge1: '1億人同時アクセスでも100%異なる問題（重複なし）', heroBadge2: '🚇 通勤10分タイムアタック',
-                heroTitlePrefix: 'ヒマラヤ', heroTitleGrad: '年代別・国別タイムアタック',
-                heroDesc: '<strong>10代から100歳まで</strong>、世代の誇りをかけた頭脳スピードラン！<br class="hidden sm:inline">一度解いた問題は<strong>二度と出題されません</strong>。世界中の<strong class="text-emerald-400">平均解答タイム</strong>をリアルタイムで突破しましょう。',
-                myProfileLabel: 'マイプロフィール:', btnChange: '変更', myAgeRankLabel: '年代別順位:', noDupLabel: '重複永久除外:', solvedSuffix: ' 問解決',
-                stopwatchTitle: '⚡ 通勤登頂ストップウォッチ（タイムアタック）', worldAvgTimeBanner: '世界平均登頂時間：<b class="text-white">約11〜14分</b>',
+                brandTitle: 'KMS ロトラボ', brandBadge: 'INFINITE BRAIN',
+                navHome: 'ホーム', navLeaderboard: 'マイ記録', navHow: '遊び方',
+                topNotice: '⚠️ このゲームは<strong class="text-slate-200">無料の脳トレパズル</strong>です。問題は自動生成され、解いた問題は再出題されません。',
+                heroBadge1: '毎回新しい問題（解いた問題は出ません）', heroBadge2: '🚇 通勤10分タイムアタック',
+                heroTitlePrefix: 'ヒマラヤ', heroTitleGrad: '脳トレタイムアタック',
+                heroDesc: '6つのキャンプを登る<strong>脳トレスピードラン</strong>！解いた問題は二度と出ません。<strong class="text-emerald-400">自己ベスト</strong>を更新しましょう。',
+                myProfileLabel: 'マイプロフィール:', btnChange: '変更', myAgeRankLabel: '自己ベスト:', noDupLabel: '重複永久除外:', solvedSuffix: ' 問解決',
+                stopwatchTitle: '⚡ 通勤登頂ストップウォッチ（タイムアタック）', worldAvgTimeBanner: '目安の登頂時間：<b class="text-white">約11〜14分</b>',
                 currentAltLabel: '現在高度', achievedRankLabel: '到達等級', oxygenLabel: '酸素ボンベ', accLabel: '正解/挑戦',
-                estIqLabel: '現在の頭脳等級', rivalLabel: '同年代のライバル', logTitle: '遠征日誌', btnReset: '新規挑戦（リセット）',
-                stageDiffLabel: '難易度', foundBallsLabel: 'この区間で獲得した番号（6個で突破）', worldAvgLabel: '世界平均:', secUnit: '秒', minUnit: '分',
+                estIqLabel: '現在の頭脳等級', rivalLabel: '自己ベスト', logTitle: '遠征日誌', btnReset: '新規挑戦（リセット）',
+                stageDiffLabel: '難易度', foundBallsLabel: 'この区間で獲得した番号（6個で突破）', worldAvgLabel: '自分の平均:', secUnit: '秒', minUnit: '分',
                 ansPlaceholder: '正解の数字を入力 (1~45)', btnSubmit: '決定 (Enter)', keypadTitle: 'ワンタッチテンキー:', keypadSub: '1〜45の正解をタッチ入力',
                 btnHint: 'シェルパのヒント (酸素 -1)', btnSkip: '迂回路（新しい未出題の問題に変更）',
                 antiAiDesc: '<b>Anti-AI セキュリティ</b>: コピペ遮断 · DOMトラップ · 人間反応速度検証',
-                boardTitle: '世界年代別・国別ランキングボード', boardSubtitle: '<b>10代から100歳まで！</b>毎晩 <b>22:00 (KST)</b> 締め切り、年代別チャンピオン発表！',
-                sortTimeBtn: '⚡ 最短時間順（推奨）', sortPointsBtn: '🏆 総合得点順', tabDaily: '本日のランキング', tabCountry: '🚩 国別対抗戦', tabMy: 'マイ記録',
-                ageLeagueTitle: '年代別リーグ選択（世代対決）:', ageLeagueSub: '選択した年代のみ表示されます', ageAll: '🌐 全年代統合',
-                sortGuidePrefix: '⏱️ ソート：<b>最高到達高度</b> ➔ <b>最速登頂タイム</b> | 世界平均解答時間：', btnRefresh: '更新',
-                thRank: '順位', thAge: '年代リーグ', thCountry: '国', thNick: '登山者ネーム', thAlt: '最高到達', thTime: '⏱️ 登頂所要時間',
-                thSpeed: '平均速度', thIq: '頭脳等級', thAction: '挑戦', btnChallenge: '挑戦',
-                bannerMyRankTitle: '今日の通勤順位：', bannerCommuteTip: '通勤時間の10分で集中し、登頂タイムを短縮しましょう！', bannerBtnSpeedrun: '🔥 今すぐタイム短縮に挑戦',
-                countryDesc: '国別の登頂速度、参加人数、総合遠征力ランキング', myRecordDesc: 'この端末に保存された自己ベスト記録（重複問題永久除外）', btnChangeProfile: '国 / 年代 / ネーム変更',
-                avgScoreLabel: '平均遠征力',
+                boardTitle: '自己ベスト記録', boardSubtitle: '登頂記録はこのブラウザにのみ保存されます。',
+                thIq: '頭脳等級', 
+                myRecordDesc: 'このブラウザに保存された自己記録 上位5件', btnChangeProfile: '国 / 年代 / ネーム変更',
                 guideTitle: '遠征ガイド＆無限生成ルール',
-                guide1Title: '1. 1億人同時アクセスの無限生成', guide1Desc: '数学的アルゴリズムで無限の組合せを生成。誰とも重複せず、一度解いた問題は二度と出題されません。',
-                guide2Title: '2. 10代から100歳までの年代別リーグ', guide2Desc: '10代からシニア・百寿まで、各世代ごとの最速チャンピオンを目指せます。',
+                guide1Title: '1. 毎回新しく作る問題', guide1Desc: '問題はアルゴリズムで作成され、解いた問題はこのブラウザで再び出題されません。',
+                guide2Title: '2. 自分の記録を測定', guide2Desc: '登頂時間・到達キャンプ・正答率がこのブラウザに保存され、以前の記録と比較できます。',
                 guide3Title: '3. 通勤10分のハイテンポ', guide3Desc: '地下鉄3〜5駅、バス10〜15分の間に6つのキャンプ（全36問）を踏破する頭脳体験。',
                 thStage: '区間', thStageRank: 'キャンプ等級', thStageAlt: '高度', thStagePace: '推奨解答時間', thStageFocus: '主な出題',
-                btnShare: '共有', btnContinue: '続ける', profileModalTitle: '遠征隊プロフィール＆リーグ設定', profileModalSub: '所属国および年代別ランキングに登録される情報です。',
-                profileCountryLabel: '所属国', profileAgeLabel: '年代（区分リーグ）', profileNickLabel: '登山者ニックネーム', nickPlaceholder: 'ニックネーム入力 (2〜12文字)', btnCancel: 'キャンセル', btnSave: '保存',
+                btnShare: '共有', btnContinue: '続ける', profileModalTitle: 'プロフィール設定', profileModalSub: 'このブラウザの自分の記録に表示されます。',
+                profileCountryLabel: '所属国', profileAgeLabel: '年代', profileNickLabel: '登山者ニックネーム', nickPlaceholder: 'ニックネーム入力 (2〜12文字)', btnCancel: 'キャンセル', btnSave: '保存',
                 footerAbout: '概要', footerTerms: '利用規約・免責事項', footerPrivacy: 'プライバシーポリシー', footerContact: 'お問い合わせ',
-                rankSuffix: '等級', rankChallenge: '等級挑戦', rankPosSuffix: '位', expComplete: '遠征完了', summitConquered: '山頂制覇完了！',
-                allClearedDesc: '全区間を踏破しました！タイムを縮めて世界1位を確固たるものに。', secWithin: '秒前後', numberLabel: '番号', doneLabel: '完了', climberMe: '自分', leagueSuffix: 'リーグ',
+                rankSuffix: '等級', rankChallenge: '等級挑戦', expComplete: '遠征完了', summitConquered: '山頂制覇完了！',
+                allClearedDesc: '全区間クリア！時間を縮めて自己記録を更新しましょう。', secWithin: '秒前後', numberLabel: '番号', doneLabel: '完了', climberMe: '自分', 
                 qType_수열_추리: '数列推理', qType_방정식: '方程式', qType_연상_퀴즈: '連想パズル', qType_올림피아드: 'オリンピック',
                 qType_피라미드_삼각형: 'ピラミッド三角形', qType_3D_입체_큐브: '3D立体キューブ', qType_도형_기하학: '図形幾何学', qType_격자_사각형: 'グリッド正方形', qType_오각별_각도: '星型角度推理', qType_계산_퍼즐: '計算パズル',
                 weatherLukla: '出発地 · 穏やかな高原の風', weatherBasecamp: 'ベースキャンプ · 晴れた雪風', weatherIcefall: 'クンブ氷瀑 · 小雪と粉雪', weatherValley: '西部雪原 · 強まる吹雪', weatherGale: 'ローツェ急斜面 · 時速85km強風警報', weatherDeathZone: '🌪️ [デスゾーン] 猛烈なホワイトアウト極限吹雪!', weatherSummitStorm: '⚡ エベレスト岩壁 · 極限の強風雪', weatherSummitGlory: '👑 エベレスト頂上征服！雲上の黄金の夜明け'
             },
             vi: {
-                viewLeaderboard: 'Xem bảng xếp hạng', brandTitle: 'KMS Lotto Lab', brandBadge: 'INFINITE BRAIN',
-                navHome: 'Trang chủ', navLeaderboard: 'Bảng xếp hạng độ tuổi', navHow: 'Cách chơi',
-                topNotice: '⚠️ Trò chơi áp dụng <strong class="text-slate-200">100% tạo theo thuật toán procedural</strong>. 100 triệu người chơi đều có câu đố khác nhau và câu đã giải sẽ được loại trừ vĩnh viễn.',
-                dailyChampionship: '🏆 [Giải vô địch theo độ tuổi hàng ngày]',
-                dailyChampionshipDesc: 'Chốt sổ <b class="text-white">22:00</b> mỗi ngày vinh danh quán quân tốc độ các lứa tuổi:',
-                heroBadge1: '100 triệu người chơi cùng lúc với 100% câu hỏi khác biệt', heroBadge2: '🚇 Thử thách 10 phút đi làm',
-                heroTitlePrefix: 'Himalaya', heroTitleGrad: 'Đua tốc độ theo độ tuổi & quốc gia',
-                heroDesc: 'Cuộc đua trí tuệ từ <strong>thanh thiếu niên đến 100 tuổi</strong>!<br class="hidden sm:inline">Câu đố đã giải <strong>sẽ không bao giờ lặp lại</strong>. Hãy vượt qua <strong class="text-emerald-400">thời gian giải trung bình toàn cầu</strong> theo thời gian thực!',
-                myProfileLabel: 'Hồ sơ của tôi:', btnChange: 'Đổi', myAgeRankLabel: 'Hạng tuổi của tôi:', noDupLabel: 'Khử trùng lặp vĩnh viễn:', solvedSuffix: ' đã giải',
-                stopwatchTitle: '⚡ Đồng hồ bấm giờ leo đỉnh (Speedrun)', worldAvgTimeBanner: 'Thời gian trung bình toàn cầu: <b class="text-white">khoảng 11~14 phút</b>',
+                brandTitle: 'KMS Lotto Lab', brandBadge: 'INFINITE BRAIN',
+                navHome: 'Trang chủ', navLeaderboard: 'Kỷ lục của tôi', navHow: 'Cách chơi',
+                topNotice: '⚠️ Đây là <strong class="text-slate-200">câu đố trí não miễn phí</strong>, được tạo tự động và không lặp lại câu đã giải.',
+                heroBadge1: 'Câu đố mới mỗi lượt (câu đã giải không lặp lại)', heroBadge2: '🚇 Thử thách 10 phút đi làm',
+                heroTitlePrefix: 'Himalaya', heroTitleGrad: 'Thử thách trí não',
+                heroDesc: 'Chạy đua <strong>trí não</strong> qua sáu trại! Câu đã giải không xuất hiện lại, hãy phá <strong class="text-emerald-400">kỷ lục cá nhân</strong>.',
+                myProfileLabel: 'Hồ sơ của tôi:', btnChange: 'Đổi', myAgeRankLabel: 'Kỷ lục của tôi:', noDupLabel: 'Khử trùng lặp vĩnh viễn:', solvedSuffix: ' đã giải',
+                stopwatchTitle: '⚡ Đồng hồ bấm giờ leo đỉnh (Speedrun)', worldAvgTimeBanner: 'Thời gian gợi ý: <b class="text-white">khoảng 11~14 phút</b>',
                 currentAltLabel: 'Độ cao hiện tại', achievedRankLabel: 'Cấp đạt được', oxygenLabel: 'Bình oxy', accLabel: 'Độ chính xác',
-                estIqLabel: 'Hạng trí tuệ', rivalLabel: 'Đối thủ cùng tuổi', logTitle: 'Nhật ký thám hiểm', btnReset: 'Lượt mới (Đặt lại)',
-                stageDiffLabel: 'Độ khó', foundBallsLabel: 'Các số đã tìm thấy ở chặng này (Thu thập 6 số để vượt qua)', worldAvgLabel: 'Trung bình toàn cầu:', secUnit: 's', minUnit: 'phút',
+                estIqLabel: 'Hạng trí tuệ', rivalLabel: 'Kỷ lục của tôi', logTitle: 'Nhật ký thám hiểm', btnReset: 'Lượt mới (Đặt lại)',
+                stageDiffLabel: 'Độ khó', foundBallsLabel: 'Các số đã tìm thấy ở chặng này (Thu thập 6 số để vượt qua)', worldAvgLabel: 'Trung bình của tôi:', secUnit: 's', minUnit: 'phút',
                 ansPlaceholder: 'Nhập số đáp án (1~45)', btnSubmit: 'Xác nhận (Enter)', keypadTitle: 'Bàn phím số chạm nhanh:', keypadSub: 'Chạm nhập đáp án 1~45',
                 btnHint: 'Gợi ý Sherpa (Oxy -1)', btnSkip: 'Đường vòng (Đổi câu hỏi mới chưa ra)',
                 antiAiDesc: '<b>Bảo mật Anti-AI</b>: Chặn sao chép/dán · Bẫy DOM · Xác thực phản xạ con người',
-                boardTitle: 'Bảng xếp hạng toàn cầu theo độ tuổi & quốc gia', boardSubtitle: '<b>Từ thanh thiếu niên đến 100 tuổi!</b> Chốt sổ lúc <b>22:00 (KST)</b> hằng ngày!',
-                sortTimeBtn: '⚡ Thời gian nhanh nhất (Khuyên dùng)', sortPointsBtn: '🏆 Điểm tổng hợp', tabDaily: 'Bảng xếp hạng hôm nay', tabCountry: '🚩 Đại chiến quốc gia', tabMy: 'Kỷ lục của tôi',
-                ageLeagueTitle: 'Chọn giải đấu độ tuổi (Niềm tự hào thế hệ):', ageLeagueSub: 'Chỉ lọc theo độ tuổi đã chọn', ageAll: '🌐 Tất cả độ tuổi',
-                sortGuidePrefix: '⏱️ Sắp xếp: <b>Độ cao tối đa</b> ➔ <b>Thời gian nhanh nhất</b> | Trung bình mỗi câu:', btnRefresh: 'Làm mới',
-                thRank: 'Hạng', thAge: 'Giải độ tuổi', thCountry: 'Quốc gia', thNick: 'Biệt danh nhà leo núi', thAlt: 'Độ cao tối đa', thTime: '⏱️ Thời gian leo',
-                thSpeed: 'Tốc độ trung bình', thIq: 'Hạng trí tuệ', thAction: 'Thử thách', btnChallenge: 'Đấu',
-                bannerMyRankTitle: 'Hạng đi làm hôm nay của tôi:', bannerCommuteTip: 'Tập trung trong 10 phút đi làm để rút ngắn thời gian leo đỉnh!', bannerBtnSpeedrun: '🔥 Thử thách rút ngắn kỷ lục ngay',
-                countryDesc: 'Bảng xếp hạng tổng hợp theo tốc độ, số người leo núi và lực thám hiểm', myRecordDesc: 'Kỷ lục cá nhân xuất sắc nhất trên trình duyệt này (Không trùng lặp câu đố)', btnChangeProfile: 'Đổi Quốc gia / Độ tuổi / Biệt danh',
-                avgScoreLabel: 'Lực thám hiểm TB',
+                boardTitle: 'Kỷ lục trí não của tôi', boardSubtitle: 'Kỷ lục chỉ được lưu trên trình duyệt này.',
+                thIq: 'Hạng trí tuệ', 
+                myRecordDesc: '5 kỷ lục tốt nhất lưu trên trình duyệt này', btnChangeProfile: 'Đổi Quốc gia / Độ tuổi / Biệt danh',
                 guideTitle: 'Hướng dẫn thám hiểm & Quy tắc tạo vô hạn',
-                guide1Title: '1. Tạo vô hạn cho 100 triệu người', guide1Desc: 'Thuật toán toán học tạo ra vô số tổ hợp độc nhất. Không ai nhận câu hỏi giống nhau và câu đã giải sẽ không bao giờ xuất hiện lại.',
-                guide2Title: '2. Giải đấu độ tuổi từ thiếu niên đến 100 tuổi', guide2Desc: 'Thanh thiếu niên, giới trẻ, trung niên và người cao tuổi đều có thể trở thành quán quân tốc độ của thế hệ mình.',
+                guide1Title: '1. Câu đố mới mỗi lần', guide1Desc: 'Câu đố được tạo bằng thuật toán, câu đã giải không lặp lại trên trình duyệt này.',
+                guide2Title: '2. Đo thành tích của bạn', guide2Desc: 'Thời gian, trại đạt được và độ chính xác được lưu trên trình duyệt này để so sánh.',
                 guide3Title: '3. Nhịp độ 10 phút đi làm', guide3Desc: 'Được thiết kế cho 3-5 trạm tàu điện hoặc 10-15 phút xe buýt, kích hoạt tối đa não bộ qua 6 trạm (tổng 36 câu).',
                 thStage: 'Chặng', thStageRank: 'Cấp trại', thStageAlt: 'Độ cao', thStagePace: 'Thời gian gợi ý', thStageFocus: 'Chủ đề chính',
-                btnShare: 'Chia sẻ', btnContinue: 'Tiếp tục', profileModalTitle: 'Hồ sơ thám hiểm & Cài đặt giải đấu', profileModalSub: 'Thông tin sẽ được ghi nhận trên bảng xếp hạng quốc gia & độ tuổi.',
-                profileCountryLabel: 'Quốc gia', profileAgeLabel: 'Độ tuổi (Giải đấu)', profileNickLabel: 'Biệt danh nhà leo núi', nickPlaceholder: 'Nhập biệt danh (2~12 ký tự)', btnCancel: 'Hủy', btnSave: 'Lưu',
+                btnShare: 'Chia sẻ', btnContinue: 'Tiếp tục', profileModalTitle: 'Hồ sơ người leo núi', profileModalSub: 'Hiển thị trong kỷ lục trên trình duyệt này.',
+                profileCountryLabel: 'Quốc gia', profileAgeLabel: 'Độ tuổi', profileNickLabel: 'Biệt danh nhà leo núi', nickPlaceholder: 'Nhập biệt danh (2~12 ký tự)', btnCancel: 'Hủy', btnSave: 'Lưu',
                 footerAbout: 'Giới thiệu', footerTerms: 'Điều khoản & Miễn trừ', footerPrivacy: 'Chính sách bảo mật', footerContact: 'Liên hệ',
-                rankSuffix: ' Cấp', rankChallenge: ' Thử thách cấp', rankPosSuffix: '', expComplete: 'HOÀN THÀNH THÁM HIỂM', summitConquered: 'Chinh phục đỉnh Everest thành công!',
-                allClearedDesc: 'Đã vượt qua tất cả các chặng! Hãy rút ngắn thời gian để giữ vững vị trí số 1 toàn cầu.', secWithin: 's', numberLabel: 'Số', doneLabel: 'Hoàn thành', climberMe: 'Tôi', leagueSuffix: 'Giải',
+                rankSuffix: ' Cấp', rankChallenge: ' Thử thách cấp', expComplete: 'HOÀN THÀNH THÁM HIỂM', summitConquered: 'Chinh phục đỉnh Everest thành công!',
+                allClearedDesc: 'Đã vượt mọi chặng! Hãy rút ngắn thời gian của chính bạn.', secWithin: 's', numberLabel: 'Số', doneLabel: 'Hoàn thành', climberMe: 'Tôi', 
                 qType_수열_추리: 'Dãy số', qType_방정식: 'Phương trình', qType_연상_퀴즈: 'Liên tưởng', qType_올림피아드: 'Olympiad',
                 qType_피라미드_삼각형: 'Tam giác kim tự tháp', qType_3D_입체_큐브: 'Khối 3D', qType_도형_기하학: 'Hình học', qType_격자_사각형: 'Lưới ô vuông', qType_오각별_각도: 'Góc ngôi sao', qType_계산_퍼즐: 'Đố tính toán',
                 weatherLukla: 'Khởi điểm · Gió cao nguyên nhẹ', weatherBasecamp: 'Basecamp · Gió tuyết quang đãng', weatherIcefall: 'Thác băng Khumbu · Tuyết rơi nhẹ', weatherValley: 'Thung lũng Cwm · Bão tuyết tăng', weatherGale: 'Dốc Lhotse · Cảnh báo gió 85km/h', weatherDeathZone: '🌪️ [Vùng tử địa] Bão tuyết Whiteout mù mịt!', weatherSummitStorm: '⚡ Vách đỉnh Everest · Gió tuyết cực hạn', weatherSummitGlory: '👑 Đã chinh phục đỉnh Everest! Ánh dương vàng trên mây'
             },
             es: {
-                viewLeaderboard: 'Ver clasificación', brandTitle: 'KMS Lotto Lab', brandBadge: 'INFINITE BRAIN',
-                navHome: 'Inicio', navLeaderboard: 'Ranking por edad', navHow: 'Cómo jugar',
-                topNotice: '⚠️ Este juego cuenta con <strong class="text-slate-200">generación 100% procedural</strong>. Los puzles son únicos para 100M de jugadores y los resueltos nunca se repiten.',
-                dailyChampionship: '🏆 [Campeonato Diario por Edad]',
-                dailyChampionshipDesc: 'Diariamente a las <b class="text-white">22:00</b> anuncia a los campeones mundiales por edad:',
-                heroBadge1: '100 millones de usuarios con puzles 100% únicos (sin duplicados)', heroBadge2: '🚇 Desafío de viaje de 10 min',
-                heroTitlePrefix: 'Himalaya', heroTitleGrad: 'Speedrun por edad y país',
-                heroDesc: '¡Una carrera mental de <strong>jóvenes a centenarios</strong>!<br class="hidden sm:inline">Los puzles resueltos <strong>nunca se repiten</strong>. ¡Supera el <strong class="text-emerald-400">tiempo promedio mundial</strong> en tiempo real!',
-                myProfileLabel: 'Mi perfil:', btnChange: 'Cambiar', myAgeRankLabel: 'Mi rango de edad:', noDupLabel: 'Sin duplicados:', solvedSuffix: ' resueltos',
-                stopwatchTitle: '⚡ Cronómetro de cumbre (Speedrun)', worldAvgTimeBanner: 'Promedio mundial de cumbre: <b class="text-white">aprox. 11~14 min</b>',
+                brandTitle: 'KMS Lotto Lab', brandBadge: 'INFINITE BRAIN',
+                navHome: 'Inicio', navLeaderboard: 'Mis marcas', navHow: 'Cómo jugar',
+                topNotice: '⚠️ Es un <strong class="text-slate-200">juego mental gratuito</strong>: los retos se generan solos y los resueltos no reaparecen.',
+                heroBadge1: 'Retos nuevos en cada partida (sin repetir)', heroBadge2: '🚇 Desafío de viaje de 10 min',
+                heroTitlePrefix: 'Himalaya', heroTitleGrad: 'Contrarreloj mental',
+                heroDesc: '¡Una <strong>carrera mental</strong> por seis campamentos! Los retos resueltos no vuelven: supera <strong class="text-emerald-400">tu mejor marca</strong>.',
+                myProfileLabel: 'Mi perfil:', btnChange: 'Cambiar', myAgeRankLabel: 'Mi mejor marca:', noDupLabel: 'Sin duplicados:', solvedSuffix: ' resueltos',
+                stopwatchTitle: '⚡ Cronómetro de cumbre (Speedrun)', worldAvgTimeBanner: 'Tiempo orientativo: <b class="text-white">aprox. 11~14 min</b>',
                 currentAltLabel: 'Altitud actual', achievedRankLabel: 'Nivel alcanzado', oxygenLabel: 'Oxígeno', accLabel: 'Precisión',
-                estIqLabel: 'Nivel mental', rivalLabel: 'Rival de mi edad', logTitle: 'Diario de expedición', btnReset: 'Nuevo intento (Reiniciar)',
-                stageDiffLabel: 'Dificultad', foundBallsLabel: 'Números encontrados en esta etapa (Reúne 6 para avanzar)', worldAvgLabel: 'Promedio mundial:', secUnit: 's', minUnit: 'm',
+                estIqLabel: 'Nivel mental', rivalLabel: 'Mi mejor marca', logTitle: 'Diario de expedición', btnReset: 'Nuevo intento (Reiniciar)',
+                stageDiffLabel: 'Dificultad', foundBallsLabel: 'Números encontrados en esta etapa (Reúne 6 para avanzar)', worldAvgLabel: 'Mi promedio:', secUnit: 's', minUnit: 'm',
                 ansPlaceholder: 'Ingresa el número (1~45)', btnSubmit: 'Enviar (Enter)', keypadTitle: 'Teclado numérico táctil:', keypadSub: 'Toca para ingresar 1~45',
                 btnHint: 'Pista del Sherpa (Oxígeno -1)', btnSkip: 'Desvío (Cambiar por un nuevo puzle)',
                 antiAiDesc: '<b>Seguridad Anti-AI</b>: Bloqueo de copia/pega · Trampas DOM · Reflejos humanos',
-                boardTitle: 'Clasificación mundial por edad y país', boardSubtitle: '<b>¡De 10 a 100+ años!</b> Cierre diario a las <b>22:00 (KST)</b> y campeones por edad!',
-                sortTimeBtn: '⚡ Tiempo más rápido (Recomendado)', sortPointsBtn: '🏆 Puntos totales', tabDaily: 'Ranking de hoy', tabCountry: '🚩 Batalla por países', tabMy: 'Mis récords',
-                ageLeagueTitle: 'Selecciona liga por edad (Orgullo generacional):', ageLeagueSub: 'Filtra por el grupo de edad seleccionado', ageAll: '🌐 Todas las edades',
-                sortGuidePrefix: '⏱️ Orden: <b>Altitud máxima</b> ➔ <b>Tiempo récord</b> | Promedio global:', btnRefresh: 'Actualizar',
-                thRank: 'Puesto', thAge: 'Liga de edad', thCountry: 'País', thNick: 'Nombre de escalador', thAlt: 'Altitud máxima', thTime: '⏱️ Tiempo de cumbre',
-                thSpeed: 'Velocidad prom.', thIq: 'Nivel mental', thAction: 'Desafío', btnChallenge: 'Retar',
-                bannerMyRankTitle: 'Mi posición de hoy:', bannerCommuteTip: '¡Concéntrate en tu trayecto de 10 minutos para batir tu récord!', bannerBtnSpeedrun: '🔥 Desafiar récord ahora',
-                countryDesc: 'Clasificación global por velocidad de cumbre, escaladores y poder de expedición', myRecordDesc: 'Mejores marcas personales guardadas en este navegador (Sin duplicados)', btnChangeProfile: 'Cambiar País / Edad / Apodo',
-                avgScoreLabel: 'Poder prom.',
+                boardTitle: 'Mis mejores marcas', boardSubtitle: 'Las marcas se guardan solo en este navegador.',
+                thIq: 'Nivel mental', 
+                myRecordDesc: 'Tus 5 mejores marcas guardadas en este navegador', btnChangeProfile: 'Cambiar País / Edad / Apodo',
                 guideTitle: 'Guía de expedición y generación procedural',
-                guide1Title: '1. Generación procedural para 100M de usuarios', guide1Desc: 'Algoritmos matemáticos generan combinaciones infinitas. Nadie recibe el mismo puzle y los resueltos no vuelven a aparecer.',
-                guide2Title: '2. Ligas de edad desde jóvenes hasta 100+', guide2Desc: 'Jóvenes, adultos y personas mayores compiten por ser el campeón más veloz de su generación.',
+                guide1Title: '1. Retos nuevos cada vez', guide1Desc: 'Los retos se generan por algoritmo y los resueltos no se repiten en este navegador.',
+                guide2Title: '2. Mide tu rendimiento', guide2Desc: 'El tiempo, el campamento alcanzado y la precisión se guardan en este navegador para comparar.',
                 guide3Title: '3. Ritmo de viaje de 10 minutos', guide3Desc: 'Diseñado para completar 6 campamentos (36 puzles en total) durante trayectos cortos de metro o autobús.',
                 thStage: 'Etapa', thStageRank: 'Grado de campamento', thStageAlt: 'Altitud', thStagePace: 'Tiempo sugerido', thStageFocus: 'Temas',
-                btnShare: 'Compartir', btnContinue: 'Continuar', profileModalTitle: 'Perfil de expedición y ligas', profileModalSub: 'Información que aparecerá en las tablas mundiales por país y edad.',
-                profileCountryLabel: 'País', profileAgeLabel: 'Grupo de edad (Liga)', profileNickLabel: 'Apodo de escalador', nickPlaceholder: 'Ingresa apodo (2-12 car.)', btnCancel: 'Cancelar', btnSave: 'Guardar',
+                btnShare: 'Compartir', btnContinue: 'Continuar', profileModalTitle: 'Perfil de escalador', profileModalSub: 'Se muestra en tus marcas de este navegador.',
+                profileCountryLabel: 'País', profileAgeLabel: 'Grupo de edad', profileNickLabel: 'Apodo de escalador', nickPlaceholder: 'Ingresa apodo (2-12 car.)', btnCancel: 'Cancelar', btnSave: 'Guardar',
                 footerAbout: 'Acerca de', footerTerms: 'Términos y condiciones', footerPrivacy: 'Política de privacidad', footerContact: 'Contacto',
-                rankSuffix: 'º Grado', rankChallenge: ' Desafío de grado', rankPosSuffix: 'º', expComplete: 'EXPEDICIÓN COMPLETADA', summitConquered: '¡Cima conquistada con éxito!',
-                allClearedDesc: '¡Superaste todas las etapas! Mejora tu tiempo para afianzar el puesto #1 del mundo.', secWithin: 's aprox.', numberLabel: 'Número', doneLabel: 'Listo', climberMe: 'YO', leagueSuffix: 'Liga',
+                rankSuffix: 'º Grado', rankChallenge: ' Desafío de grado', expComplete: 'EXPEDICIÓN COMPLETADA', summitConquered: '¡Cima conquistada con éxito!',
+                allClearedDesc: '¡Todas las etapas superadas! Intenta mejorar tu propio tiempo.', secWithin: 's aprox.', numberLabel: 'Número', doneLabel: 'Listo', climberMe: 'YO', 
                 qType_수열_추리: 'Sucesión', qType_방정식: 'Ecuación', qType_연상_퀴즈: 'Asociación', qType_올림피아드: 'Olimpiada',
                 qType_피라미드_삼각형: 'Triángulo piramidal', qType_3D_입체_큐브: 'Cubos 3D', qType_도형_기하학: 'Geometría', qType_격자_사각형: 'Cuadrícula', qType_오각별_각도: 'Ángulo estrellado', qType_계산_퍼즐: 'Puzle de cálculo',
                 weatherLukla: 'Inicio · Brisa alpina suave', weatherBasecamp: 'Campo Base · Brisa despejada', weatherIcefall: 'Cascada Khumbu · Nieve ligera', weatherValley: 'Valle Cwm · Ventisca creciente', weatherGale: 'Pared de Lhotse · Vendaval 85 km/h', weatherDeathZone: '🌪️ [Zona de muerte] ¡Ventisca blanca extrema!', weatherSummitStorm: '⚡ Pared de cumbre · Viento glacial extremo', weatherSummitGlory: '👑 ¡Everest Conquistado! Amanecer dorado entre nubes'
             },
             fr: {
-                viewLeaderboard: 'Voir le classement', brandTitle: 'KMS Lotto Lab', brandBadge: 'INFINITE BRAIN',
-                navHome: 'Accueil', navLeaderboard: 'Classement par âge', navHow: 'Comment jouer',
-                topNotice: '⚠️ Ce jeu propose une <strong class="text-slate-200">génération 100% procédurale</strong>. Les énigmes sont uniques pour 100M de joueurs et les résolues ne réapparaissent jamais.',
-                dailyChampionship: '🏆 [Championnat Quotidien par Âge]',
-                dailyChampionshipDesc: 'Chaque jour à <b class="text-white">22h00</b> sacre les champions mondiaux par âge :',
-                heroBadge1: '100 millions d\'utilisateurs avec énigmes 100% uniques', heroBadge2: '🚇 Défi trajet 10 min',
-                heroTitlePrefix: 'Himalaya', heroTitleGrad: 'Speedrun par âge et pays',
-                heroDesc: 'Un speedrun cérébral des <strong>ados aux centenaires</strong> !<br class="hidden sm:inline">Les énigmes résolues <strong>ne réapparaissent jamais</strong>. Dépassez le <strong class="text-emerald-400">temps moyen mondial</strong> en temps réel !',
-                myProfileLabel: 'Mon profil :', btnChange: 'Modifier', myAgeRankLabel: 'Rang de mon âge :', noDupLabel: 'Zéro duplication :', solvedSuffix: ' résolus',
-                stopwatchTitle: '⚡ Chronomètre d\'ascension (Speedrun)', worldAvgTimeBanner: 'Moyenne mondiale d\'ascension : <b class="text-white">env. 11~14 min</b>',
+                brandTitle: 'KMS Lotto Lab', brandBadge: 'INFINITE BRAIN',
+                navHome: 'Accueil', navLeaderboard: 'Mes records', navHow: 'Comment jouer',
+                topNotice: '⚠️ Ceci est un <strong class="text-slate-200">casse-tête gratuit</strong> : les énigmes sont générées automatiquement et ne se répètent pas.',
+                heroBadge1: 'De nouvelles énigmes à chaque partie', heroBadge2: '🚇 Défi trajet 10 min',
+                heroTitlePrefix: 'Himalaya', heroTitleGrad: 'Contre-la-montre cérébral',
+                heroDesc: 'Une <strong>course cérébrale</strong> à travers six camps ! Les énigmes résolues ne reviennent pas : battez <strong class="text-emerald-400">votre record personnel</strong>.',
+                myProfileLabel: 'Mon profil :', btnChange: 'Modifier', myAgeRankLabel: 'Mon record :', noDupLabel: 'Zéro duplication :', solvedSuffix: ' résolus',
+                stopwatchTitle: '⚡ Chronomètre d\'ascension (Speedrun)', worldAvgTimeBanner: 'Temps conseillé : <b class="text-white">env. 11~14 min</b>',
                 currentAltLabel: 'Altitude actuelle', achievedRankLabel: 'Grade atteint', oxygenLabel: 'Oxygène', accLabel: 'Précision',
-                estIqLabel: 'Grade cérébral', rivalLabel: 'Rival de mon âge', logTitle: 'Journal d\'expédition', btnReset: 'Nouvel essai (Réinitialiser)',
-                stageDiffLabel: 'Difficulté', foundBallsLabel: 'Numéros trouvés à cette étape (Rassemblez-en 6 pour avancer)', worldAvgLabel: 'Moyenne mondiale :', secUnit: 's', minUnit: 'm',
+                estIqLabel: 'Grade cérébral', rivalLabel: 'Mon record', logTitle: 'Journal d\'expédition', btnReset: 'Nouvel essai (Réinitialiser)',
+                stageDiffLabel: 'Difficulté', foundBallsLabel: 'Numéros trouvés à cette étape (Rassemblez-en 6 pour avancer)', worldAvgLabel: 'Ma moyenne :', secUnit: 's', minUnit: 'm',
                 ansPlaceholder: 'Entrez le nombre (1~45)', btnSubmit: 'Valider (Enter)', keypadTitle: 'Pavé numérique tactile :', keypadSub: 'Touchez pour saisir 1~45',
                 btnHint: 'Indice Sherpa (Oxygène -1)', btnSkip: 'Contournement (Nouvelle énigme)',
                 antiAiDesc: '<b>Sécurité Anti-IA</b>: Anti copier-coller · Pièges DOM · Réflexes humains',
-                boardTitle: 'Classement mondial par âge et pays', boardSubtitle: '<b>Des ados aux centenaires !</b> Clôture quotidienne à <b>22h00 (KST)</b> !',
-                sortTimeBtn: '⚡ Temps le plus court (Recommandé)', sortPointsBtn: '🏆 Points totaux', tabDaily: 'Classement du jour', tabCountry: '🚩 Défi des nations', tabMy: 'Mes records',
-                ageLeagueTitle: 'Sélectionnez la ligue d\'âge :', ageLeagueSub: 'Filtre uniquement selon la tranche d\'âge choisie', ageAll: '🌐 Tous âges',
-                sortGuidePrefix: '⏱️ Tri par : <b>Altitude max</b> ➔ <b>Temps le plus court</b> | Moyenne par énigme :', btnRefresh: 'Actualiser',
-                thRank: 'Rang', thAge: 'Ligue d\'âge', thCountry: 'Pays', thNick: 'Pseudo de l\'alpiniste', thAlt: 'Altitude atteinte', thTime: '⏱️ Temps d\'ascension',
-                thSpeed: 'Vitesse moy.', thIq: 'Grade cérébral', thAction: 'Action', btnChallenge: 'Défier',
-                bannerMyRankTitle: 'Mon rang du jour :', bannerCommuteTip: 'Restez concentré durant votre trajet de 10 min pour battre votre record !', bannerBtnSpeedrun: '🔥 Améliorer mon temps',
-                countryDesc: 'Classement mondial par vitesse d\'ascension, participants et force d\'expédition', myRecordDesc: 'Vos records enregistrés sur ce navigateur (Zéro doublon garanti)', btnChangeProfile: 'Changer Pays / Âge / Pseudo',
-                avgScoreLabel: 'Force d\'expéd. moy.',
+                boardTitle: 'Mes meilleurs records', boardSubtitle: 'Les records sont enregistrés uniquement dans ce navigateur.',
+                thIq: 'Grade cérébral', 
+                myRecordDesc: 'Vos 5 meilleurs records enregistrés dans ce navigateur', btnChangeProfile: 'Changer Pays / Âge / Pseudo',
                 guideTitle: 'Guide de l\'expédition & Génération procédurale',
-                guide1Title: '1. Génération procédurale pour 100M', guide1Desc: 'Des algorithmes mathématiques créent une infinité de combinaisons uniques sans répétition à vie.',
-                guide2Title: '2. Ligues d\'âge des ados aux centenaires', guide2Desc: 'Chaque génération concourt pour décrocher le titre de champion de vitesse.',
+                guide1Title: '1. De nouvelles énigmes à chaque fois', guide1Desc: 'Les énigmes sont générées par algorithme et celles résolues ne reviennent pas sur ce navigateur.',
+                guide2Title: '2. Mesurez-vous', guide2Desc: 'Temps, camp atteint et précision sont enregistrés dans ce navigateur pour comparaison.',
                 guide3Title: '3. Rythme trajet de 10 minutes', guide3Desc: 'Conçu pour gravir 6 camps (36 énigmes au total) en quelques stations de métro ou de bus.',
                 thStage: 'Étape', thStageRank: 'Grade de camp', thStageAlt: 'Altitude', thStagePace: 'Temps suggéré', thStageFocus: 'Thèmes',
-                btnShare: 'Partager', btnContinue: 'Continuer', profileModalTitle: 'Profil d\'expédition & Paramètres de ligue', profileModalSub: 'Informations enregistrées sur les classements par pays et âge.',
-                profileCountryLabel: 'Pays', profileAgeLabel: 'Tranche d\'âge (Ligue)', profileNickLabel: 'Pseudo de l\'alpiniste', nickPlaceholder: 'Entrez un pseudo (2-12 car.)', btnCancel: 'Annuler', btnSave: 'Enregistrer',
+                btnShare: 'Partager', btnContinue: 'Continuer', profileModalTitle: 'Profil de l\'alpiniste', profileModalSub: 'Affiché sur vos records dans ce navigateur.',
+                profileCountryLabel: 'Pays', profileAgeLabel: 'Tranche d\'âge', profileNickLabel: 'Pseudo de l\'alpiniste', nickPlaceholder: 'Entrez un pseudo (2-12 car.)', btnCancel: 'Annuler', btnSave: 'Enregistrer',
                 footerAbout: 'À propos', footerTerms: 'Conditions d\'utilisation', footerPrivacy: 'Politique de confidentialité', footerContact: 'Contact',
-                rankSuffix: 'e Grade', rankChallenge: ' Défi de grade', rankPosSuffix: 'e', expComplete: 'EXPÉDITION TERMINÉE', summitConquered: 'Sommet conquis avec succès !',
-                allClearedDesc: 'Toutes les étapes franchies ! Améliorez votre temps pour consolider votre 1ère place mondiale.', secWithin: 's env.', numberLabel: 'Numéro', doneLabel: 'Terminé', climberMe: 'MOI', leagueSuffix: 'Ligue',
+                rankSuffix: 'e Grade', rankChallenge: ' Défi de grade', expComplete: 'EXPÉDITION TERMINÉE', summitConquered: 'Sommet conquis avec succès !',
+                allClearedDesc: 'Toutes les étapes franchies ! Essayez d\'améliorer votre temps.', secWithin: 's env.', numberLabel: 'Numéro', doneLabel: 'Terminé', climberMe: 'MOI', 
                 qType_수열_추리: 'Suite logique', qType_방정식: 'Équation', qType_연상_퀴즈: 'Association', qType_올림피아드: 'Olympiade',
                 qType_피라미드_삼각형: 'Triangle pyramidal', qType_3D_입체_큐브: 'Cubes 3D', qType_도형_기하학: 'Géométrie', qType_격자_사각형: 'Grille carrée', qType_오각별_각도: 'Angle d\'étoile', qType_계산_퍼즐: 'Casse-tête calcul',
                 weatherLukla: 'Départ · Brise alpine calme', weatherBasecamp: 'Camp de base · Brise claire', weatherIcefall: 'Cascade Khumbu · Neige légère', weatherValley: 'Combe occidentale · Tempête naissante', weatherGale: 'Face du Lhotse · Coup de vent 85 km/h', weatherDeathZone: '🌪️ [Zone de mort] Blizzard blanc extrême !', weatherSummitStorm: '⚡ Crête sommitale · Vent polaire extrême', weatherSummitGlory: '👑 Everest vaincu ! Aurore dorée au-dessus des nuages'
             },
             ar: {
-                viewLeaderboard: 'عرض لوحة الصدارة', brandTitle: 'مختبر KMS لوتو', brandBadge: 'INFINITE BRAIN',
-                navHome: 'الرئيسية', navLeaderboard: 'ترتيب الفئات العمرية', navHow: 'طريقة اللعب',
-                topNotice: '⚠️ هذه اللعبة تعتمد على <strong class="text-slate-200">توليد إجرائي 100% لسباق الذكاء والسرعة</strong>. مسائل فريدة لـ 100 مليون لاعب دون تكرار للأبد.',
-                dailyChampionship: '🏆 [بطولة الفئات العمرية اليومية]',
-                dailyChampionshipDesc: 'يومياً عند الساعة <b class="text-white">22:00</b> يتم إعلان أبطال الصعود الأسرع في العالم:',
-                heroBadge1: '100 مليون لاعب بمسائل فريدة 100% دون تكرار', heroBadge2: '🚇 تحدي الـ 10 دقائق أثناء التنقل',
-                heroTitlePrefix: 'هملايا', heroTitleGrad: 'سباق السرعة حسب الفئة العمرية والبلد',
-                heroDesc: 'سباق ذكاء وتحدي سرعة من <strong>المراهقين حتى 100 عام</strong>!<br class="hidden sm:inline">المسائل التي تحلها <strong>لن تظهر لك مجدداً أبداً</strong>. حطم <strong class="text-emerald-400">متوسط زمن الحل العالمي</strong> مباشرة!',
-                myProfileLabel: 'ملفي الشخصي:', btnChange: 'تعديل', myAgeRankLabel: 'ترتيب فئتي العمرية:', noDupLabel: 'استبعاد التكرار الدائم:', solvedSuffix: ' محلولة',
-                stopwatchTitle: '⚡ ساعة إيقاف صعود القمة (سباق السرعة)', worldAvgTimeBanner: 'متوسط زمن الصعود العالمي: <b class="text-white">حوالي 11-14 دقيقة</b>',
+                brandTitle: 'مختبر KMS لوتو', brandBadge: 'INFINITE BRAIN',
+                navHome: 'الرئيسية', navLeaderboard: 'سجلاتي', navHow: 'طريقة اللعب',
+                topNotice: '⚠️ هذه <strong class="text-slate-200">ألغاز ذهنية مجانية</strong> تُولَّد تلقائياً ولا تتكرر.',
+                heroBadge1: 'ألغاز جديدة في كل جولة دون تكرار', heroBadge2: '🚇 تحدي الـ 10 دقائق أثناء التنقل',
+                heroTitlePrefix: 'هملايا', heroTitleGrad: 'تحدي العقل ضد الوقت',
+                heroDesc: 'سباق <strong>ذهني</strong> عبر ستة معسكرات! لا تتكرر الألغاز التي حللتها، فحطّم <strong class="text-emerald-400">رقمك الشخصي</strong>.',
+                myProfileLabel: 'ملفي الشخصي:', btnChange: 'تعديل', myAgeRankLabel: 'أفضل رقم لي:', noDupLabel: 'استبعاد التكرار الدائم:', solvedSuffix: ' محلولة',
+                stopwatchTitle: '⚡ ساعة إيقاف صعود القمة (سباق السرعة)', worldAvgTimeBanner: 'الزمن المقترح: <b class="text-white">نحو 11~14 دقيقة</b>',
                 currentAltLabel: 'الارتفاع الحالي', achievedRankLabel: 'المستوى المنجز', oxygenLabel: 'أسطوانة الأكسجين', accLabel: 'الصواب/المحاولات',
-                estIqLabel: 'تصنيف الدماغ', rivalLabel: 'منافس فئتي العمرية', logTitle: 'سجل الرحلة', btnReset: 'محاولة جديدة (إعادة ضبط)',
-                stageDiffLabel: 'الصعوبة', foundBallsLabel: 'الأرقام المكتشفة في هذه المرحلة (اجمع 6 للتقدم)', worldAvgLabel: 'المتوسط العالمي:', secUnit: 'ث', minUnit: 'د',
+                estIqLabel: 'تصنيف الدماغ', rivalLabel: 'أفضل رقم لي', logTitle: 'سجل الرحلة', btnReset: 'محاولة جديدة (إعادة ضبط)',
+                stageDiffLabel: 'الصعوبة', foundBallsLabel: 'الأرقام المكتشفة في هذه المرحلة (اجمع 6 للتقدم)', worldAvgLabel: 'متوسطي:', secUnit: 'ث', minUnit: 'د',
                 ansPlaceholder: 'أدخل الرقم الصحيح (1~45)', btnSubmit: 'تأكيد (Enter)', keypadTitle: 'لوحة أرقام بلمسة واحدة:', keypadSub: 'إدخال باللمس للإجابة من 1 إلى 45',
                 btnHint: 'تلميح الشيربا (أكسجين -1)', btnSkip: 'طريق جانبي (استبدال بمسألة جديدة)',
                 antiAiDesc: '<b>حماية ضد الذكاء الاصطناعي</b>: منع النسخ واللصق · فخاخ DOM · التحقق من سرعة الاستجابة البشرية',
-                boardTitle: 'لوحة الصدارة العالمية حسب الفئة العمرية والبلد', boardSubtitle: '<b>من المراهقين حتى 100 عام!</b> إغلاق يومي عند الساعة <b>22:00 (KST)</b> وإعلان أبطال الفئات!',
-                sortTimeBtn: '⚡ الأسرع زمناً (موصى به)', sortPointsBtn: '🏆 مجموع النقاط', tabDaily: 'ترتيب اليوم', tabCountry: '🚩 منافسة الدول', tabMy: 'سجلاتي',
-                ageLeagueTitle: 'اختر دوري الفئة العمرية (فخر الأجيال):', ageLeagueSub: 'تصفية السجلات حسب الفئة العمرية المحددة فقط', ageAll: '🌐 جميع الأعمار',
-                sortGuidePrefix: '⏱️ الترتيب: <b>أعلى ارتفاع</b> ➔ <b>أسرع زمن</b> | متوسط حل المسألة عالمياً:', btnRefresh: 'تحديث',
-                thRank: 'الترتيب', thAge: 'دوري الفئة', thCountry: 'البلد', thNick: 'اسم المستكشف', thAlt: 'أعلى نقطة', thTime: '⏱️ زمن الصعود',
-                thSpeed: 'متوسط السرعة', thIq: 'تصنيف الدماغ', thAction: 'تحدي', btnChallenge: 'تحدي',
-                bannerMyRankTitle: 'ترتيبي اليوم أثناء التنقل:', bannerCommuteTip: 'ركز خلال تنقلك لمدة 10 دقائق لتحطيم رقمك القياسي والصعود بأسرع وقت!', bannerBtnSpeedrun: '🔥 ابدأ تحدي تحطيم الرقم الآن',
-                countryDesc: 'الترتيب العام حسب سرعة الصعود وعدد المتسابقين ومجموع قوة الاستكشاف', myRecordDesc: 'أفضل الأرقام القياسية المحفوظة على هذا المتصفح (دون تكرار نهائياً)', btnChangeProfile: 'تعديل الدولة / الفئة / الاسم',
-                avgScoreLabel: 'متوسط قوة الاستكشاف',
+                boardTitle: 'أفضل سجلاتي الذهنية', boardSubtitle: 'تُحفظ السجلات في هذا المتصفح فقط.',
+                thIq: 'تصنيف الدماغ', 
+                myRecordDesc: 'أفضل 5 سجلات محفوظة في هذا المتصفح', btnChangeProfile: 'تعديل الدولة / الفئة / الاسم',
                 guideTitle: 'دليل الرحلة وقواعد التوليد اللانهائي',
-                guide1Title: '1. توليد لا نهائي لـ 100 مليون لاعب متزامن', guide1Desc: 'خوارزمية رياضية تولد احتمالات لا نهائية. لا يحصل اثنان على نفس المسألة، والمسائل التي تحلها لن تتكرر لك مدى الحياة.',
-                guide2Title: '2. دوريات عمرية من المراهقين حتى 100 عام', guide2Desc: 'يتنافس الجميع لنيل لقب أسرع متسابق في جيلهم.',
+                guide1Title: '1. ألغاز جديدة كل مرة', guide1Desc: 'تُولَّد الألغاز بخوارزمية، ولا يتكرر ما حللته في هذا المتصفح.',
+                guide2Title: '2. قس أداءك', guide2Desc: 'يُحفظ الزمن والمعسكر والدقة في هذا المتصفح للمقارنة.',
                 guide3Title: '3. إيقاع التنقل في 10 دقائق', guide3Desc: 'مصمم لتشغيل الدماغ بكامل طاقته عبر 6 معسكرات (36 مسألة إجمالاً) خلال 3-5 محطات مترو أو ركوب الحافلة.',
                 thStage: 'المرحلة', thStageRank: 'درجة المعسكر', thStageAlt: 'الارتفاع', thStagePace: 'الزمن المستهدف', thStageFocus: 'الموضوعات الرئيسية',
-                btnShare: 'مشاركة', btnContinue: 'متابعة', profileModalTitle: 'ملف الرحلة وإعدادات الدوري', profileModalSub: 'المعلومات التي ستسجل في لوحة الصدارة العالمية حسب الدولة والعمر.',
-                profileCountryLabel: 'الدولة', profileAgeLabel: 'الفئة العمرية (الدوري)', profileNickLabel: 'اسم المستكشف', nickPlaceholder: 'أدخل الاسم المستعار (2-12 حرف)', btnCancel: 'إلغاء', btnSave: 'حفظ',
+                btnShare: 'مشاركة', btnContinue: 'متابعة', profileModalTitle: 'ملف المستكشف', profileModalSub: 'يظهر في سجلاتك في هذا المتصفح.',
+                profileCountryLabel: 'الدولة', profileAgeLabel: 'الفئة العمرية', profileNickLabel: 'اسم المستكشف', nickPlaceholder: 'أدخل الاسم المستعار (2-12 حرف)', btnCancel: 'إلغاء', btnSave: 'حفظ',
                 footerAbout: 'عن المنصة', footerTerms: 'الشروط والأحكام', footerPrivacy: 'سياسة الخصوصية', footerContact: 'اتصل بنا',
-                rankSuffix: ' درجة', rankChallenge: ' تحدي الدرجة', rankPosSuffix: '', expComplete: 'اكتملت الرحلة بنجاح', summitConquered: 'تم فتح القمة بنجاح!',
-                allClearedDesc: 'تم اجتياز جميع المراحل! اختصر وقتك لترسيخ صدارتك للمركز الأول عالمياً.', secWithin: 'ثانية تقريباً', numberLabel: 'رقم', doneLabel: 'تم', climberMe: 'أنا', leagueSuffix: 'دوري',
+                rankSuffix: ' درجة', rankChallenge: ' تحدي الدرجة', expComplete: 'اكتملت الرحلة بنجاح', summitConquered: 'تم فتح القمة بنجاح!',
+                allClearedDesc: 'اجتزت جميع المراحل! حاول تحسين زمنك.', secWithin: 'ثانية تقريباً', numberLabel: 'رقم', doneLabel: 'تم', climberMe: 'أنا', 
                 qType_수열_추리: 'متتالية عددية', qType_방정식: 'معادلة رياضية', qType_연상_퀴즈: 'لغز ترابطي', qType_올림피아드: 'أولمبياد الرياضيات',
                 qType_피라미드_삼각형: 'مثلث هرمي', qType_3D_입체_큐브: 'مكعبات 3D', qType_도형_기하학: 'الهندسة الرياضية', qType_격자_사각형: 'شبكة المربعات', qType_오각별_각도: 'زوايا النجمة', qType_계산_퍼즐: 'لغز حسابي',
                 weatherLukla: 'نقطة الانطلاق · نسيم جبلي عليل', weatherBasecamp: 'المعسكر الرئيسي · نسيم ثلجي صافٍ', weatherIcefall: 'جليد خومبو · ثلوج خفيفة', weatherValley: 'وادي كوم · عاصفة ثلجية متصاعدة', weatherGale: 'جدار لوتسي · تحذير رياح 85 كم/ساعة', weatherDeathZone: '🌪️ [منطقة الموت] عاصفة ثلجية بيضاء عمياء عاتية!', weatherSummitStorm: '⚡ جدار القمة · رياح قطبية بالغة الشدة', weatherSummitGlory: '👑 تم فتح قمة إيفرست! شروق ذهبي مهيب فوق السحاب'
@@ -1156,7 +925,7 @@
                 { name: 'Camp 1 · Khumbu Icefall', topics: 'Fibonacci · Square Numbers · Multiples', desc: 'Ice towers. Catch fast sequences like 1, 1, 2, 3, 5.' },
                 { name: 'Camp 2 · Western Cwm', topics: 'Interleaved Sequences · Primes · Combinatorics', desc: '"Valley of Silence". Stay focused as time ticks fast.' },
                 { name: 'Camp 3 · Lhotse Face', topics: 'Functional Mapping · 2nd Differences · Logic', desc: '45° ice wall. Intuitive brain speed is crucial here.' },
-                { name: 'Camp 4 · South Col (Death Zone)', topics: 'Operator Puzzles · Tribonacci · Age Equations', desc: '⚠️ Death Zone! Over 70% of climbers worldwide drop out here.' },
+                { name: 'Camp 4 · South Col (Death Zone)', topics: 'Operator Puzzles · Tribonacci · Age Equations', desc: '⚠️ Death Zone! The hardest stretch of the climb.' },
                 { name: 'Everest Summit', topics: 'Math Olympiad (IMO) · Euler Totient · Catalan · Legendre', desc: 'Roof of the World 8,848m! Conquer IMO/AIME olympiad-level number theory and combinatorics to reach the summit.' },
             ],
             zh: [
@@ -1164,7 +933,7 @@
                 { name: '1号营地 · 昆布冰瀑', topics: '斐波那契 · 平方数 · 乘法数列', desc: '冰塔林区域。快速捕捉 1, 1, 2, 3, 5 等连续数列。' },
                 { name: '2号营地 · 西穹山谷', topics: '交错数列 · 质数 · 组合应用', desc: '“沉默之谷”。稍有松懈，时间就会飞速流逝。' },
                 { name: '3号营地 · 洛子峰冰壁', topics: '函数对应 · 二阶差分 · 综合逻辑', desc: '45度冰壁。需要高度直觉和反应速度的高难度路段。' },
-                { name: '4号营地 · 南坳（死亡地带）', topics: '运算符号谜题 · 三波那契 · 年龄方程', desc: '⚠️ 死亡地带！全球70%的攀登者在此止步。' },
+                { name: '4号营地 · 南坳（死亡地带）', topics: '运算符号谜题 · 三波那契 · 年龄方程', desc: '⚠️ 死亡地带！全程最难的一段。' },
                 { name: '珠穆朗玛峰顶', topics: '国际数学奥林匹克(IMO) · 欧拉函数 · 卡特兰数 · 勒让德公式', desc: '世界之巅 8,848米！通过国际数学奥赛级别极限数论与组合测试方可登顶。' },
             ],
             ja: [
@@ -1172,7 +941,7 @@
                 { name: 'キャンプ1 · クンブ氷瀑', topics: 'フィボナッチ · 平方数 · 乗算数列', desc: '氷塔地帯。1, 1, 2, 3, 5のようにテンポよく続く数字を掴みましょう。' },
                 { name: 'キャンプ2 · ウェスタン・クーム', topics: '交差数列 · 素数 · 応用問題', desc: '「沈黙の谷」。気を抜くとあっという間に時間が過ぎていきます。' },
                 { name: 'キャンプ3 · ローツェ・フェイス', topics: '関数対応 · 2階階差 · 総合パズル', desc: '45度の氷壁。直感的な頭脳スピードが求められる難所です。' },
-                { name: 'キャンプ4 · サウスコル（死の地帯）', topics: '演算記号パズル · トリボナッチ · 年齢方程式', desc: '⚠️ 死のゾーン！世界中の登山者の70%が脱落する魔の区間です。' },
+                { name: 'キャンプ4 · サウスコル（死の地帯）', topics: '演算記号パズル · トリボナッチ · 年齢方程式', desc: '⚠️ 死の地帯！最も難しい区間です。' },
                 { name: 'エベレスト山頂', topics: '国際数学オリンピック(IMO) · オイラー関数 · カタラン数 · ルジャンドル公式', desc: '世界の頂 8,848m！IMO/AIMEレベルの極限の整数論・組合せ論を解き明かし頂上へ。' },
             ],
             vi: [
@@ -1180,7 +949,7 @@
                 { name: 'Trại 1 · Thác băng Khumbu', topics: 'Fibonacci · Số chính phương · Cấp số nhân', desc: 'Khu vực tháp băng. Nhận diện các dãy số nhanh như 1, 1, 2, 3, 5.' },
                 { name: 'Trại 2 · Western Cwm', topics: 'Dãy số xen kẽ · Số nguyên tố · Bài toán đố', desc: '"Thung lũng im lặng". Thời gian trôi qua rất nhanh nếu lơ là.' },
                 { name: 'Trại 3 · Vách đá Lhotse', topics: 'Ánh xạ hàm số · Sai phân bậc 2 · Logic', desc: 'Bức tường băng 45 độ. Cần tốc độ tư duy trực giác tối đa.' },
-                { name: 'Trại 4 · South Col (Vùng tử thần)', topics: 'Toán dấu phép tính · Tribonacci · Phương trình tuổi', desc: '⚠️ Vùng tử thần! 70% người leo núi trên toàn thế giới phải dừng bước tại đây.' },
+                { name: 'Trại 4 · South Col (Vùng tử thần)', topics: 'Toán dấu phép tính · Tribonacci · Phương trình tuổi', desc: '⚠️ Vùng tử thần! Đây là chặng khó nhất.' },
                 { name: 'Đỉnh Everest', topics: 'Olympic Toán quốc tế (IMO) · Phi Euler · Số Catalan · Legendre', desc: 'Nóc nhà thế giới 8.848m! Vượt qua các bài toán số học & tổ hợp đỉnh cao IMO để lên đỉnh vinh quang.' },
             ],
             es: [
@@ -1188,7 +957,7 @@
                 { name: 'Campamento 1 · Cascada de Khumbu', topics: 'Fibonacci · Cuadrados · Secuencias multiplicativas', desc: 'Torres de hielo. Capta secuencias veloces como 1, 1, 2, 3, 5.' },
                 { name: 'Campamento 2 · Western Cwm', topics: 'Secuencias entrelazadas · Primos · Combinatoria', desc: '"Valle del Silencio". Mantén la concentración o el tiempo volará.' },
                 { name: 'Campamento 3 · Pared del Lhotse', topics: 'Mapeo funcional · Diferencias de 2° orden · Lógica', desc: 'Pared de hielo a 45°. La agilidad mental intuitiva es decisiva.' },
-                { name: 'Campamento 4 · Collado Sur (Zona de la Muerte)', topics: 'Puzle de operadores · Tribonacci · Ecuaciones de edad', desc: '⚠️ ¡Zona de la Muerte! El 70% de los escaladores mundiales queda eliminado aquí.' },
+                { name: 'Campamento 4 · Collado Sur (Zona de la Muerte)', topics: 'Puzle de operadores · Tribonacci · Ecuaciones de edad', desc: '⚠️ ¡Zona de la Muerte! El tramo más difícil.' },
                 { name: 'Cima del Everest', topics: 'Olimpiada Matemática (IMO) · Función Fi de Euler · Números de Catalán · Legendre', desc: '¡El Techo del Mundo a 8.848m! Supera enigmas de nivel IMO/AIME para conquistar la cumbre.' },
             ],
             fr: [
@@ -1196,7 +965,7 @@
                 { name: 'Camp 1 · Cascade de glace du Khumbu', topics: 'Fibonacci · Carrés · Suites géométriques', desc: 'Tours de glace. Identifiez les suites rapides comme 1, 1, 2, 3, 5.' },
                 { name: 'Camp 2 · Western Cwm', topics: 'Suites entrelacées · Nombres premiers · Logique', desc: '"Vallée du silence". Restez concentré car le chronomètre défile vite.' },
                 { name: 'Camp 3 · Face du Lhotse', topics: 'Fonctions · Différences d\'ordre 2 · Raisonnement', desc: 'Mur de glace à 45°. La vivacité d\'esprit intuitive est essentielle.' },
-                { name: 'Camp 4 · Col Sud (Zone de la Mort)', topics: 'Énigmes d\'opérateurs · Tribonacci · Équations d\'âge', desc: '⚠️ Zone de la Mort ! Plus de 70% des alpinistes mondiaux échouent ici.' },
+                { name: 'Camp 4 · Col Sud (Zone de la Mort)', topics: 'Énigmes d\'opérateurs · Tribonacci · Équations d\'âge', desc: '⚠️ Zone de la Mort ! Le passage le plus difficile.' },
                 { name: 'Sommet de l\'Everest', topics: 'Olympiades de Maths (IMO) · Indicatrice d\'Euler · Nombres de Catalan · Legendre', desc: 'Toit du monde à 8 848 m ! Résolvez les épreuves d\'arithmétique de niveau IMO pour atteindre le sommet.' },
             ],
             ar: [
@@ -1204,7 +973,7 @@
                 { name: 'المعسكر 1 · شلال خومبو الجليدي', topics: 'فيبوناتشي · أعداد مربعة · متتاليات ضربية', desc: 'منطقة الأبراج الجليدية. التقط السلاسل السريعة مثل 1، 1، 2، 3، 5.' },
                 { name: 'المعسكر 2 · الوادي الغربي', topics: 'متتاليات متداخلة · أعداد أولية · مسائل تركيبية', desc: '"وادي الصمت". حافظ على تركيزك فالوقت يمر بسرعة فائقة.' },
                 { name: 'المعسكر 3 · جدار لوتسي', topics: 'دوال رياضية · فروق من الدرجة الثانية · منطق', desc: 'جدار جليدي بزاوية 45 درجة. تتطلب سرعة بديهة فائقة هنا.' },
-                { name: 'المعسكر 4 · الممر الجنوبي (منطقة الموت)', topics: 'ألغاز العمليات الحسابية · تريبوناتشي · معادلات العمر', desc: '⚠️ منطقة الموت! 70% من المتسابقين حول العالم ينسحبون هنا.' },
+                { name: 'المعسكر 4 · الممر الجنوبي (منطقة الموت)', topics: 'ألغاز العمليات الحسابية · تريبوناتشي · معادلات العمر', desc: '⚠️ منطقة الموت! أصعب مرحلة في الصعود.' },
                 { name: 'قمة إيفرست', topics: 'أولمبياد الرياضيات الدولي (IMO) · دالة أويلر · أعداد كاتالان · صيغة ليجاندر', desc: 'قمة العالم 8,848 م! اجتز اختبارات نظرية الأعداد والتركيبات بمستوى الأولمبياد لتعتلي القمة.' },
             ]
         };
@@ -1332,7 +1101,6 @@
             // 6. UI 재렌더링
             loadProfile();
             renderStageTable();
-            renderGlobalBoard();
             updateGlobalAvgDisplay();
             if (typeof render === 'function' && typeof S !== 'undefined' && S) render();
             if (typeof renderHall === 'function') renderHall();
@@ -1359,7 +1127,7 @@
             },
             {
                 rank: 2, name: '캠프4 · 사우스 콜 (마의 구간)', alt: 7950, icon: '☠️', x: 415, y: 140, w: 4, fast: 32,
-                topics: '연산 기호 퍼즐 · 트리보나치 · 나이 방정식', desc: '⚠️ 마의 2등급 구간! 전세계 등반가의 70%가 탈락하는 죽음의 지대입니다.'
+                topics: '연산 기호 퍼즐 · 트리보나치 · 나이 방정식', desc: '⚠️ 마의 2등급 구간! 가장 어려운 구간입니다.'
             },
             {
                 rank: 1, name: '에베레스트 정상', alt: 8848, icon: '🚩', x: 470, y: 62, w: 5, fast: 40,
@@ -1695,7 +1463,7 @@
             puzzleDB.updateDisplay();
         }
 
-        // ================= ♾️ 1억 명 동시 접속 무한 절차적 문제 생성 엔진 (Infinite Procedural Engine) =================
+        // ================= ♾️ 무한 절차적 문제 생성 엔진 (Infinite Procedural Engine) =================
         // 수십억 가지 수학적·논리적 파라미터 조합을 즉석에서 합성하여 절대로 같은 문제가 나오지 않도록 보장합니다.
         const INFINITE_ENGINE = {
             // Tier 1: 6등 베이스캠프 (단순 등차, 한 자리 사칙연산, 일차방정식, 쉬운 연상 조합)
@@ -2319,17 +2087,15 @@
         // ================= 게임 상태 =================
         let S, qTimerId = null, runTimerId = null, busy = false;
         let myProfile = { nick: '알파인_도전자', country: '🇰🇷', age: '40대' };
-        let currentSortMode = 'time'; // 'time' or 'points'
-        let currentAgeFilter = 'ALL'; // 'ALL', '10대', '20대' ...
-
+                
         // ================= 참가자 누적 풀이 시간 자동 평균 계산 시스템 =================
-        const AVG_STATS_KEY = 'loddo_global_avg_stats_v4';
+        const AVG_STATS_KEY = 'loddo_my_avg_stats_v1';
         function getGlobalAvgStats() {
             try {
                 const s = JSON.parse(localStorage.getItem(AVG_STATS_KEY));
                 if (s && s.count > 0 && s.totalSec > 0) return s;
             } catch (e) { }
-            return { count: 3420, totalSec: 62244 }; // 62244 / 3420 = 약 18.2초
+            return { count: 0, totalSec: 0 };
         }
         function recordQuestionTime(sec) {
             const s = getGlobalAvgStats();
@@ -2340,13 +2106,11 @@
         }
         function getGlobalAvgSec() {
             const s = getGlobalAvgStats();
-            return (s.totalSec / s.count);
+            return s.count ? s.totalSec / s.count : null;
         }
         function updateGlobalAvgDisplay() {
-            const avg = getGlobalAvgSec().toFixed(1);
-            const unit = t('secUnit', '초');
-            if ($('globalAvgBadge')) $('globalAvgBadge').textContent = `${avg}${unit}`;
-            if ($('globalAvgLeaderboardBadge')) $('globalAvgLeaderboardBadge').textContent = `${avg}${unit}`;
+            const avg = getGlobalAvgSec();
+            if ($('globalAvgBadge')) $('globalAvgBadge').textContent = avg === null ? '-' : `${avg.toFixed(1)}${t('secUnit', '초')}`;
         }
 
         // ================= 시간 포맷 유틸 =================
@@ -2375,7 +2139,7 @@
             $('heroMyFlag').textContent = myProfile.country;
             $('heroMyCountryName').textContent = countryName;
             $('heroMyNick').textContent = myProfile.nick;
-            $('heroMyAgePill').textContent = `${ageDisplay} ${t('leagueSuffix', '리그')}`;
+            $('heroMyAgePill').textContent = ageDisplay;
 
             $('navMyFlag').textContent = myProfile.country;
             $('navMyAgeBadge').textContent = ageDisplay;
@@ -2414,10 +2178,9 @@
             localStorage.setItem('loddo_user_profile_v2', JSON.stringify(myProfile));
             loadProfile();
             closeNickModal();
-            renderGlobalBoard();
+            renderHall();
         }
 
-        // ================= ♾️ [1단계] 완등 비행기록장치 (Flight Recorder) & SHA-256 서명 =================
         function recordInputActivity(key) {
             if (!S || S.over || !S.currentTelemetry) return;
             const now = Date.now();
@@ -2433,63 +2196,6 @@
             S.lastKeystrokeTime = now;
         }
 
-        async function packageExpeditionPayload(session) {
-            const raw = {
-                sessionId: session.sessionId,
-                sessionSeed: session.sessionSeed.toString(),
-                playerNick: myProfile.nick,
-                playerAgeGroup: myProfile.age,
-                countryCode: myProfile.country,
-                startedAt: session.runStart,
-                endedAt: Date.now(),
-                totalDurationMs: Math.round(Date.now() - session.runStart),
-                telemetry: session.telemetry,
-                keystrokeIntervals: session.keystrokeIntervals.slice(0, 300)
-            };
-
-            // SHA-256 위변조 방지 사후 검증 서명 해시 계산 (Web Crypto API)
-            const canonicalString = `${raw.sessionId}|${raw.sessionSeed}|${raw.totalDurationMs}|${raw.telemetry.length}|${raw.keystrokeIntervals.length}|LODDO_V1_2026`;
-            let signature = 'sha256_fallback_' + Date.now();
-            if (window.crypto && window.crypto.subtle) {
-                try {
-                    const enc = new TextEncoder();
-                    const hashBuffer = await crypto.subtle.digest('SHA-256', enc.encode(canonicalString));
-                    const hashArray = Array.from(new Uint8Array(hashBuffer));
-                    signature = hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
-                } catch (e) {
-                    console.warn('SubtleCrypto error:', e);
-                }
-            }
-
-            const signedPayload = {
-                ...raw,
-                clientHmac: signature,
-                packagedAt: Date.now()
-            };
-
-            try {
-                localStorage.setItem('loddo_latest_expedition_payload', JSON.stringify(signedPayload));
-            } catch (e) { }
-
-            return signedPayload;
-        }
-
-        function copyExpeditionPayload() {
-            const raw = localStorage.getItem('loddo_latest_expedition_payload');
-            if (!raw) {
-                alert('완등 페이로드가 없습니다. 정상(8,848m)을 정복한 후 다시 시도해 주세요.');
-                return;
-            }
-            if (navigator.clipboard) {
-                navigator.clipboard.writeText(raw).then(() => {
-                    alert('📋 엣지 사후 검증용 완등 텔레메트리(JSON)가 클립보드에 복사되었습니다!\n(36문제 반응시간, 키스트로크 간격, xoshiro256** 시드, SHA-256 서명 포함)');
-                });
-            } else {
-                prompt('완등 페이로드 JSON (복사해서 엣지 서버 테스트에 사용하세요):', raw);
-            }
-        }
-
-        // ================= 새 게임 & 타이머 =================
         function newGame() {
             clearInterval(qTimerId);
             clearInterval(runTimerId);
@@ -2512,12 +2218,12 @@
                 currentTelemetry: null
             };
             const cName = COUNTRY_MAP[myProfile.country] || '대한민국';
-            addLog(`🚇 [${myProfile.country} ${cName} ${myProfile.age} 리그] [${myProfile.nick}] 원정 출발! PRNG 시드 가동: 0x${seed.toString(16).slice(-8)}`);
+            addLog(`🚇 [${myProfile.country} ${cName} ${myProfile.age}] [${myProfile.nick}] 원정 출발! PRNG 시드 가동: 0x${seed.toString(16).slice(-8)}`);
             startRunTimer();
             nextQuestion();
             moveClimber();
             render();
-            updateRivalCard();
+            updateBestRecord();
             updateGlobalAvgDisplay();
         }
 
@@ -2532,19 +2238,16 @@
         }
 
         function updatePaceMeter() {
-            const currentExpPace = (S.stage + 1) * 87.0; // 구간당 약 1분 27초
-            const diff = S.totalSec - currentExpPace;
             const paceEl = $('paceText');
-            if (diff < -20) {
-                paceEl.className = 'text-xs font-black text-amber-300 animate-pulse';
-                paceEl.innerHTML = `⚡ 1위(8분 42초) 페이스 대비 <b>${Math.abs(diff).toFixed(0)}초 빠름! (${myProfile.age} 신기록 페이스)</b>`;
-            } else if (diff <= 30) {
-                paceEl.className = 'text-xs font-black text-emerald-400';
-                paceEl.innerHTML = `⏱️ 통근 10분 최적 템포 유지 중 (1위권 호각세)`;
-            } else {
+            const best = bestSummitSec();
+            if (best === null) {
                 paceEl.className = 'text-xs font-bold text-slate-400';
-                paceEl.innerHTML = `⏱️ 일반인 평균 완등 페이스 유지 중 (차분하게 풀어나가세요)`;
+                paceEl.textContent = '⏱️ 첫 완등 기록에 도전 중';
+                return;
             }
+            const diff = S.totalSec - best * (S.stage + 1) / 6;
+            paceEl.className = diff <= 0 ? 'text-xs font-black text-emerald-400' : 'text-xs font-bold text-slate-400';
+            paceEl.textContent = diff <= 0 ? '⏱️ 내 최고 기록보다 빠른 페이스' : '⏱️ 내 최고 기록을 쫓는 중';
         }
 
         function nextQuestion() {
@@ -2645,13 +2348,13 @@
                 // 내가 한번 푼 문제는 영구 중복 저장소에 등록하여 다시는 나오지 않게 함!
                 recordSolvedQuestion(S.q.key);
 
-                // 참가자 전체 평균 풀이 시간 실시간 계산 & 비교
+                // 내 누적 평균 풀이 시간과 비교
                 const globalAvg = getGlobalAvgSec();
                 recordQuestionTime(sec);
-                const diffSec = (globalAvg - sec).toFixed(1);
-                const avgCompareText = diffSec > 0
-                    ? `<span class="text-emerald-400 font-bold ml-1.5 text-xs">👥 참가자 평균(${globalAvg.toFixed(1)}초)보다 <b>${diffSec}초</b> 빠름!</span>`
-                    : `<span class="text-slate-400 font-medium ml-1.5 text-xs">👥 참가자 평균: ${globalAvg.toFixed(1)}초</span>`;
+                const avgCompareText = globalAvg === null ? ''
+                    : globalAvg > sec
+                        ? `<span class="text-emerald-400 font-bold ml-1.5 text-xs">내 평균(${globalAvg.toFixed(1)}초)보다 <b>${(globalAvg - sec).toFixed(1)}초</b> 빠름!</span>`
+                        : `<span class="text-slate-400 font-medium ml-1.5 text-xs">내 평균: ${globalAvg.toFixed(1)}초</span>`;
 
                 if (sec <= st.fast && !S.hintOnQ && S.wrongOnQ === 0) {
                     gain += st.w * (1.3 - sec / (st.fast * 2));
@@ -2667,7 +2370,7 @@
                 $('qCard').classList.remove('glow-ok'); void $('qCard').offsetWidth; $('qCard').classList.add('glow-ok');
                 addLog(`⭕ [${st.rank}등] 번호 <b class="text-amber-300">${S.q.a}</b> 적중! (${sec.toFixed(1)}초) · 영구 중복 배제 저장`);
                 render(true);
-                updateRivalCard();
+                updateBestRecord();
                 setTimeout(() => {
                     busy = false;
                     if (S.found.length >= 6) stageClear(); else nextQuestion();
@@ -2723,10 +2426,10 @@
             const cName = COUNTRY_MAP[myProfile.country] || '대한민국';
             addLog(`✅ <b class="text-amber-300">[${myProfile.country} ${cName} ${myProfile.age}] ${st.rank}등급 돌파!</b> ${st.name}(${fmt(st.alt)}m) 도착 · 누적: ${formatDurationHuman(S.totalSec)}`);
             const next = STAGES[S.stage];
-            const warn = next.rank === 2 ? '<div class="mt-3 text-red-300 font-bold">⚠️ 다음은 마의 2등급 구간입니다. 전세계 등반가의 70%가 탈락! 차분하고 정확하게 푸세요!</div>' : '';
+            const warn = next.rank === 2 ? '<div class="mt-3 text-red-300 font-bold">⚠️ 다음은 마의 2등급 구간입니다. 차분하고 정확하게 푸세요!</div>' : '';
             showModal(st.icon, `${st.rank}등급 달성!`, `${st.name}(${fmt(st.alt)}m)에 도달했습니다.<br>현재 누적 소요 시간: <b class="text-amber-300 font-mono text-base">${formatDurationHuman(S.totalSec)}</b><br>다음 목표: <b class="text-white">${next.name}</b> (${next.rank}등급)${warn}`, '다음 구간으로 질주', false, () => nextQuestion());
             render();
-            updateRivalCard();
+            updateBestRecord();
         }
 
         function gameOver() {
@@ -2770,80 +2473,39 @@
             const pts = calcPoints();
             S.lastIq = iq; S.lastPoints = pts; S.finalTotalSec = S.totalSec;
 
+            const prevBest = bestSummitSec();
             saveRecord(iq, pts, S.totalSec);
-            insertMyGlobalScore(iq, pts, reached ? reached.alt : START.alt, reached ? reached.rank : 7, S.totalSec, avgSpeed);
 
-            const rankPos = getMyGlobalRank();
-            const ageRankPos = getMyAgeRank();
             const cName = COUNTRY_MAP[myProfile.country] || '대한민국';
             const balls = success && S.summitNums.length ? `<div class="mt-4 text-xs text-slate-500">🎱 정상에서 찾아낸 나의 두뇌 로또 번호</div><div class="flex justify-center gap-1.5 mt-2">${[...S.summitNums].sort((a, b) => a - b).map(n => `<span class="ball ${ballColor(n)}" style="width:2.2rem;height:2.2rem;font-size:.85rem">${n}</span>`).join('')}</div>` : '';
-            const rankNotice = ageRankPos <= 3
-                ? `<div class="mt-3 p-3 rounded-2xl bg-amber-500/20 border-2 border-amber-400 text-amber-200 text-xs font-black animate-pulse">👑 [${myProfile.age} 리그 ${ageRankPos}위 입상!] ${myProfile.country} ${cName}의 명예를 드높였습니다! 오늘 밤 22:00 최종 순위 발표를 기대하세요!</div>`
-                : `<div class="mt-3 text-xs text-slate-400">내 ${myProfile.age} 리그 순위: <b class="text-amber-300 font-extrabold">${ageRankPos}위</b> (전체 통합 ${rankPos}위)</div>`;
-
-            // [1단계] 완등 시 엣지 검증용 페이로드 자동 패키징 및 SHA-256 서명
-            let payloadBox = '';
-            if (success) {
-                const payload = await packageExpeditionPayload(S);
-
-                // [2단계] Cloudflare Workers POST /api/submit-record 비동기 전송 시도
-                fetch('/api/submit-record', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify(payload)
-                }).then(async res => {
-                    if (res.ok) {
-                        const data = await res.json();
-                        console.log('✅ Cloudflare Edge 4중 검증 통과 및 Upstash Redis 랭킹 갱신 완료:', data);
-                        const statusEl = $('payloadServerStatus');
-                        if (statusEl) {
-                            statusEl.className = 'text-[10px] text-emerald-400 font-bold';
-                            statusEl.innerHTML = `🌐 전세계 공식 랭킹 <b>${data.record.globalRank}위</b> (${data.record.ageGroup} ${data.record.ageRank}위) 등록 완료!`;
-                        }
-                    }
-                }).catch(() => { });
-
-                payloadBox = `
-                    <div class="mt-3 p-3 rounded-2xl bg-indigo-950/70 border border-indigo-500/40 text-left text-xs">
-                        <div class="flex items-center justify-between text-indigo-300 font-bold mb-1">
-                            <span class="flex items-center gap-1"><i class="fa-solid fa-box-archive text-emerald-400"></i>완등 비행기록 패키지 준비 완료</span>
-                            <span class="text-[10px] text-emerald-400 font-mono font-bold bg-emerald-500/20 px-2 py-0.5 rounded">SHA-256 서명됨</span>
-                        </div>
-                        <div class="text-[10px] text-slate-400 font-mono truncate">서명: ${payload.clientHmac}</div>
-                        <div id="payloadServerStatus" class="text-[10px] text-slate-400 mt-0.5">총 36문제 풀이 텔레메트리 + 키스트로크 간격 기록 완료</div>
-                        <button onclick="copyExpeditionPayload()" class="mt-2 w-full py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold transition flex items-center justify-center gap-1.5">
-                            <i class="fa-regular fa-copy"></i>
-                            <span>완등 텔레메트리 페이로드 복사 (JSON)</span>
-                        </button>
-                    </div>`;
-            }
+            const bestNotice = success && (prevBest === null || S.totalSec < prevBest)
+                ? `<div class="mt-3 p-3 rounded-2xl bg-amber-500/20 border-2 border-amber-400 text-amber-200 text-xs font-black">🎉 내 최고 완등 기록을 새로 세웠습니다!</div>`
+                : (prevBest === null ? '' : `<div class="mt-3 text-xs text-slate-400">내 최고 완등 기록: <b class="text-amber-300 font-extrabold">${formatDurationHuman(prevBest)}</b></div>`);
 
             const body = `
-                <div class="text-slate-400 text-xs font-bold">${myProfile.country} ${cName} [${myProfile.age} 리그] · ${success ? '🏆 에베레스트 정상 완등 성공!' : `🆘 산소 고갈 · 최고 기록 ${reached ? reached.rank + '등급 (' + fmt(reached.alt) + 'm)' : '베이스캠프 미도달'}`}</div>
+                <div class="text-slate-400 text-xs font-bold">${myProfile.country} ${cName} [${myProfile.age}] · ${success ? '🏆 에베레스트 정상 완등 성공!' : `🆘 산소 고갈 · 최고 기록 ${reached ? reached.rank + '등급 (' + fmt(reached.alt) + 'm)' : '베이스캠프 미도달'}`}</div>
                 <div class="mt-3 bg-black/60 border border-amber-500/40 rounded-2xl p-4">
                     <div class="text-[11px] text-amber-400 font-bold uppercase tracking-wider">⏱️ 총 완등 소요 시간 (출퇴근 통근 기록)</div>
                     <div class="text-4xl sm:text-5xl font-black font-mono text-amber-300 mt-1">${formatDurationHuman(S.totalSec)}</div>
-                    <div class="text-xs text-slate-400 mt-1">문제당 평균 속도: <b class="text-white">${avgSpeed}초</b> (전세계 평균: ${getGlobalAvgSec().toFixed(1)}초)</div>
+                    <div class="text-xs text-slate-400 mt-1">문제당 평균 속도: <b class="text-white">${avgSpeed}초</b> (내 누적 평균: ${getGlobalAvgSec() === null ? '-' : getGlobalAvgSec().toFixed(1) + '초'})</div>
                 </div>
                 <div class="mt-3 text-[11px] text-slate-500">${t('thIq', '두뇌 등급')}: <b class="text-amber-300 text-sm font-black">${getBrainTier(iq, currentLang)}</b></div>
-                ${rankNotice}
+                ${bestNotice}
                 <div class="grid grid-cols-3 gap-2 mt-4 text-xs">
                     <div class="bg-slate-950/60 rounded-xl p-2 border border-slate-800"><div class="text-slate-500">정답률</div><div class="font-bold text-white">${acc}%</div></div>
                     <div class="bg-slate-950/60 rounded-xl p-2 border border-slate-800"><div class="text-slate-500">영구 중복 배제</div><div class="font-bold text-emerald-400">${puzzleDB.size}개</div></div>
                     <div class="bg-slate-950/60 rounded-xl p-2 border border-slate-800"><div class="text-slate-500">남은 산소</div><div class="font-bold text-sky-300">${S.o2}개</div></div>
                 </div>
                 ${balls}
-                ${payloadBox}
-                <p class="text-[10px] text-slate-600 mt-4">※ 밤 22:00까지 순위가 실시간 집계됩니다. 다시 도전해 시간을 단축하고 ${myProfile.age} 1위에 올라서세요!</p>`;
+                <p class="text-[10px] text-slate-600 mt-4">※ 기록은 이 브라우저에 저장됩니다. 다시 도전해 시간을 단축해 보세요!</p>`;
 
-            addLog(success ? `🏆 완등! 총 시간 <b class="text-amber-300">${formatDurationHuman(S.totalSec)}</b> · ${myProfile.age} ${ageRankPos}위` : `🆘 하산. 총 시간 ${formatDurationHuman(S.totalSec)} · ${myProfile.age} ${ageRankPos}위`);
+            addLog(success ? `🏆 완등! 총 시간 <b class="text-amber-300">${formatDurationHuman(S.totalSec)}</b>` : `🆘 하산. 총 시간 ${formatDurationHuman(S.totalSec)}`);
             if (success) {
                 burstSnow(80);
                 if (weatherEngine) weatherEngine.setStage(6, true);
             }
             showModal(success ? '🏆' : '🆘', success ? '1등급 정상 정복!' : '산소 고갈 · 원정 종료', body, '⚡ 다시 도전해 시간 단축하기', true);
             render();
-            renderGlobalBoard();
         }
 
         // ================= 렌더링 =================
@@ -2864,7 +2526,7 @@
             $('stageAlt').textContent = fmt(st.alt) + 'm';
             $('stageDiff').textContent = '★'.repeat(S.stage + 1 > 6 ? 6 : S.stage + 1) + '☆'.repeat(Math.max(0, 5 - S.stage));
             $('stageIcon').textContent = done ? '🏆' : st.icon;
-            $('stageDesc').textContent = done ? t('allClearedDesc', '모든 구간을 돌파했습니다! 완등 시간을 단축하여 전세계 1위를 굳혀보세요.') : st.desc;
+            $('stageDesc').textContent = done ? t('allClearedDesc', '모든 구간을 돌파했습니다! 완등 시간을 단축해 내 기록을 경신해 보세요.') : st.desc;
             $('stageCard').className = 'rounded-3xl p-5 border ' + (st.rank === 2 && !done ? 'bg-gradient-to-br from-slate-900 to-red-950 border-red-900/70' : 'bg-gradient-to-br from-slate-900 to-indigo-950 border-indigo-900/60');
             if ($('qNo')) $('qNo').textContent = done ? t('doneLabel', '완료') : `${t('numberLabel', '번호')} ${Math.min(6, S.found.length + 1)}/6`;
 
@@ -2924,371 +2586,23 @@
         }
         function shareResult() {
             const reached = S.stage === 0 ? '베이스캠프 미도달' : `${STAGES[S.stage - 1].rank}등급 (${fmt(STAGES[S.stage - 1].alt)}m)`;
-            const ageRankPos = getMyAgeRank();
-            const cName = COUNTRY_MAP[myProfile.country] || '대한민국';
             const brainTier = getBrainTier(S.lastIq || calcIq(), currentLang);
-            const text = `⚡ 히말라야 로또 원정대 [${myProfile.country} ${cName} ${myProfile.age} 리그 ${ageRankPos}위!]\n완등 소요시간: ${formatDurationHuman(S.finalTotalSec || S.totalSec)} · 두뇌 등급: ${brainTier}\n출퇴근 10분 동안 즐기는 두뇌 정복! 1억 명이 접속해도 모두 다른 문제: https://loddo.co/game`;
+            const text = `⚡ 히말라야 로또 원정대 - 내 두뇌 기록\n${reached} · 소요시간: ${formatDurationHuman(S.finalTotalSec || S.totalSec)} · 두뇌 등급: ${brainTier}\nhttps://loddo.co/game`;
             if (navigator.share) navigator.share({ title: '히말라야 로또 원정대', text }).catch(() => { });
-            else navigator.clipboard.writeText(text).then(() => alert('결과가 클립보드에 복사되었습니다! 친구들에게 공유해 경쟁해 보세요.'));
+            else navigator.clipboard.writeText(text).then(() => alert('결과가 클립보드에 복사되었습니다! 친구들에게 공유해 보세요.'));
         }
 
-        // ================= 🏆 전세계 연령별·국가별 랭킹 시스템 =================
-        const GLOBAL_SEED_USERS = [
-            { id: 'u1', country: '🇰🇷', age: '30대', nick: '설산의_알고리즘', alt: 8848, rank: '1등급 정상', iq: 154, sec: 522.4, speed: '14.5초', points: 14210 },
-            { id: 'u2', country: '🇺🇸', age: '40대', nick: 'Apex_Thinker', alt: 8848, rank: '1등급 정상', iq: 149, sec: 558.0, speed: '15.5초', points: 13950 },
-            { id: 'u3', country: '🇯🇵', age: '20대', nick: 'Tokyo_Sherpa', alt: 8848, rank: '1등급 정상', iq: 146, sec: 605.2, speed: '16.8초', points: 13720 },
-            { id: 'u4', country: '🇩🇪', age: '50대', nick: 'Euler_Kaiser', alt: 8848, rank: '1등급 정상', iq: 142, sec: 672.0, speed: '18.6초', points: 13340 },
-            { id: 'u5', country: '🇰🇷', age: '10대', nick: '과학고_루키', alt: 8848, rank: '1등급 정상', iq: 144, sec: 585.0, speed: '16.2초', points: 13420 },
-            { id: 'u6', country: '🇰🇷', age: '60대', nick: '지리산_호랑이', alt: 8848, rank: '1등급 정상', iq: 141, sec: 690.0, speed: '19.1초', points: 13210 },
-            { id: 'u7', country: '🇬🇧', age: '40대', nick: 'Oxford_Climber', alt: 7950, rank: '2등급 사우스콜', iq: 139, sec: 615.5, speed: '20.5초', points: 12150 },
-            { id: 'u8', country: '🇰🇷', age: '70대', nick: '백두대간_원로', alt: 7950, rank: '2등급 사우스콜', iq: 138, sec: 645.0, speed: '21.5초', points: 12050 },
-            { id: 'u9', country: '🇨🇦', age: '30대', nick: 'Maple_Frost', alt: 7162, rank: '3등급 로체페이스', iq: 133, sec: 580.8, speed: '24.2초', points: 11180 },
-            { id: 'u10', country: '🇰🇷', age: '80대', nick: '설산_원로원', alt: 7162, rank: '3등급 로체페이스', iq: 135, sec: 620.0, speed: '25.8초', points: 11350 },
-            { id: 'u11', country: '🇯🇵', age: '90대', nick: '후지산_현자', alt: 6400, rank: '4등급 웨스턴쿰', iq: 130, sec: 540.0, speed: '30.0초', points: 10450 },
-            { id: 'u12', country: '🇰🇷', age: '100대', nick: '백수(百壽)의_지혜', alt: 6400, rank: '4등급 웨스턴쿰', iq: 132, sec: 590.0, speed: '32.7초', points: 10620 },
-        ];
-
-        function getGlobalList() {
-            try {
-                const stored = JSON.parse(localStorage.getItem('loddo_speedrun_ranks_v5'));
-                if (stored && Array.isArray(stored) && stored.length) return stored;
-            } catch (e) { }
-            return GLOBAL_SEED_USERS;
+        // ================= 내 최고 기록 =================
+        function bestSummitSec() {
+            const r = loadRecords().find(x => x.stage === 6);
+            return r ? r.sec : null;
         }
-
-        function saveGlobalList(list) {
-            localStorage.setItem('loddo_speedrun_ranks_v5', JSON.stringify(list));
-        }
-
-        function insertMyGlobalScore(iq, points, alt, stageRankNum, totalSec, avgSpeed) {
-            const list = getGlobalList();
-            const rankTitle = stageRankNum <= 1 ? '1등급 정상' : stageRankNum <= 6 ? `${stageRankNum}등급 ${STAGES[stageRankNum - 1].name}` : '베이스캠프 미도달';
-            const meIndex = list.findIndex(u => u.isMe);
-            const myEntry = {
-                id: 'me',
-                isMe: true,
-                country: myProfile.country,
-                age: myProfile.age || '40대',
-                nick: myProfile.nick,
-                alt: alt,
-                rank: rankTitle,
-                iq: iq,
-                sec: parseFloat(totalSec.toFixed(1)),
-                speed: `${avgSpeed}초`,
-                points: points
-            };
-
-            if (meIndex >= 0) {
-                if (alt > list[meIndex].alt || (alt === list[meIndex].alt && totalSec < list[meIndex].sec)) {
-                    list[meIndex] = myEntry;
-                }
-            } else {
-                list.push(myEntry);
-            }
-
-            saveGlobalList(list);
-        }
-
-        function sortGlobalList(list) {
-            if (currentSortMode === 'time') {
-                return [...list].sort((a, b) => b.alt - a.alt || a.sec - b.sec || b.iq - a.iq);
-            } else {
-                return [...list].sort((a, b) => b.points - a.points);
-            }
-        }
-
-        function setSortMode(mode) {
-            currentSortMode = mode;
-            if (mode === 'time') {
-                $('sortTimeBtn').className = 'px-3 py-1.5 rounded-lg bg-amber-400 text-slate-950 font-black transition';
-                $('sortPointsBtn').className = 'px-3 py-1.5 rounded-lg text-slate-400 hover:text-white transition';
-                $('rankSortGuideText').innerHTML = '⏱️ 정렬: <b>최고 도달 고도</b> 우선 ➔ <b>가장 빠른 클리어 시간</b> 순서';
-            } else {
-                $('sortTimeBtn').className = 'px-3 py-1.5 rounded-lg text-slate-400 hover:text-white transition';
-                $('sortPointsBtn').className = 'px-3 py-1.5 rounded-lg bg-amber-400 text-slate-950 font-black transition';
-                $('rankSortGuideText').innerHTML = '🏆 정렬: <b>종합 랭킹 포인트</b> (고도 + 두뇌 원정력 + 시간 가산점)';
-            }
-            renderGlobalBoard();
-        }
-
-        function setAgeFilter(age) {
-            currentAgeFilter = age;
-            const buttons = $('ageFilterBar').getElementsByTagName('button');
-            for (let b of buttons) {
-                b.className = 'px-2.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 whitespace-nowrap transition';
-            }
-            const activeId = 'ageBtn_' + age;
-            if ($(activeId)) $(activeId).className = 'px-3 py-1.5 rounded-xl bg-amber-400 text-slate-950 font-black whitespace-nowrap transition';
-            renderGlobalBoard();
-        }
-
-        function getMyGlobalRank() {
-            const list = sortGlobalList(getGlobalList());
-            const idx = list.findIndex(u => u.isMe);
-            return idx >= 0 ? idx + 1 : list.length + 1;
-        }
-
-        function getMyAgeRank() {
-            const list = sortGlobalList(getGlobalList()).filter(u => u.age === myProfile.age);
-            const idx = list.findIndex(u => u.isMe);
-            return idx >= 0 ? idx + 1 : list.length + 1;
-        }
-
-        function updateRivalCard() {
-            const allSorted = sortGlobalList(getGlobalList());
-            const myAgeList = allSorted.filter(u => u.age === myProfile.age);
-            const myAgeRank = getMyAgeRank();
-
-            $('heroMyAgeRank').textContent = myAgeRank + '위';
-            $('bannerMyRankText').textContent = getMyGlobalRank() + '위';
-            $('bannerMyAgeRankBadge').textContent = `${myProfile.age} 리그 ${myAgeRank}위`;
-
-            // 내 연령대 내의 바로 위 라이벌 타겟팅
-            const targetIdx = Math.max(0, myAgeRank - 2);
-            const rival = myAgeList[targetIdx];
-            if (rival && !rival.isMe) {
-                const rCountryName = COUNTRY_MAP[rival.country] || '';
-                $('rivalText').textContent = `${rival.country} ${rival.age} ${rival.nick} (${formatDurationHuman(rival.sec)})`;
-                $('bannerMyDiffText').innerHTML = `내 연령대 라이벌 <b class="text-white">${rival.country} ${rival.age} [${rival.nick}]</b>(${formatDurationHuman(rival.sec)})를 제치고 ${myProfile.age} 1위에 도전하세요!`;
-            } else {
-                $('rivalText').textContent = `현재 ${myProfile.age} 리그 1위 독주 중!`;
-                $('bannerMyDiffText').textContent = `축하합니다! 현재 ${myProfile.age} 챔피언입니다. 밤 22시 최종 발표까지 왕좌를 지키세요!`;
-            }
-        }
-
-        // ================= ♾️ [3단계] Cloudflare 엣지 랭킹 API 연동 및 렌더링 =================
-        async function fetchLeaderboardFromEdge(category, value, sort, limit = 10) {
-            try {
-                const params = new URLSearchParams({
-                    category: category || 'global',
-                    value: value || '',
-                    sort: sort || 'time',
-                    limit: String(limit)
-                });
-                const res = await fetch(`/api/leaderboard?${params.toString()}`);
-                if (res.ok) {
-                    const data = await res.json();
-                    if (data && data.success && Array.isArray(data.leaderboard) && data.leaderboard.length > 0) {
-                        return data.leaderboard.map(item => ({
-                            rank: item.rank,
-                            age: item.ageGroup,
-                            country: item.country,
-                            nick: item.nick,
-                            alt: item.alt,
-                            rankLabel: item.rankLabel,
-                            sec: Math.round(item.durationMs / 1000),
-                            durationFormatted: item.durationFormatted,
-                            speed: item.speed,
-                            iq: item.iq,
-                            points: item.points,
-                            isMe: item.nick === myProfile.nick && item.country === myProfile.country
-                        }));
-                    }
-                }
-            } catch (e) {
-                // 백엔드 미배포 또는 오프라인 환경인 경우 로컬 시뮬레이션 데이터로 안전하게 폴백
-            }
-            return null;
-        }
-
-        async function renderGlobalBoard(forceRefresh = false) {
-            const tableBody = $('globalTableBody');
-            if (!tableBody) return;
-            if (forceRefresh) {
-                tableBody.style.opacity = '0.5';
-            }
-
-            const category = currentAgeFilter === 'ALL' ? 'global' : 'age';
-            const value = currentAgeFilter === 'ALL' ? '' : currentAgeFilter;
-            const sort = currentSortMode === 'time' ? 'time' : 'points';
-
-            // 1. Cloudflare Edge API 호출 시도 (5초 Stale-While-Revalidate 캐싱 적용)
-            const edgeList = await fetchLeaderboardFromEdge(category, value, sort, 10);
-            tableBody.style.opacity = '1';
-
-            // 2. 엣지 결과가 있으면 우선 사용, 없거나 오프라인일 경우 로컬 시뮬레이션 데이터로 부드럽게 폴백
-            let list = edgeList;
-            if (!list || !list.length) {
-                list = sortGlobalList(getGlobalList());
-                if (currentAgeFilter !== 'ALL') {
-                    list = list.filter(u => u.age === currentAgeFilter);
-                }
-                list = list.slice(0, 10).map((u, i) => ({
-                    rank: i + 1,
-                    age: u.age,
-                    country: u.country,
-                    nick: u.nick,
-                    alt: u.alt,
-                    rankLabel: u.rank.split(' ')[0],
-                    sec: u.sec,
-                    durationFormatted: formatDurationHuman(u.sec),
-                    speed: u.speed || '-',
-                    iq: u.iq,
-                    isMe: u.isMe
-                }));
-            }
-
-            const rankPosSuffix = t('rankPosSuffix', '위');
-            const medals = [`🥇 1${rankPosSuffix}`, `🥈 2${rankPosSuffix}`, `🥉 3${rankPosSuffix}`];
-            if (!list.length) {
-                tableBody.innerHTML = `<tr><td colspan="9" class="py-6 text-center text-slate-500">${currentAgeFilter} ${t('leagueSuffix', '리그')}</td></tr>`;
-                updateRivalCard();
-                return;
-            }
-
-            tableBody.innerHTML = list.map((u, i) => {
-                const rankBadge = i < 3
-                    ? `<span class="font-black text-amber-300 text-sm">${medals[i]}</span>`
-                    : `<span class="font-bold text-slate-400 pl-2">${u.rank}${rankPosSuffix}</span>`;
-                const isMeClass = u.isMe ? 'rank-my-row' : '';
-                const cName = getCountryName(u.country, currentLang);
-                const ageLabel = getAgeName(u.age || '40대', currentLang);
-                const nickDisplay = u.isMe
-                    ? `<span class="font-black text-amber-300 flex items-center gap-1.5"><span>${u.nick}</span><span class="bg-amber-400 text-slate-950 text-[10px] font-black px-1.5 py-0.2 rounded">YOU</span></span>`
-                    : `<span class="font-bold text-slate-200">${u.nick}</span>`;
-
-                return `<tr class="hover:bg-slate-800/40 transition ${isMeClass}">
-                    <td class="py-3 px-3">${rankBadge}</td>
-                    <td class="py-3 px-3 whitespace-nowrap">
-                        <span class="bg-indigo-600/40 text-indigo-300 font-bold px-2 py-0.5 rounded text-[11px] border border-indigo-500/30">${ageLabel}</span>
-                    </td>
-                    <td class="py-3 px-3 font-semibold text-slate-300 flex items-center gap-1.5 whitespace-nowrap">
-                        <span class="text-base">${u.country}</span>
-                        <span>${cName}</span>
-                    </td>
-                    <td class="py-3 px-3">${nickDisplay}</td>
-                    <td class="py-3 px-3 text-slate-300 font-medium">${fmt(u.alt)}m <span class="text-slate-500 text-[10px]">(${u.rankLabel || '정상'})</span></td>
-                    <td class="py-3 px-3 text-center">
-                        <span class="font-mono font-black text-amber-300 bg-amber-400/10 px-2.5 py-1 rounded-lg border border-amber-400/30 whitespace-nowrap">
-                            ⏱️ ${u.durationFormatted || formatDurationHuman(u.sec)}
-                        </span>
-                    </td>
-                    <td class="py-3 px-3 text-center text-slate-400 font-medium">${u.speed || '-'}</td>
-                    <td class="py-3 px-3 text-center"><span class="px-2 py-0.5 rounded-lg text-xs font-bold border ${u.iq >= 140 ? 'bg-amber-500/20 text-amber-300 border-amber-400/30' : u.iq >= 120 ? 'bg-indigo-500/20 text-indigo-300 border-indigo-400/30' : 'bg-slate-800 text-slate-300 border-slate-700'}">${getBrainTier(u.iq || 120, currentLang)}</span></td>
-                    <td class="py-3 px-3 text-right">
-                        <button onclick="targetRival('${u.country} ${u.age} ${u.nick}', ${u.sec})" class="text-[11px] px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-amber-300 hover:text-white font-semibold transition whitespace-nowrap">
-                            ${t('btnChallenge', '도전')}
-                        </button>
-                    </td>
-                </tr>`;
-            }).join('');
-
-            renderCountryBoard();
-            updateRivalCard();
-        }
-
-        function refreshLeaderboard(isManual = false) {
-            const btn = document.querySelector('button[onclick="refreshLeaderboard(true)"]');
-            if (btn) {
-                const icon = btn.querySelector('i');
-                if (icon) icon.classList.add('fa-spin');
-                setTimeout(() => { if (icon) icon.classList.remove('fa-spin'); }, 600);
-            }
-            renderGlobalBoard(true);
-            updateGlobalAvgDisplay();
-            updateSolvedCountDisplay();
-            if (isManual) {
-                const guideEl = $('rankSortGuideText');
-                if (guideEl) {
-                    const original = guideEl.innerHTML;
-                    guideEl.innerHTML = `<span class="text-emerald-400 font-bold">⚡ Cloudflare 엣지 CDN 최신 랭킹 동기화 완료!</span>`;
-                    setTimeout(() => { guideEl.innerHTML = original; }, 2000);
-                }
-            }
-        }
-
-        function targetRival(ident, sec) {
-            alert(`⚔️ [${ident}] (${formatDurationHuman(sec)})\n이 플레이어의 출퇴근 완등 기록보다 더 빠른 속도로 정상에 도달하세요!`);
-            $('ansInput').focus();
-            window.scrollTo({ top: 380, behavior: 'smooth' });
-        }
-
-        function renderCountryBoard() {
-            const countries = [
-                { flag: '🇰🇷', bestTime: `8${t('minUnit','분')} 42${t('secUnit','초')}`, avgIq: 138.4, climbers: 1240 },
-                { flag: '🇺🇸', bestTime: `9${t('minUnit','분')} 18${t('secUnit','초')}`, avgIq: 136.2, climbers: 1110 },
-                { flag: '🇯🇵', bestTime: `10${t('minUnit','분')} 05${t('secUnit','초')}`, avgIq: 135.8, climbers: 980 },
-                { flag: '🇩🇪', bestTime: `11${t('minUnit','분')} 12${t('secUnit','초')}`, avgIq: 134.5, climbers: 720 },
-                { flag: '🇬🇧', bestTime: `10${t('minUnit','분')} 15${t('secUnit','초')}`, avgIq: 133.9, climbers: 640 },
-                { flag: '🇨🇦', bestTime: `9${t('minUnit','분')} 40${t('secUnit','초')}`, avgIq: 132.8, climbers: 510 },
-            ];
-            const rankSuffix = t('rankPosSuffix', '위');
-            const climbersLabel = t('thNick', '원정대');
-            const avgScoreLabel = t('avgScoreLabel', '평균 원정력');
-            const bestTimeLabel = t('thTime', '국가 최고 완등 기록');
-            $('countryGrid').innerHTML = countries.map((c, i) => `
-                <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-4 flex items-center justify-between">
-                    <div class="flex items-center space-x-3">
-                        <span class="text-3xl">${c.flag}</span>
-                        <div>
-                            <div class="font-extrabold text-white text-sm flex items-center gap-1.5">
-                                <span>${i + 1}${rankSuffix}</span> <span>${getCountryName(c.flag, currentLang)}</span>
-                            </div>
-                            <div class="text-[11px] text-slate-400">${climbersLabel} ${fmt(c.climbers)} · ${avgScoreLabel} ${c.avgIq}pt</div>
-                        </div>
-                    </div>
-                    <div class="text-right">
-                        <div class="text-[10px] text-slate-500">${bestTimeLabel}</div>
-                        <div class="font-mono font-black text-amber-300 text-sm">⏱️ ${c.bestTime}</div>
-                    </div>
-                </div>
-            `).join('');
-        }
-
-        function switchTab(tab) {
-            ['daily', 'country', 'my'].forEach(t => {
-                const btn = $('tabBtn' + t.charAt(0).toUpperCase() + t.slice(1));
-                const content = $('tabContent' + t.charAt(0).toUpperCase() + t.slice(1));
-                if (t === tab) {
-                    btn.className = 'px-3 py-1.5 rounded-lg bg-indigo-600 text-white transition';
-                    content.classList.remove('hidden');
-                } else {
-                    btn.className = 'px-3 py-1.5 rounded-lg text-slate-400 hover:text-white transition';
-                    content.classList.add('hidden');
-                }
-            });
-        }
-
-
-        // ================= 일일 22:00 카운트다운 타이머 =================
-        function startDailyCountdown() {
-            function update() {
-                const now = new Date();
-                const target = new Date();
-                target.setHours(22, 0, 0, 0);
-                if (now >= target) target.setDate(target.getDate() + 1);
-
-                const diff = target - now;
-                const h = String(Math.floor(diff / 3600000)).padStart(2, '0');
-                const m = String(Math.floor((diff % 3600000) / 60000)).padStart(2, '0');
-                const s = String(Math.floor((diff % 60000) / 1000)).padStart(2, '0');
-                $('dailyCountdown').textContent = `${h}:${m}:${s}`;
-            }
-            update();
-            setInterval(update, 1000);
-        }
-
-        // ================= 실시간 등반 Ticker 시뮬레이션 =================
-        const LIVE_EVENTS = [
-            '🇰🇷 대한민국 30대 [설산의_알고리즘]님이 총 8분 42초의 기록으로 전세계 1위 수성 중!',
-            '🇺🇸 미국 40대 [Apex_Thinker]님이 9분 18초로 2위에 오르며 맹추격 중입니다!',
-            '🇰🇷 대한민국 10대 [과학고_루키]님이 9분 45초로 10대 부문 1위 등극!',
-            '🇯🇵 일본 20대 [Tokyo_Sherpa]님이 10분 05초로 20대 리그 1위 달성!',
-            '🇰🇷 대한민국 70대 [백두대간_원로]님이 10분 45초의 노련한 속도로 70대 부문 1위!',
-            '🇩🇪 독일 50대 [Euler_Kaiser]님이 11분 12초에 1등급 에베레스트 정상 완등 성공!',
-            '🇰🇷 대한민국 100세+ [백수(百壽)의_지혜]님이 웨스턴 쿰 캠프에 무사히 도달했습니다!'
-        ];
-        function startLiveFeed() {
-            let idx = 0;
-            setInterval(() => {
-                idx = (idx + 1) % LIVE_EVENTS.length;
-                const el = $('liveFeedText');
-                el.style.opacity = '0';
-                setTimeout(() => {
-                    el.textContent = LIVE_EVENTS[idx];
-                    el.style.opacity = '1';
-                }, 300);
-            }, 6000);
+        function updateBestRecord() {
+            const r = loadRecords()[0];
+            const label = !r ? '-' : r.stage === 6 ? formatDurationHuman(r.sec)
+                : r.stage ? `${STAGES[r.stage - 1].rank}${t('rankSuffix', '등급')} · ${formatDurationHuman(r.sec)}` : formatDurationHuman(r.sec);
+            $('heroMyBest').textContent = label;
+            $('rivalText').textContent = label;
         }
 
         // ================= 명예의 전당 (내 로컬 기록) =================
@@ -3308,6 +2622,7 @@
             renderHall();
         }
         function renderHall() {
+            updateBestRecord();
             const recs = loadRecords();
             if (!recs.length) { $('hallList').innerHTML = '<p class="text-xs text-slate-500">아직 기록이 없습니다. 첫 타임어택 원정을 떠나보세요!</p>'; return; }
             const medal = ['🥇 1위', '🥈 2위', '🥉 3위', '4위', '5위'];
@@ -3571,8 +2886,6 @@
         burstSnow(25);
         const initialLang = detectInitialLanguage();
         switchLanguage(initialLang);
-        startDailyCountdown();
-        startLiveFeed();
 
         // [1단계] IndexedDB + Bloom Set 비동기 로드 후 게임 기동
         puzzleDB.init().finally(() => {
