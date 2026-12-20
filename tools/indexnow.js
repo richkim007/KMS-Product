@@ -41,7 +41,7 @@ function toUrl(p) {
   if (/^https?:\/\//.test(p)) return p;
   const rel = p.replace(/\\/g, '/').replace(/^\.?\//, '');
   if (rel === 'index.html') return `${ORIGIN}/`;
-  return `${ORIGIN}/${rel}`;
+  return `${ORIGIN}/${rel.replace(/\.html$/, '')}`; // 운영 서버는 .html 을 확장자 없는 주소로 308 리다이렉트
 }
 
 function collect() {

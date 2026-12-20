@@ -4,3 +4,5 @@ firebase-debug.log
 cookie.txt
 serve.js
 
+# 내부 작업 규칙: 저장소에서 빼야 Cloudflare Pages 배포에도 포함되지 않음
+rules.md

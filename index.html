@@ -450,11 +450,15 @@
 
                 <!-- 모바일용 로그인/계정 상태 영역 (LG 미만 전용) -->
                 <div class="flex lg:hidden items-center space-x-1.5 ml-auto">
+                    <!-- ADSENSE_TEMP_HIDE START: 애드센스 승인 후 이 줄과 아래 <template hidden> 줄을 지우고, END 쪽 두 줄도 지우면 복구됩니다 -->
+                    <template hidden>
                     <a href="#reviews"
                         class="text-[11px] font-black text-amber-900 bg-gradient-to-r from-amber-100 to-yellow-100 hover:from-amber-200 hover:to-yellow-200 border border-amber-300 px-1.5 sm:px-2 py-1.5 rounded-xl transition flex items-center space-x-1 shadow-2xs whitespace-nowrap">
                         <i class="fa-solid fa-trophy text-amber-600 text-[10px]"></i>
                         <span>당첨후기</span>
                     </a>
+                    </template>
+                    <!-- ADSENSE_TEMP_HIDE END -->
                     <div class="flex items-center space-x-1.5 whitespace-nowrap" id="headerAuthAreaMobile">
                     <button onclick="openModal('authModal')"
                         class="text-xs font-bold text-slate-700 hover:text-indigo-600 px-2.5 py-1.5 transition">
@@ -533,12 +537,16 @@
 
             <!-- 3) 우측 영역: 데스크톱 전용 로그인 및 사용자 계정 영역 (LG 이상) -->
             <div class="hidden lg:flex items-center space-x-2 flex-shrink-0">
+                <!-- ADSENSE_TEMP_HIDE START: 애드센스 승인 후 이 줄과 아래 <template hidden> 줄을 지우고, END 쪽 두 줄도 지우면 복구됩니다 -->
+                <template hidden>
                 <a href="#reviews"
                     class="text-xs sm:text-sm font-black bg-gradient-to-r from-amber-50 via-yellow-50 to-amber-100 hover:from-amber-100 hover:to-yellow-200 text-amber-900 border border-amber-300 px-3.5 py-2 rounded-xl transition flex items-center space-x-1.5 shadow-2xs hover:-translate-y-0.5 group">
                     <i class="fa-solid fa-trophy text-amber-500 group-hover:rotate-12 transition-transform"></i>
                     <span>당첨 후기 & 명예의 전당</span>
                     <span class="bg-rose-500 text-white text-[9px] font-black px-1.5 py-0.5 rounded-full leading-none animate-pulse">NEW</span>
                 </a>
+                </template>
+                <!-- ADSENSE_TEMP_HIDE END -->
                 <div class="flex items-center space-x-2" id="headerAuthArea">
                 <button onclick="openModal('authModal')"
                     class="text-xs sm:text-sm font-semibold text-slate-700 hover:text-indigo-600 px-3 py-1.5 transition">
@@ -590,11 +598,15 @@
                         <i class="fa-solid fa-wand-magic-sparkles text-amber-300 group-hover:rotate-12 transition-transform"></i>
                         <span>AI 최적 5개조합 생성</span>
                     </a>
+                    <!-- ADSENSE_TEMP_HIDE START: 애드센스 승인 후 이 줄과 아래 <template hidden> 줄을 지우고, END 쪽 두 줄도 지우면 복구됩니다 -->
+                    <template hidden>
                     <a href="#reviews"
                         class="px-5 py-4 bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 hover:text-amber-200 font-bold rounded-xl transition border border-amber-400/40 flex items-center space-x-2 text-sm sm:text-base group">
                         <i class="fa-solid fa-trophy text-amber-400 group-hover:scale-110 transition-transform"></i>
                         <span>당첨 명예의 전당 인증</span>
                     </a>
+                    </template>
+                    <!-- ADSENSE_TEMP_HIDE END -->
                 </div>
 
                 <!-- 신뢰 지표 칩 -->
@@ -777,6 +789,8 @@
                     </div>
 
                     <!-- 실시간 당첨 후기 안내 띠배너 -->
+                    <!-- ADSENSE_TEMP_HIDE START: 애드센스 승인 후 이 줄과 아래 <template hidden> 줄을 지우고, END 쪽 두 줄도 지우면 복구됩니다 -->
+                    <template hidden>
                     <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between text-xs text-slate-500 gap-2">
                         <span class="text-[11px] text-slate-400">💡 생성된 조합으로 실제 당첨되셨나요?</span>
                         <a href="#reviews" class="text-xs font-bold text-amber-600 hover:text-amber-700 hover:underline flex items-center space-x-1">
@@ -784,6 +798,8 @@
                             <span>실시간 당첨 후기 &amp; 영수증 인증하기 &rarr;</span>
                         </a>
                     </div>
+                    </template>
+                    <!-- ADSENSE_TEMP_HIDE END -->
                 </div>
             </div>
         </div>
@@ -1097,7 +1113,7 @@
                             <div class="flex items-center justify-between">
                                 <span class="font-bold text-slate-800 text-sm">최근 5주간 미출현</span>
                                 <span id="unshown5Count"
-                                    class="text-xs font-extrabold px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-700">0개</span>
+                                    class="text-xs font-extrabold px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-700">-</span>
                             </div>
                             <div id="unshown5Range" class="text-[11px] text-slate-400">제 1247회 ~ 제 1251회 미출현</div>
                             <div id="unshown5Balls" class="flex flex-wrap gap-1.5 pt-1 min-h-[80px]"></div>
@@ -1108,7 +1124,7 @@
                             <div class="flex items-center justify-between">
                                 <span class="font-bold text-slate-800 text-sm">최근 10주간 미출현</span>
                                 <span id="unshown10Count"
-                                    class="text-xs font-extrabold px-2 py-0.5 rounded-full bg-amber-100 text-amber-700">0개</span>
+                                    class="text-xs font-extrabold px-2 py-0.5 rounded-full bg-amber-100 text-amber-700">-</span>
                             </div>
                             <div id="unshown10Range" class="text-[11px] text-slate-400">제 1242회 ~ 제 1251회 미출현</div>
                             <div id="unshown10Balls" class="flex flex-wrap gap-1.5 pt-1 min-h-[80px]"></div>
@@ -1119,7 +1135,7 @@
                             <div class="flex items-center justify-between">
                                 <span class="font-bold text-slate-800 text-sm">최근 15주 이상 장기 미출현</span>
                                 <span id="unshown15Count"
-                                    class="text-xs font-extrabold px-2 py-0.5 rounded-full bg-rose-100 text-rose-700">0개</span>
+                                    class="text-xs font-extrabold px-2 py-0.5 rounded-full bg-rose-100 text-rose-700">-</span>
                             </div>
                             <div id="unshown15Range" class="text-[11px] text-slate-400">제 1237회 ~ 제 1251회 미출현</div>
                             <div id="unshown15Balls" class="flex flex-wrap gap-1.5 pt-1 min-h-[80px]"></div>
@@ -1483,6 +1499,8 @@
     </section>
 
     <!-- 6.5. 🏆 실시간 당첨 후기 및 명예의 전당 (Real-time Reviews & Hall of Fame) -->
+    <!-- ADSENSE_TEMP_HIDE START: 애드센스 승인 후 이 줄과 아래 <template hidden> 줄을 지우고, END 쪽 두 줄도 지우면 복구됩니다 -->
+    <template hidden>
     <section id="reviews"
         class="py-16 sm:py-24 bg-gradient-to-b from-slate-950 via-indigo-950/70 to-slate-950 text-white relative overflow-hidden border-t border-indigo-900/50">
         <!-- 배경 네온 & 오로라 블러 효과 -->
@@ -1614,6 +1632,8 @@
             </div>
         </div>
     </section>
+    </template>
+    <!-- ADSENSE_TEMP_HIDE END -->
 
     <!-- 7. 서비스 소개 및 운영 철학 (About Us) -->
     <section id="about" class="py-16 bg-white px-4 border-t border-slate-200">
@@ -1874,6 +1894,8 @@
     </section>
 
     <!-- 방문자 댓글 -->
+    <!-- ADSENSE_TEMP_HIDE START: 애드센스 승인 후 이 줄과 아래 <template hidden> 줄을 지우고, END 쪽 두 줄도 지우면 복구됩니다 -->
+    <template hidden>
     <section id="community-comments" class="py-14 bg-white px-4 border-t border-slate-200" hidden>
         <style>
             #community-comments .cc-wrap { max-width: 42rem; margin: 0 auto; color: #475569; font-size: 14px; line-height: 1.7; }
@@ -2046,6 +2068,8 @@
         })();
         </script>
     </section>
+    </template>
+    <!-- ADSENSE_TEMP_HIDE END -->
 
     <!-- SEO 가이드: 로또 통계 분석 -->
     <section id="seo-guide-lotto" class="py-14 bg-white px-4 border-t border-slate-200">
@@ -2092,7 +2116,11 @@
         <div class="max-w-6xl mx-auto space-y-6 text-center">
             <!-- 필수 법적 고정 링크 (구글 크롤러가 직접 읽을 수 있는 독립 URL) -->
             <div class="flex flex-wrap justify-center gap-4 sm:gap-8 font-semibold text-slate-700 text-xs sm:text-sm">
+                <!-- ADSENSE_TEMP_HIDE START: 애드센스 승인 후 이 줄과 아래 <template hidden> 줄을 지우고, END 쪽 두 줄도 지우면 복구됩니다 -->
+                <template hidden>
                 <a href="#reviews" class="hover:text-amber-600 transition text-amber-700 font-bold">🏆 당첨 후기 &amp; 명예의 전당</a>
+                </template>
+                <!-- ADSENSE_TEMP_HIDE END -->
                 <a href="/about.html" class="hover:text-indigo-600 transition">서비스 소개 (About Us)</a>
                 <a href="/terms.html" class="hover:text-indigo-600 transition">이용약관 및 면책조항 (Terms)</a>
                 <a href="/privacy.html" class="hover:text-indigo-600 transition">개인정보처리방침 (Privacy Policy)</a>
@@ -2535,12 +2563,19 @@
                     class="w-12 h-12 bg-indigo-50 border border-indigo-100 text-indigo-600 rounded-2xl flex items-center justify-center mx-auto text-xl mb-3 shadow-inner">
                     <i class="fa-solid fa-database"></i>
                 </div>
+                <!-- ADSENSE_TEMP_HIDE START: 애드센스 승인 후 이 줄과 아래 <template hidden> 줄을 지우고, END 쪽 두 줄도 지우면 복구됩니다 -->
+                <template hidden>
                 <h3 class="text-lg font-bold text-slate-900">소셜 간편 로그인</h3>
+                </template>
+                <!-- ADSENSE_TEMP_HIDE END -->
+                <h3 class="text-lg font-bold text-slate-900">닉네임 간편 시작</h3> <!-- ADSENSE_TEMP_HIDE: 복구 시 이 임시 제목 줄 삭제 -->
                 <p class="text-xs text-slate-500 mt-1 leading-relaxed">
                     로그인하시면 <strong>생성한 조합 이력과 보관함 데이터</strong>가<br>계정에 안전하게 자동 누적됩니다.
                 </p>
             </div>
 
+            <!-- ADSENSE_TEMP_HIDE START: 애드센스 승인 후 이 줄과 아래 <template hidden> 줄을 지우고, END 쪽 두 줄도 지우면 복구됩니다 -->
+            <template hidden>
             <!-- 소셜 3대장 로그인 버튼 -->
             <div class="space-y-2.5">
                 <!-- 1. 카카오 로그인 -->
@@ -2579,6 +2614,8 @@
                 <span class="flex-shrink mx-3 text-slate-400 text-[10px]">또는 닉네임 간편 시작</span>
                 <div class="flex-grow border-t border-slate-200"></div>
             </div>
+            </template>
+            <!-- ADSENSE_TEMP_HIDE END -->
 
             <div class="space-y-2">
                 <input type="text" id="customGuestName" placeholder="원하는 닉네임 입력 (예: 로또1등예정자)"
@@ -2673,6 +2710,8 @@
     </div>
 
     <!-- ================= [모달: 당첨 후기 & 영수증 인증 작성] ================= -->
+    <!-- ADSENSE_TEMP_HIDE START: 애드센스 승인 후 이 줄과 아래 <template hidden> 줄을 지우고, END 쪽 두 줄도 지우면 복구됩니다 -->
+    <template hidden>
     <div id="reviewModal"
         class="fixed inset-0 bg-slate-950/80 backdrop-blur-md z-50 hidden flex items-center justify-center p-3 sm:p-4">
         <div class="bg-slate-900 border-2 border-amber-400/50 rounded-3xl max-w-xl w-full p-5 sm:p-7 text-white shadow-2xl relative max-h-[92vh] flex flex-col animate-in fade-in zoom-in-95 duration-150">
@@ -2884,8 +2923,12 @@
             </div>
         </div>
     </div>
+    </template>
+    <!-- ADSENSE_TEMP_HIDE END -->
 
     <!-- ================= [모달: 영수증 이미지 확대 보기 (Lightbox)] ================= -->
+    <!-- ADSENSE_TEMP_HIDE START: 애드센스 승인 후 이 줄과 아래 <template hidden> 줄을 지우고, END 쪽 두 줄도 지우면 복구됩니다 -->
+    <template hidden>
     <div id="reviewImageZoomModal"
         class="fixed inset-0 bg-slate-950/90 backdrop-blur-md z-50 hidden flex items-center justify-center p-3 sm:p-6"
         onclick="closeModal('reviewImageZoomModal')">
@@ -2900,6 +2943,8 @@
             </div>
         </div>
     </div>
+    </template>
+    <!-- ADSENSE_TEMP_HIDE END -->
 
     <!-- ================= [모달: 전국 10대 명당 상세 정보 팝업] ================= -->
     <div id="storeDetailModal"

@@ -9,10 +9,10 @@
     <title>히말라야 로또 원정대 - 전세계 국가·연령별 타임어택 두뇌 랭킹전 | KMS 로또 랩</title>
     <meta name="description"
         content="1억 명이 동시에 접속해도 100% 다른 무한 문제 출제! 10대부터 100세까지 연령별 리그 탑재! 푼 문제는 절대 다시 나오지 않는 전세계 출퇴근 10분 두뇌 스피드런 챌린지.">
-    <link rel="canonical" href="https://loddo.co/game.html">
+    <link rel="canonical" href="https://loddo.co/game">
     <meta property="og:title" content="히말라야 로또 원정대 - 전세계 연령별·국가별 타임어택 랭킹전">
     <meta property="og:description" content="1억 명이 접속해도 모두 다른 문제! 10대부터 100대까지 세대별 자존심 대결! 푼 문제는 평생 중복 없음.">
-    <meta property="og:url" content="https://loddo.co/game.html">
+    <meta property="og:url" content="https://loddo.co/game">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -223,7 +223,7 @@
                 <b id="heroMyAgeRank" class="text-amber-300">- 위</b>
                 <span class="text-slate-600">|</span>
                 <span class="text-slate-400" data-i18n="noDupLabel">영구 중복 배제:</span>
-                <span class="text-emerald-300 font-mono font-bold" id="heroSolvedCount">0개 해결</span>
+                <span class="text-emerald-300 font-mono font-bold" id="heroSolvedCount">- 해결</span>
             </div>
         </div>
     </section>
@@ -2927,7 +2927,7 @@
             const ageRankPos = getMyAgeRank();
             const cName = COUNTRY_MAP[myProfile.country] || '대한민국';
             const brainTier = getBrainTier(S.lastIq || calcIq(), currentLang);
-            const text = `⚡ 히말라야 로또 원정대 [${myProfile.country} ${cName} ${myProfile.age} 리그 ${ageRankPos}위!]\n완등 소요시간: ${formatDurationHuman(S.finalTotalSec || S.totalSec)} · 두뇌 등급: ${brainTier}\n출퇴근 10분 동안 즐기는 두뇌 정복! 1억 명이 접속해도 모두 다른 문제: https://loddo.co/game.html`;
+            const text = `⚡ 히말라야 로또 원정대 [${myProfile.country} ${cName} ${myProfile.age} 리그 ${ageRankPos}위!]\n완등 소요시간: ${formatDurationHuman(S.finalTotalSec || S.totalSec)} · 두뇌 등급: ${brainTier}\n출퇴근 10분 동안 즐기는 두뇌 정복! 1억 명이 접속해도 모두 다른 문제: https://loddo.co/game`;
             if (navigator.share) navigator.share({ title: '히말라야 로또 원정대', text }).catch(() => { });
             else navigator.clipboard.writeText(text).then(() => alert('결과가 클립보드에 복사되었습니다! 친구들에게 공유해 경쟁해 보세요.'));
         }
